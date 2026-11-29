@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "date": "2026-11-29",
+  "time": "07:00",
+  "firstHand": true,
+  "id": "cmhc-condo-rental-shift-nov26-2026",
+  "heat": 85,
+  "tags": [
+    "Condo市场",
+    "租赁供给",
+    "CMHC分析"
+  ],
+  "points": [
+    "转售Condo较峰值跌26%",
+    "新建租赁在建量超Condo",
+    "2031年竣工量或少47%"
+  ],
+  "title": "CMHC：多伦多转售Condo较峰值跌26%，新盘仅跌8%，竣工量到2031年或少47%",
+  "summary": "CMHC 11月26日分析指出，多伦多基准转售Condo价格较2022年一季度峰值跌26%，新建仅跌8%，因开发成本高企、开发商难降价；多伦多2026年上半年零新盘开盘、2025年取消量创纪录。截至9月，全国主要城市在建专用租赁132,705套、首超Condo的97,827套，为1990年代初以来首次；CMHC预计多伦多Condo年竣工量到2031年较2024年峰值减少47%，多伦多每年还需多建2万至2.6万套才能恢复2019年可负担水平。",
+  "wendyNote": "转售Condo议价空间仍明显大于新盘，买家可重点比价转售盘；但竣工量下滑意味着几年后供给会收紧，租客与自住买家都不宜只看眼前租金回落。行动：帮买家按转售价锚定出价，同时把在建租赁项目交付时间列入选区参考。",
+  "source": "CMHC官方 · 11月26日分析",
+  "url": "https://www.newswire.ca/news-releases/purpose-built-rental-construction-sustains-rental-supply-as-condo-pipelines-shrink-in-toronto-and-vancouver-874466195.html",
+  "image": "/summaries/cmhc-condo-rental-shift-nov26-2026.jpg"
+},
+{
+  "date": "2026-11-29",
+  "time": "07:00",
+  "firstHand": true,
+  "id": "cmhc-q3-2026-rental-insurance",
+  "heat": 72,
+  "tags": [
+    "CMHC季报",
+    "租赁供给",
+    "按揭保险"
+  ],
+  "points": [
+    "前9月承保租赁21万套",
+    "新建租赁承保增10.2%",
+    "自住按揭保险基本持平"
+  ],
+  "title": "CMHC三季度：前9月为21万套租赁房提供按揭保险，新建租赁增10.2%",
+  "summary": "CMHC 11月27日发布三季度季报：2026年前9个月为210,105套租赁住房提供按揭贷款保险，其中新建84,372套、同比增10.2%；自住交易按揭保险48,049套、同比基本持平。CMHC承保贷款拖欠率9月底为0.34%，较2025年底0.32%微升，仍低于历史水平。",
+  "wendyNote": "租赁建设的资金管道仍在加速，短期租金上行压力有限；但自住端保险量持平，说明买家并未大规模回场。行动：租客可谈判租金与免租期，买家则按个案比价，不必因租赁供给多就断言房价会跌。",
+  "source": "CMHC官方 · 11月27日季报",
+  "url": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/cmhc-releases-results-third-quarter-2026",
+  "image": "/summaries/cmhc-q3-2026-rental-insurance.jpg"
+},
+{
+  "date": "2026-11-29",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "dec-hike-odds-nov29-2026",
+  "heat": 70,
+  "tags": [
+    "央行议息",
+    "利率",
+    "加息概率"
+  ],
+  "points": [
+    "Polymarket加息84%",
+    "Kalshi加息82%",
+    "4位经济学家3人押不变"
+  ],
+  "title": "12月加息概率再升：Polymarket 84%、Kalshi 82%，经济学家仍3比1押按兵不动",
+  "summary": "bips 11月29日追踪：12月9日议息，Polymarket加息概率84%、按兵不动16%（28日为83%/17%），Kalshi加息82%、按兵不动16%、降息2%（28日为80%/19%/1%）；4位已表态经济学家仍3人押按兵不动、1人押加息。Desjardins称12月是“coin flip”，CIBC料12月按兵不动、明年1月再加。",
+  "wendyNote": "市场押注加息的比例又抬了一点，但经济学家多数仍看按兵不动，分歧未解。行动：浮动利率与续贷客户按两种情景做月供测算，11月30日三季度GDP与12月4日就业数据出炉后再定。",
+  "source": "bips 12月议息预测追踪 · 11月29日",
+  "url": "https://bips.ca/resources/bank-of-canada-forecasting",
+  "image": "/summaries/dec-hike-odds-nov29-2026.jpg"
+},
+{
+  "date": "2026-11-29",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "enterhome-nov29-2026-pulse",
+  "heat": 60,
+  "tags": [
+    "GTA成交",
+    "中位价",
+    "月度快照"
+  ],
+  "points": [
+    "11月1–29日售出5,172套",
+    "中位价$861,500同比跌4.8%",
+    "中位售期70天同比快2天"
+  ],
+  "title": "11月至今GTA售出5,172套：同比多75套，中位价$861,500跌4.8%",
+  "summary": "EnterHome 11月29日快照：11月1–29日GTA售出5,172套，同比多75套（去年同期5,097套）、环比10月同期多480套；中位成交价$861,500，同比跌4.8%、环比跌0.5%；中位售期70天，同比快2天、环比快6天。注意：较昨日快照的4,450套单日增加722套，幅度异常，更可能是索引补录而非一日成交，读数以趋势为准。",
+  "wendyNote": "成交量同比转正、价格同比仍跌近5%，市场在低位企稳而非反转；快照单日跳升需打折看。行动：给买家看同比与售期两条线即可，别把单日增量当成交爆发。",
+  "source": "EnterHome GTA快照（11月29日更新）",
+  "url": "https://www.enterhome.ca/research/gta",
+  "image": "/summaries/enterhome-nov29-2026-pulse.jpg"
+},
+{
+  "date": "2026-11-29",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "toronto-rent-summitly-nov2026",
+  "heat": 58,
+  "tags": [
+    "多伦多租金",
+    "租赁市场",
+    "MLS租约"
+  ],
+  "points": [
+    "12个月中位租金$2,500",
+    "一房$2,300两房$2,900",
+    "Condo中位租金$2,450"
+  ],
+  "title": "多伦多租金快照：中位租金$2,500，一房$2,300、两房$2,900",
+  "summary": "Summitly 11月28日更新的多伦多租金报告（基于TRREB MLS过去12个月71,061宗已签租约）：全市平均租金$2,750/月、中位$2,500；一房中位$2,300、两房$2,900；Condo公寓中位$2,450、独立屋$3,200。近90天中位租金$2,550，10月单月中位$2,550、签约5,722宗。",
+  "wendyNote": "成交租约口径的租金比挂牌价更贴近实付水平，可直接用于帮租客定预算。行动：按一房$2,300、两房$2,900锚定谈判底线，Condo租客可重点比价$2,450中位线以下的房源。",
+  "source": "Summitly 多伦多租金报告 · 11月28日更新",
+  "url": "https://www.summitly.ca/on/toronto/average-rent",
+  "image": "/summaries/toronto-rent-summitly-nov2026.jpg"
+},
+{
   "date": "2026-11-28",
   "time": "08:30",
   "firstHand": true,
