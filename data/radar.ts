@@ -20,6 +20,29 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "vercel-ai-gateway-mcp-nov24-2026",
+  "date": "2026-11-29",
+  "time": "08:25",
+  "firstHand": true,
+  "heat": 45,
+  "tags": [
+    "AI工具",
+    "网站技术",
+    "费用管理"
+  ],
+  "source": "Vercel官方 · 11月24日（近期技术进展）",
+  "title": "近期AI网站技术：Vercel MCP可管理模型路由及AI Gateway预算",
+  "summary": "Vercel于11月24日宣布，AI代理可经Vercel MCP管理AI Gateway虚拟模型、路由规则及团队、项目、成员预算；虚拟模型可保存可复用设置，修改其模型或设置后，客户端可继续使用同一模型ID而无需重新部署应用。仍须具备相应团队权限。仅托管在Vercel不代表网站已经使用AI Gateway。",
+  "wendyNote": "若Amy或网站问答后续采用AI Gateway，可评估集中管理模型和支出；不能据公告认定现有语音费用已经降低。行动：先由维护方确认实际调用链、现有模型和费用，再评估是否适用；本次只报道功能，不修改预算、模型、凭证或访问权限。",
+  "points": [
+    "11月24日Vercel功能更新",
+    "虚拟模型、路由及预算管理",
+    "先确认网站是否使用AI Gateway"
+  ],
+  "url": "https://vercel.com/changelog/agents-can-now-manage-ai-gateway-through-vercel-mcp",
+  "image": "/summaries/vercel-ai-gateway-mcp-nov24-2026-nov29.svg"
+},
+{
   "date": "2026-11-29",
   "time": "07:00",
   "firstHand": true,
@@ -31,16 +54,16 @@ export const radarItems: RadarItem[] = [
     "CMHC分析"
   ],
   "points": [
-    "转售Condo较峰值跌26%",
-    "新建租赁在建量超Condo",
-    "2031年竣工量或少47%"
+    "11月26日CMHC分析",
+    "转售与新建价格指数分化",
+    "2031年竣工减少47%为预测"
   ],
   "title": "CMHC：多伦多转售Condo较峰值跌26%，新盘仅跌8%，竣工量到2031年或少47%",
-  "summary": "CMHC 11月26日分析指出，多伦多基准转售Condo价格较2022年一季度峰值跌26%，新建仅跌8%，因开发成本高企、开发商难降价；多伦多2026年上半年零新盘开盘、2025年取消量创纪录。截至9月，全国主要城市在建专用租赁132,705套、首超Condo的97,827套，为1990年代初以来首次；CMHC预计多伦多Condo年竣工量到2031年较2024年峰值减少47%，多伦多每年还需多建2万至2.6万套才能恢复2019年可负担水平。",
-  "wendyNote": "转售Condo议价空间仍明显大于新盘，买家可重点比价转售盘；但竣工量下滑意味着几年后供给会收紧，租客与自住买家都不宜只看眼前租金回落。行动：帮买家按转售价锚定出价，同时把在建租赁项目交付时间列入选区参考。",
+  "summary": "CMHC于11月26日分析：2022年一季度至2026年二季度，多伦多转售公寓基准价格下降26%，新建公寓价格指数下降8%，两者为不同指数，并非每套物业实际跌幅。CMHC预测2031年多伦多公寓年度竣工量较2024年峰值减少47%；目的建造租赁正在缓冲公寓建设下滑带来的租赁供给影响。预测不能当作确定交付量或房价走势。",
+  "wendyNote": "新建与转售价格分化值得比较，但指数跌幅不能直接推算某盘议价幅度。行动：给买家并列同区转售成交、新盘净价、交付及持有成本，给投资者另测现金流；不把中期供给预测作为租金必涨的保证。",
   "source": "CMHC官方 · 11月26日分析",
-  "url": "https://www.newswire.ca/news-releases/purpose-built-rental-construction-sustains-rental-supply-as-condo-pipelines-shrink-in-toronto-and-vancouver-874466195.html",
-  "image": "/summaries/cmhc-condo-rental-shift-nov26-2026.jpg"
+  "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/research-reports/accelerate-supply/purpose-built-rental-sustains-supply-as-condominium-construction-slows",
+  "image": "/summaries/cmhc-condo-rental-shift-nov26-2026-nov29.svg"
 },
 {
   "date": "2026-11-29",
@@ -54,16 +77,16 @@ export const radarItems: RadarItem[] = [
     "按揭保险"
   ],
   "points": [
-    "前9月承保租赁21万套",
-    "新建租赁承保增10.2%",
-    "自住按揭保险基本持平"
+    "11月27日CMHC季报",
+    "承保新建租赁84,372套",
+    "承保不等于已竣工可租"
   ],
-  "title": "CMHC三季度：前9月为21万套租赁房提供按揭保险，新建租赁增10.2%",
+  "title": "CMHC三季度：前九个月承保租赁210,105套，新建部分增10.2%",
   "summary": "CMHC 11月27日发布三季度季报：2026年前9个月为210,105套租赁住房提供按揭贷款保险，其中新建84,372套、同比增10.2%；自住交易按揭保险48,049套、同比基本持平。CMHC承保贷款拖欠率9月底为0.34%，较2025年底0.32%微升，仍低于历史水平。",
-  "wendyNote": "租赁建设的资金管道仍在加速，短期租金上行压力有限；但自住端保险量持平，说明买家并未大规模回场。行动：租客可谈判租金与免租期，买家则按个案比价，不必因租赁供给多就断言房价会跌。",
+  "wendyNote": "承保数量是融资支持口径，不等于新增竣工、立即可租或全国所有房贷规模。行动：对多单元投资物业核查项目实际建设和出租情况，并请贷款顾问按具体物业评估融资；不据全国承保量推断Toronto租金或购房需求方向。当前央行政策利率2.50%与银行房贷报价不同，下次议息为12月9日。",
   "source": "CMHC官方 · 11月27日季报",
   "url": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/cmhc-releases-results-third-quarter-2026",
-  "image": "/summaries/cmhc-q3-2026-rental-insurance.jpg"
+  "image": "/summaries/cmhc-q3-2026-rental-insurance-nov29.svg"
 },
 {
   "date": "2026-11-29",
@@ -105,8 +128,8 @@ export const radarItems: RadarItem[] = [
     "中位售期70天同比快2天"
   ],
   "title": "11月至今GTA售出5,172套：同比多75套，中位价$861,500跌4.8%",
-  "summary": "EnterHome 11月29日快照：11月1–29日GTA售出5,172套，同比多75套（去年同期5,097套）、环比10月同期多480套；中位成交价$861,500，同比跌4.8%、环比跌0.5%；中位售期70天，同比快2天、环比快6天。注意：较昨日快照的4,450套单日增加722套，幅度异常，更可能是索引补录而非一日成交，读数以趋势为准。",
-  "wendyNote": "成交量同比转正、价格同比仍跌近5%，市场在低位企稳而非反转；快照单日跳升需打折看。行动：给买家看同比与售期两条线即可，别把单日增量当成交爆发。",
+  "summary": "EnterHome 11月29日快照：11月1–29日GTA售出5,172套，同比多75套（去年同期5,097套）、环比10月同期多480套；中位成交价$861,500，同比跌4.8%、环比跌0.5%；中位售期70天，同比快2天、环比快6天。注意：较昨日快照的4,450套单日增加722套，幅度异常，原因未独立核实，不能将累计快照变化视为当日成交量。",
+  "wendyNote": "第三方滚动快照可能修订，单日累计数大幅跳升不足以判断市场企稳、反转或成交爆发。行动：保留抓取日期和统计窗口，以完整TRREB月报及同社区近期可比成交校验，再调整客户报价；不根据该差值推断补录原因。",
   "source": "EnterHome GTA快照（11月29日更新）",
   "url": "https://www.enterhome.ca/research/gta",
   "image": "/summaries/enterhome-nov29-2026-pulse.jpg"
@@ -123,16 +146,16 @@ export const radarItems: RadarItem[] = [
     "MLS租约"
   ],
   "points": [
-    "12个月中位租金$2,500",
-    "一房$2,300两房$2,900",
-    "Condo中位租金$2,450"
+    "11月28日第三方租约快照",
+    "12个月一房中位$2,300",
+    "同楼可比租约才适合定价"
   ],
   "title": "多伦多租金快照：中位租金$2,500，一房$2,300、两房$2,900",
-  "summary": "Summitly 11月28日更新的多伦多租金报告（基于TRREB MLS过去12个月71,061宗已签租约）：全市平均租金$2,750/月、中位$2,500；一房中位$2,300、两房$2,900；Condo公寓中位$2,450、独立屋$3,200。近90天中位租金$2,550，10月单月中位$2,550、签约5,722宗。",
-  "wendyNote": "成交租约口径的租金比挂牌价更贴近实付水平，可直接用于帮租客定预算。行动：按一房$2,300、两房$2,900锚定谈判底线，Condo租客可重点比价$2,450中位线以下的房源。",
+  "summary": "Summitly于11月28日更新、声称按TRREB MLS过去12个月71,061宗已签租约汇总：多伦多月租中位数$2,500，一房$2,300、两房$2,900；近90天整体中位数$2,550。这是第三方整理的已签租约样本，非TRREB官方新月报，也不是当前单一楼盘的挂牌价；抓取时点不同，样本量可能修订。",
+  "wendyNote": "全市中位数适合初步预算，不能当成某套房的谈判底线或估价。行动：为租赁客户另取同楼或同社区、同户型、相近成交日期的租约，核对停车、家具和水电范围后定价。",
   "source": "Summitly 多伦多租金报告 · 11月28日更新",
   "url": "https://www.summitly.ca/on/toronto/average-rent",
-  "image": "/summaries/toronto-rent-summitly-nov2026.jpg"
+  "image": "/summaries/toronto-rent-summitly-nov2026-nov29.svg"
 },
 {
   "date": "2026-11-28",
@@ -1788,28 +1811,28 @@ export const radarItems: RadarItem[] = [
     "wendyNote": "租金跌势正在见底：一房只跌0.6%、二房跌1%，比Q2收窄一大半，而且挂牌减少的速度比租约更快，说明房源在收紧。租客现在仍能谈到优惠和免租期，但别拖太久等租金反弹；房东也别急着降租抢客，空置压力正在减轻，合理定价、谈好租期更划算。",
     "url": "https://trreb.ca/market-data/rental-market-report/"
   },
-  {
-    "id": "ontario-hst-rebate-deadline-mar2027",
-    "date": "2026-11-18",
-    "time": "07:00",
-    "source": "Starke Group × 安省政府/CRA（11月16日）",
-    "firstHand": false,
-    "tags": [
-      "HST退税",
-      "新房购买"
-    ],
-    "heat": 60,
-    "points": [
-      "最高省$13万 全额13%",
-      "签约截止2027年3月31日",
-      "部长称无意延期"
-    ],
-    "image": "/summaries/ontario-hst-rebate-deadline-mar2027.jpg",
-    "title": "安省新房HST退税最高$13万：签约截止2027年3月31日，不延期",
-    "summary": "安省新房HST减免实施半年：符合条件的买家最高可省$13万，即$100万以下新房全额13% HST，由省退税最高$8万（ENHR）与联邦部分最高$5万（ONHAP）组成，联邦部分预计2027年初开始发放。买卖协议须在2026年4月1日至2027年3月31日签署，2028年底前开工、2031年底前基本完工；财长3月已明言无意延期，过期不候。",
-    "wendyNote": "这是今年新房买家最实在的一笔钱：$100万的新房直接省$13万，低层新房销量已经连续六个月跑赢十年均值。但注意三件事：签约日才是deadline，不是交房日；开工和完工都有硬性时间门槛，很多Condo楼花赶不上；转售房东也要留意——带退税的新房就是你挂牌房的直接竞争对手，定价要按扣完退税后的价来比。",
-    "url": "https://caitlin.thestarkegroup.com/blog/ontarios-130000-new-home-hst-rebate-six-months-in-who-qualifies-and-the-march-31-2027-deadline"
-  },
+{
+  "id": "ontario-hst-rebate-deadline-mar2027",
+  "date": "2026-11-18",
+  "time": "07:00",
+  "source": "安省秋季财政说明10月29日；CRA现行指引 · 11月29日核实",
+  "firstHand": true,
+  "tags": [
+    "HST退税",
+    "新房购买"
+  ],
+  "heat": 90,
+  "points": [
+    "原有最高$24,000退税拟退出新交易",
+    "符合条件旧约保留过渡安排",
+    "首次置业方案须另核资格"
+  ],
+  "image": "/summaries/ontario-hst-rebate-deadline-mar2027-nov29.svg",
+  "title": "政策核实：2027年新房HST退税退出含旧约过渡，不能概括为全部取消",
+  "summary": "安省10月29日秋季财政说明列明：原有最高$24,000的NHR/NRRPR一般将不再适用于2027年4月1日起开始的新交易；2027年3月31日前签订的合资格建商合同可保留，且须满足税款不迟于2035年底到期等条件。Assignment还要求原合同及转让合同均不迟于2027年3月31日签订。临时增强退税与首次置业方案须分别核查，不能写成所有退税在同日一刀切取消。本条核实官方政策说明，不将未来安排写成今天已失效，也不以财政文件代替适用法规及个案资格判断。",
+  "wendyNote": "旧条目“不延期、过期不候”的笼统标题已更正。行动：逐宗列出签约、assignment、开工及交割日期，请律师或税务人士核对适用退税；首次置业还应查CRA独立方案。对客户营销时说明政策来源和过渡条件，不把财政说明发布于10月29日写成11月新法律。",
+  "url": "https://budget.ontario.ca/2026/fallstatement/annex.html"
+},
   {
     "id": "valery-condo-dual-listing-nov2026",
     "date": "2026-11-18",
