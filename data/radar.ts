@@ -20,6 +20,75 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "date": "2026-11-30",
+  "time": "08:30",
+  "firstHand": true,
+  "id": "cmhc-rental-report-dec8-2026-watch",
+  "heat": 64,
+  "tags": [
+    "Toronto租赁",
+    "CMHC日程",
+    "未来观察"
+  ],
+  "title": "租赁数据观察：CMHC年度Rental Market Report计划12月8日发布",
+  "source": "CMHC官方Reports Calendar · 11月30日复核",
+  "summary": "CMHC官方报告日程列明，下一份Rental Market Report计划于2026年12月8日发布，上次发布日期为2025年12月11日；官方提示日期可能调整。今天尚未公布该年度报告的新空置率或租金结果，不能把第三方挂牌或滚动租约数据写成这份官方报告。",
+  "wendyNote": "Toronto及GTA房东的租金、空置期和续租预算值得在报告发布后再用当地指标核对。行动：先记录现有房源的实际租金、空置天数及同楼近期成交租约，报告发布后比较相应地区、房型和统计口径，避免把全市均值直接套到单套房。",
+  "points": [
+    "官方日程：12月8日",
+    "尚无新年度报告结果",
+    "先整理同楼租约与空置期"
+  ],
+  "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/news-releases-reports-calendar",
+  "image": "/summaries/cmhc-rental-report-dec8-2026-watch-nov30.svg"
+},
+{
+  "date": "2026-11-30",
+  "time": "08:30",
+  "firstHand": true,
+  "id": "tribunals-ai-resource-nov24-2026",
+  "heat": 58,
+  "tags": [
+    "AI工具",
+    "租务程序",
+    "官方指引"
+  ],
+  "title": "近期AI指引：Tribunals Ontario要求核实AI辅助准备的材料",
+  "source": "Tribunals Ontario官方 · 11月24日资源发布",
+  "summary": "Tribunals Ontario于11月24日推出“Using AI in a tribunal case”资源，配合既有AI实践指引。参与者可以使用AI辅助研究或准备材料，但须核对内容的准确、完整及适用性，包括姓名、日期、法律条文和引用案例；官方指出AI可能生成不存在的法律来源，并提醒隐私风险。这是新增说明资源，不是禁止使用AI或新的租务立法。",
+  "wendyNote": "经纪协助整理欠租时间线、租约或交接资料时，可用AI做初稿，但涉及LTB的法律主张与证据需由适当专业人士复核。行动：把原件页码、日期及官方出处附在整理表中，提交前逐项核实，不让AI自行补造证据或案例。",
+  "points": [
+    "11月24日新增官方资源",
+    "AI可辅助准备，使用者负责核实",
+    "核对事实、日期及引用来源"
+  ],
+  "url": "https://tribunalsontario.ca/2026/11/24/to-operational-update-tribunals-ontario-launches-new-resource-on-using-ai-in-a-tribunal-case/",
+  "image": "/summaries/tribunals-ai-resource-nov24-2026-nov30.svg"
+},
+{
+  "date": "2026-11-30",
+  "time": "08:30",
+  "firstHand": true,
+  "id": "cloudflare-workers-redirect-error-nov28-2026",
+  "heat": 43,
+  "tags": [
+    "网站技术",
+    "新闻采集",
+    "API"
+  ],
+  "title": "近期网站技术：Cloudflare Workers新增拒绝意外重定向的fetch模式",
+  "source": "Cloudflare官方 · 11月28日更新",
+  "summary": "Cloudflare 11月28日宣布Workers支持fetch和Request的redirect:\"error\"模式：收到301/302/303/307/308时拒绝请求，不继续访问重定向目标；304等非重定向响应正常处理。该能力按兼容日期或兼容标志启用，并不把所有默认请求改成拒绝跳转。",
+  "wendyNote": "若新闻采集或网站API采用Workers，此功能可让意外跳到登录页、未知地址等情况及时显现，也有助于控制敏感请求的跳转。行动：先确认实际技术栈；若适用，在测试环境分别验证正常原文链接、正常跳转和API异常，避免一律拒绝后丢失可靠来源。本次不改配置、凭证或访问设置。",
+  "points": [
+    "11月28日Workers更新",
+    "可拒绝意外重定向",
+    "须按实际请求类型测试"
+  ],
+  "url": "https://developers.cloudflare.com/changelog/post/2026-11-28-fetch-redirect-error/",
+  "image": "/summaries/cloudflare-workers-redirect-error-nov28-2026-nov30.svg"
+},
+{
   "id": "vercel-ai-gateway-mcp-nov24-2026",
   "date": "2026-11-29",
   "time": "08:25",
@@ -1504,21 +1573,21 @@ export const radarItems: RadarItem[] = [
   "date": "2026-11-19",
   "time": "08:45",
   "firstHand": true,
-  "heat": 62,
-  "source": "Tribunals Ontario · 9月21日公告；期限观察；示意图：本简报绘制",
+  "heat": 82,
+  "source": "Tribunals Ontario · 9月21日公告；11月30日执行期限复核",
   "tags": [
     "租赁政策",
     "11月30日期限"
   ],
   "points": [
-    "11月30日起旧版不再接受",
+    "今日起指定旧版表格不再接受",
     "涉及N5/N6/N8/N12/N13等",
-    "已生效安排，不是今日新法"
+    "新事项从官方渠道取最新版"
   ],
-  "image": "/summaries/ltb-forms-nov30-2026-watch.svg",
-  "title": "租务期限观察：11月30日起，指定旧版LTB表格不再接受",
+  "image": "/summaries/ltb-nov30-forms-2026-watch-nov30.svg",
+  "title": "期限已到：11月30日起，LTB指定旧版表格不再接受",
   "summary": "LTB9月21日已更新多项表格，指定旧版自2026年11月30日起不再接受，包括N5、N6、N8、N12、N13、L1、L2、L9、L10和T5。这是已公布期限提醒，不能写成今天通过的新法规。",
-  "wendyNote": "对出租管理与交易中的租务文件，版本错误可能影响程序。行动：清理电脑保存的旧模板，处理新事项时从LTB官方页面重新下载，并核对说明。",
+  "wendyNote": "这是已公布的版本接受期限到来，不是今天通过的新法规，也不能据此断定以前已送达的通知自动无效。行动：本周新准备或提交租务文件前，核对LTB当前表格及说明，替换团队本地旧模板；具体送达、申请和时限问题请合资格法律服务人员核查。",
   "url": "https://tribunalsontario.ca/2026/09/21/ltb-operational-update-legislative-changes-at-the-landlord-and-tenant-board-effective-september-21-2026/"
 },
 {
