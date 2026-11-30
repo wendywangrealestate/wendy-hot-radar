@@ -20,6 +20,98 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "valery-power-of-sale-nov2026",
+  "date": "2026-11-30",
+  "time": "07:00",
+  "source": "Valery Research 11月24日报告（TRREB MLS数据）",
+  "firstHand": false,
+  "tags": [
+    "法拍挂牌",
+    "断供压力",
+    "GTA"
+  ],
+  "heat": 72,
+  "points": [
+    "今年法拍挂牌1,586套",
+    "2010年以来最高",
+    "占新挂牌1.08%创新高"
+  ],
+  "image": "/summaries/valery-power-of-sale-nov2026.jpg",
+  "title": "GTA法拍挂牌今年已达1,586套：2010年以来最多，占新挂牌1.08%",
+  "summary": "Valery Research 11月24日报告：2026年截至11月22日，GTA六区新增法拍（power of sale）挂牌1,586套，占全部新挂牌147,274套的1.08%，数量与占比均为2010年有统计以来最高；同期法拍成交719套，在售法拍房源396套。约克区284套，较2025年全年191套已多近五成。",
+  "wendyNote": "法拍量创16年新高，但只占新挂牌约1%——压力真实、尚未系统性。对买家，这类房源可能议价空间更大，但须核查产权、欠款与交割条件；对2021–22年高点买入、明年续贷的屋主，现在就该和贷款经纪算好新月供。",
+  "url": "https://valery.ca/research/power-of-sale/2026-11/"
+},
+{
+  "id": "dec-hike-odds-nov30-2026",
+  "date": "2026-11-30",
+  "time": "07:00",
+  "source": "bips 12月议息预测追踪 · 11月30日",
+  "firstHand": false,
+  "tags": [
+    "央行议息",
+    "利率",
+    "加息概率"
+  ],
+  "heat": 68,
+  "points": [
+    "Polymarket加息84%持平",
+    "Kalshi加息81%微降",
+    "经济学家仍3人押按兵不动"
+  ],
+  "image": "/summaries/dec-hike-odds-nov30-2026.jpg",
+  "title": "12月加息概率高位持平：Polymarket 84%、Kalshi 81%",
+  "summary": "bips 11月30日追踪：12月9日加息概率 Polymarket 84%、按兵不动16%（29日同为84%/16%），Kalshi加息81%、降息1%（29日为82%/2%）；4位已表态经济学家仍3人押按兵不动、1人押加息。今日8:30三季度GDP与12月4日就业数据是议息前的下一个变数。",
+  "wendyNote": "加息押注连续多日站在八成上下，但经济学家阵营纹丝不动——分歧本身就是信号。预测市场概率是会波动的预期，不是央行决定，也不是银行房贷报价；浮动利率与续贷客户按两种情景做月供测算，等GDP与就业数据出炉后再定。",
+  "url": "https://bips.ca/resources/bank-of-canada-forecasting"
+},
+{
+  "id": "enterhome-nov30-2026-pulse",
+  "date": "2026-11-30",
+  "time": "07:00",
+  "source": "EnterHome GTA快照 · 11月30日更新",
+  "firstHand": false,
+  "tags": [
+    "11月成交",
+    "月度收官",
+    "中位价"
+  ],
+  "heat": 60,
+  "points": [
+    "11月售出5,615套",
+    "同比仅多30套",
+    "中位价$860,000同比-4.4%"
+  ],
+  "image": "/summaries/enterhome-nov30-2026-pulse.jpg",
+  "title": "11月收官：GTA售出5,615套，同比仅多30套，中位价$860,000跌4.4%",
+  "summary": "EnterHome 11月30日快照：11月1–30日GTA售出5,615套，同比多30套（去年同期5,585套）、环比10月同期多917套；中位成交价$860,000，同比跌4.4%、环比跌0.7%；中位售期71天，同比快1天、环比快5天。此为第三方滚动快照，非TRREB完整月报。",
+  "wendyNote": "11月以量平价跌收官：销量同比只多30套、中位价仍跌4.4%，仍是买方市场。单月快照别当趋势读，等TRREB完整11月月报出炉后再定调；买家继续按“可挑、可谈”操作，卖家定价仍贴市场。",
+  "url": "https://www.enterhome.ca/research/gta"
+},
+{
+  "id": "yorknine-toronto-weekly-nov29-2026",
+  "date": "2026-11-30",
+  "time": "07:00",
+  "source": "YorkNine 多伦多周报 · 11月23–29日",
+  "firstHand": false,
+  "tags": [
+    "多伦多挂牌",
+    "周度快照",
+    "挂牌价"
+  ],
+  "heat": 55,
+  "points": [
+    "在售8,987套周减2.3%",
+    "中位挂牌价$759,900",
+    "中位挂牌租金$2,550"
+  ],
+  "image": "/summaries/yorknine-toronto-weekly-nov29-2026.jpg",
+  "title": "多伦多一周：在售8,987套，中位挂牌价$759,900周跌1.9%",
+  "summary": "YorkNine 11月30日周报（11月23–29日，公开MLS数据）：多伦多在售8,987套，周减2.3%；中位挂牌价$759,900，周跌1.9%；当周新增挂牌2,151套；在租10,518套，中位挂牌租金$2,550。Condo中位挂牌$574,900、独立屋$1,500,000。这是挂牌价快照，非成交价。",
+  "wendyNote": "在售量与挂牌价同步小幅回落，是典型的年末季节性收窄，不是趋势反转。买家可继续按同区成交价谈判，别被挂牌价牵着走；卖家若想年内成交，定价仍要贴紧近期可比成交。",
+  "url": "https://yorknine.ca/market/toronto"
+},
+{
   "id": "statcan-q3-gdp-nov30-2026",
   "date": "2026-11-30",
   "time": "08:30",
