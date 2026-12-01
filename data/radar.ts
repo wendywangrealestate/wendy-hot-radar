@@ -20,6 +20,98 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "dec-hike-odds-dec01-2026",
+  "date": "2026-12-01",
+  "time": "07:00",
+  "source": "bips 12月议息预测追踪 · 12月1日",
+  "firstHand": false,
+  "tags": [
+    "央行议息",
+    "利率",
+    "加息概率"
+  ],
+  "heat": 72,
+  "points": [
+    "Polymarket加息概率90%",
+    "Kalshi加息概率88%",
+    "经济学家仍3人押按兵不动"
+  ],
+  "image": "/summaries/dec-hike-odds-dec01-2026.jpg",
+  "title": "12月加息概率跳升至九成：Polymarket 90%、Kalshi 88%",
+  "summary": "bips 12月1日追踪：12月9日加息概率 Polymarket 90%、按兵不动10%（11月30日为84%/16%），Kalshi加息88%、按兵不动11%（11月30日为81%）；4位已表态经济学家仍3人押按兵不动、1人押加息。推升押注的是11月30日公布的三季度GDP：年化增长2.2%，高于经济学家预期的1.5%与央行预测的2.0%。12月4日就业数据是议息前最后一个关键变量。",
+  "wendyNote": "加息押注一日之内从八成跳到九成，但经济学家阵营仍按兵不动——市场与专家继续对峙。若真加息至2.75%，prime将升至4.95%，浮动利率每10万贷款月供约多14加元；五年固定最低约4.44%。续贷与浮动利率客户按两种情景测算，等12月4日就业数据再定。",
+  "url": "https://bips.ca/resources/bank-of-canada-forecasting"
+},
+{
+  "id": "homeleader-toronto-pos-dec2026",
+  "date": "2026-12-01",
+  "time": "07:00",
+  "source": "HomeLeader Realty 法拍追踪 · 12月1日",
+  "firstHand": false,
+  "tags": [
+    "法拍挂牌",
+    "多伦多",
+    "断供压力"
+  ],
+  "heat": 65,
+  "points": [
+    "在售70套月增21%",
+    "近30天新增21套",
+    "中位要价$688,900"
+  ],
+  "image": "/summaries/homeleader-toronto-pos-dec2026.jpg",
+  "title": "多伦多法拍在售70套，一个月增21%，中位要价$688,900",
+  "summary": "HomeLeader 12月1日追踪：多伦多在售法拍房70套，较30天前多12套（+21%）；近30天新增21套（之前30天为17套），售出9套；中位要价$688,900，中位在市76天，16套已降价、中位降幅7.4%。GTA五区在售合计194套，多伦多占70套、Peel 49套、Durham 34套。",
+  "wendyNote": "法拍在售量一个月涨两成，但绝对量仍小——70套放在多伦多近9,000套在售里不到1%。这类房源多按现状出售、交割条款偏贷款方，买家要预留验房与资金缓冲；有议价空间，但别把它当成抄底信号。",
+  "url": "https://homeleaderrealty.com/power-of-sale-tracker/toronto/"
+},
+{
+  "id": "rem-record-slow-2026-nov2026",
+  "date": "2026-12-01",
+  "time": "07:00",
+  "source": "Real Estate Magazine 11月27日月度拆解",
+  "firstHand": false,
+  "tags": [
+    "GTA销量",
+    "年度回顾",
+    "镇屋"
+  ],
+  "heat": 62,
+  "points": [
+    "11月前三周销量-13.4%",
+    "2026年或成年销量最低",
+    "77%新镇屋低于同类二手"
+  ],
+  "image": "/summaries/rem-record-slow-2026-nov2026.jpg",
+  "title": "11月前三周GTA销量跌13.4%，2026年或成年销量最低年份",
+  "summary": "Real Estate Magazine 11月27日月度拆解（Daniel Foch）：GTA 11月前三周销量同比跌13.4%，2026年预计成为有纪录以来销量最慢的一年；同期约77%的新建镇屋售价低于同类二手房。银行与开发商正呼吁渥太华出面担保Condo建设贷款，以防新盘断供潮。",
+  "wendyNote": "年销量垫底的年份里，买家议价空间仍在，但要分清“量跌”与“价跌”：镇屋新盘七成七比二手便宜，说明开发商在让价清货。想捡新盘的买家重点看开发商资金与交楼能力，别只盯折扣。",
+  "url": "https://realestatemagazine.ca/the-canadian-real-estate-november-2026-market-breakdown/"
+},
+{
+  "id": "nestabode-gta-rent-dec2026",
+  "date": "2026-12-01",
+  "time": "07:00",
+  "source": "NestAbode GTA租金报告 · 12月1日",
+  "firstHand": false,
+  "tags": [
+    "租金",
+    "租赁市场",
+    "GTA"
+  ],
+  "heat": 55,
+  "points": [
+    "在租14,180套中位$2,550",
+    "一房$1,999微跌0.1%",
+    "两房$2,475跌1.0%"
+  ],
+  "image": "/summaries/nestabode-gta-rent-dec2026.jpg",
+  "title": "12月GTA租金快照：中位要价$2,550，一房$1,999、两房$2,475",
+  "summary": "NestAbode 12月1日快照（TRREB MLS挂牌租金）：GTA在租14,180套，中位要价$2,550/月；一房中位$1,999（环比-0.1%）、两房$2,475（环比-1.0%）、单间$1,800；Condo一房$2,250、两房$2,650。多伦多在租7,715套，Condo一房$2,300、两房$2,700。这是挂牌要价，非最终成交租金。",
+  "wendyNote": "租金中位与上月基本持平、一房两房小幅回落，年末仍是租客议价窗口。租客可按一房$2,000、两房$2,475左右锚定谈判；房东定价贴近中位更易快速出租，空置成本比多要$50贵得多。",
+  "url": "https://nestabode.com/rent-report/"
+},
+{
   "id": "valery-power-of-sale-nov2026",
   "date": "2026-11-30",
   "time": "07:00",
