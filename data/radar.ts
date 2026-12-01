@@ -20,9 +20,55 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "date": "2026-12-01",
+  "time": "09:05",
+  "firstHand": true,
+  "id": "ontario-2027-rent-guideline-dec1-watch",
+  "heat": 64,
+  "tags": [
+    "租务政策",
+    "2027预算",
+    "年末观察"
+  ],
+  "source": "Ontario官方 · 既定规则/2027年观察项",
+  "title": "年末租务观察：2027年受管制租金指引为1.9%，须预留通知期",
+  "summary": "安省官方Residential rent increases页面列明2027年租金涨幅指引为1.9%。这是已公布的2027年度规则，不是12月1日新立法。多数受管制租约在未获LTB超指引批准等例外时适用；通常须距上次涨租或起租满12个月，并至少提前90日以正确表格通知。2018年11月15日后首次供住宅使用的合资格单位等存在豁免。",
+  "wendyNote": "新年不代表所有租约可自动涨租。行动：现在建立2027年租约清单，逐套核实是否受管制、上次涨租时间、拟生效日期和实际送达方式；邮寄等送达须另留规则要求的时间。不要把今天解释成所有房东共同的通知截止日。",
+  "points": [
+    "2027年度指引：1.9%",
+    "通常12个月间隔、90日通知",
+    "逐套核实管制与送达规则"
+  ],
+  "url": "https://www.ontario.ca/page/residential-rent-increases",
+  "image": "/summaries/ontario-2027-rent-guideline-dec1-watch.svg"
+},
+{
+  "date": "2026-12-01",
+  "time": "09:05",
+  "firstHand": true,
+  "id": "vercel-firewall-cli-nov30-2026",
+  "heat": 48,
+  "tags": [
+    "AI工具",
+    "网站技术",
+    "流量诊断"
+  ],
+  "source": "Vercel官方 · 11月30日更新",
+  "title": "Vercel新功能：AI代理可协助查防火墙流量与机器人活动",
+  "summary": "Vercel于11月30日宣布CLI可供代理检查Firewall配置、近期流量、警报和机器人活动，支持结构化JSON输出；亦可草拟管理规则。变更先成为草稿，须审阅后发布；部分能力受套餐条件限制。",
+  "wendyNote": "地产网站若突然出现被拒请求增加，可让维护人员核对机器人流量或潜在误拦，协助定位咨询入口问题；防火墙数据不等于真实客户访问或转化。行动：先只读检查流量与表单漏斗，评估是否适用；本次仅报道功能，不修改防火墙、访问或凭证设置。",
+  "points": [
+    "11月30日新功能",
+    "AI辅助查流量、警报与机器人",
+    "先只读诊断，变更需审阅"
+  ],
+  "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+  "image": "/summaries/vercel-firewall-cli-nov30-2026.svg"
+},
+{
   "id": "dec-hike-odds-dec01-2026",
   "date": "2026-12-01",
-  "time": "07:00",
+  "time": "09:05",
   "source": "bips 12月议息预测追踪 · 12月1日",
   "firstHand": false,
   "tags": [
@@ -32,14 +78,14 @@ export const radarItems: RadarItem[] = [
   ],
   "heat": 72,
   "points": [
-    "Polymarket加息概率90%",
-    "Kalshi加息概率88%",
-    "经济学家仍3人押按兵不动"
+    "12月1日上午：89% / 88%",
+    "央行政策利率仍为2.50%",
+    "12月9日09:45公告待公布"
   ],
-  "image": "/summaries/dec-hike-odds-dec01-2026.jpg",
-  "title": "12月加息概率跳升至九成：Polymarket 90%、Kalshi 88%",
-  "summary": "bips 12月1日追踪：12月9日加息概率 Polymarket 90%、按兵不动10%（11月30日为84%/16%），Kalshi加息88%、按兵不动11%（11月30日为81%）；4位已表态经济学家仍3人押按兵不动、1人押加息。推升押注的是11月30日公布的三季度GDP：年化增长2.2%，高于经济学家预期的1.5%与央行预测的2.0%。12月4日就业数据是议息前最后一个关键变量。",
-  "wendyNote": "加息押注一日之内从八成跳到九成，但经济学家阵营仍按兵不动——市场与专家继续对峙。若真加息至2.75%，prime将升至4.95%，浮动利率每10万贷款月供约多14加元；五年固定最低约4.44%。续贷与浮动利率客户按两种情景测算，等12月4日就业数据再定。",
+  "image": "/summaries/dec-hike-odds-dec01-2026-verified.svg",
+  "title": "12月议息预期更新：预测市场加息押注约九成，尚非央行决定",
+  "summary": "12月1日上午复核bips追踪页：Polymarket对12月9日加息的报价概率为89%，Kalshi为88%；早前入库的90%为当时快照，盘中数值会波动。这些是第三方汇总的预测市场报价，不是央行决定或经济学家共识。央行官方当前政策利率仍为2.50%，下一次公告为12月9日09:45。",
+  "wendyNote": "续贷及浮动利率客户应准备利率不变和上调25基点两种情景，而不是按预测概率承诺结果。行动：让贷款顾问按实际贷款余额、摊还期和合同复核月供及锁息期限。政策利率、银行prime和客户实际房贷报价不同；本条不沿用未经央行确认的未来prime或统一月供估算。GDP原始数据请见11月30日统计局条目。",
   "url": "https://bips.ca/resources/bank-of-canada-forecasting"
 },
 {
@@ -59,9 +105,9 @@ export const radarItems: RadarItem[] = [
     "近30天新增21套",
     "中位要价$688,900"
   ],
-  "image": "/summaries/homeleader-toronto-pos-dec2026.jpg",
+  "image": "/summaries/homeleader-toronto-pos-dec2026-verified.svg",
   "title": "多伦多法拍在售70套，一个月增21%，中位要价$688,900",
-  "summary": "HomeLeader 12月1日追踪：多伦多在售法拍房70套，较30天前多12套（+21%）；近30天新增21套（之前30天为17套），售出9套；中位要价$688,900，中位在市76天，16套已降价、中位降幅7.4%。GTA五区在售合计194套，多伦多占70套、Peel 49套、Durham 34套。",
+  "summary": "HomeLeader 12月1日追踪：多伦多在售法拍房70套，较30天前多12套（+21%）；近30天新增21套（之前30天为17套），售出9套；中位要价$688,900，中位在市76天，16套已降价、中位降幅7.4%。GTA五区在售合计194套，多伦多占70套、Peel 49套、Durham 34套。 这是经纪公司按公开挂牌备注识别的样本，不是TRREB官方法拍统计，也不等于违约或法院收楼总数。",
   "wendyNote": "法拍在售量一个月涨两成，但绝对量仍小——70套放在多伦多近9,000套在售里不到1%。这类房源多按现状出售、交割条款偏贷款方，买家要预留验房与资金缓冲；有议价空间，但别把它当成抄底信号。",
   "url": "https://homeleaderrealty.com/power-of-sale-tracker/toronto/"
 },
@@ -105,10 +151,10 @@ export const radarItems: RadarItem[] = [
     "一房$1,999微跌0.1%",
     "两房$2,475跌1.0%"
   ],
-  "image": "/summaries/nestabode-gta-rent-dec2026.jpg",
+  "image": "/summaries/nestabode-gta-rent-dec2026-verified.svg",
   "title": "12月GTA租金快照：中位要价$2,550，一房$1,999、两房$2,475",
   "summary": "NestAbode 12月1日快照（TRREB MLS挂牌租金）：GTA在租14,180套，中位要价$2,550/月；一房中位$1,999（环比-0.1%）、两房$2,475（环比-1.0%）、单间$1,800；Condo一房$2,250、两房$2,650。多伦多在租7,715套，Condo一房$2,300、两房$2,700。这是挂牌要价，非最终成交租金。",
-  "wendyNote": "租金中位与上月基本持平、一房两房小幅回落，年末仍是租客议价窗口。租客可按一房$2,000、两房$2,475左右锚定谈判；房东定价贴近中位更易快速出租，空置成本比多要$50贵得多。",
+  "wendyNote": "这是MLS挂牌要价快照，不是最终租金或全市场空置率。多伦多Condo与GTA全部房型不可混用，不能直接用GTA一房$1,999为Toronto Condo定价。行动：为Scarborough、North York及Downtown房源分别筛选同楼、同房型、相似面积及停车条件的实际租约，再评估报价与空置成本。",
   "url": "https://nestabode.com/rent-report/"
 },
 {
