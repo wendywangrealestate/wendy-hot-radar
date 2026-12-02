@@ -20,6 +20,98 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "date": "2026-12-02",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "dec-hike-odds-dec02-2026",
+  "heat": 70,
+  "tags": [
+    "央行议息",
+    "利率",
+    "加息概率"
+  ],
+  "source": "bips 12月议息预测追踪 · 12月2日",
+  "title": "12月议息预期更新：加息押注仍约九成，经济学家多押按兵不动",
+  "summary": "12月2日复核bips追踪页：Polymarket对12月9日加息的报价概率为90%，Kalshi为87%；12月1日为89%与88%，一日内变动不大。4位已表态经济学家中1人押加息、3人押按兵不动，CIBC与TD均预计12月不动、明年一季度再加。央行官方当前政策利率仍为2.50%，下一次公告为12月9日09:45。",
+  "wendyNote": "预测市场与经济学家的分歧正是关键：九成押注不等于央行决定，12月4日就业数据后概率还可能大幅摆动。浮动利率与续贷客户按两种情景准备，月供以贷款合同与银行报价为准。",
+  "points": [
+    "12月2日：90% / 87%",
+    "政策利率仍为2.50%",
+    "12月9日09:45公告待公布"
+  ],
+  "url": "https://bips.ca/resources/bank-of-canada-forecasting",
+  "image": "/summaries/dec-hike-odds-dec02-2026.jpg"
+},
+{
+  "date": "2026-12-02",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "lendinghub-bank-forecasts-dec2026",
+  "heat": 66,
+  "tags": [
+    "房贷利率",
+    "大行预测",
+    "政策利率"
+  ],
+  "source": "LendingHub 五大行预测汇总 · 11月更新",
+  "title": "五大行预测：明年中前再加息1–3次，政策利率峰值2.75%–3.25%",
+  "summary": "LendingHub汇总11月更新的五大行预测：RBC与丰业银行预计12月9日加息至2.75%，道明与Desjardins预计在2027年初；五家均预计明年中前至少再加一次，峰值在2.75%至3.25%之间。当前市场水平：大行prime为4.70%，五年固定最低约4.34%、六大行均值5.17%，五年国债收益率3.53%（11月16日）。LendingHub测算：政策利率每上调25基点，50万加元25年期浮动按揭月供约增加67至71加元。",
+  "wendyNote": "大行对12月是否加息本身就有分歧，峰值区间也宽达半个点，预测应按区间理解、不要当成承诺。续贷客户比较固定与浮动的实际报价与罚金条款，浮动客户按prime升至4.95%的一档情景测算月供缓冲。",
+  "points": [
+    "明年中前再加1–3次",
+    "峰值料2.75%–3.25%",
+    "五年固定最低4.34%"
+  ],
+  "url": "https://lendinghub.ca/blog/canada-mortgage-rate-forecast-2026-2030",
+  "image": "/summaries/lendinghub-bank-forecasts-dec2026.jpg"
+},
+{
+  "date": "2026-12-02",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "homeleader-gta-pos-dec02-2026",
+  "heat": 60,
+  "tags": [
+    "法拍挂牌",
+    "GTA",
+    "断供压力"
+  ],
+  "source": "HomeLeader Realty 法拍追踪 · 12月2日",
+  "title": "GTA法拍在售189套，11月新增53套、售出29套",
+  "summary": "HomeLeader 12月2日追踪：GTA在售法拍房189套，较30天前多4套（+2%）；近30天新增46套（之前30天为51套），售出30套；中位要价$839,900，中位在市78天，61套已降价、中位降幅6.3%。11月全月：月末在售194套，新增53套、售出29套；多伦多70套、Peel 48套、Durham 33套、York 28套、Halton 10套。这是经纪公司按公开挂牌备注识别的样本，不是TRREB官方法拍统计，也不等于违约或法院收楼总数。",
+  "wendyNote": "法拍存量仍在高位徘徊但新增已放缓，11月新增53套、售出29套，净增有限。绝对量仍小：189套放在GTA逾2.2万套在售里不到1%。这类房源多按现状出售，买家要预留验房与资金缓冲，别把它当成抄底信号。",
+  "points": [
+    "在售189套月增2%",
+    "近30天新增46套",
+    "中位要价$839,900"
+  ],
+  "url": "https://homeleaderrealty.com/power-of-sale-tracker",
+  "image": "/summaries/homeleader-gta-pos-dec02-2026.jpg"
+},
+{
+  "date": "2026-12-02",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "summitly-toronto-rent-nov2026-monthly",
+  "heat": 55,
+  "tags": [
+    "多伦多租金",
+    "租赁市场",
+    "MLS租约"
+  ],
+  "source": "Summitly 多伦多租金报告 · 12月1日更新",
+  "title": "11月多伦多租出7,054宗，中位租金$2,500较10月回落$50",
+  "summary": "Summitly 12月1日更新：按TRREB MLS已签租约，11月多伦多租出7,054宗，中位租金$2,500，较10月的$2,550回落$50、宗数较10月的5,709宗明显回升；去年11月为$2,500、4,504宗。过去12个月中位租金$2,500，一房$2,300、两房$2,900；Condo公寓中位$2,450。这是第三方整理的已签租约样本，非TRREB官方月报，也不是挂牌要价。",
+  "wendyNote": "11月租约量回升但中位租金小幅回落，租赁市场仍是租客占优、房东须凭定价抢租客的格局。租赁客户仍取同楼或同社区、同户型、相近成交日期的租约定价；空置房东可参考$2,500中位线评估挂牌价是否偏高。",
+  "points": [
+    "11月租出7,054宗",
+    "中位租金$2,500",
+    "一房$2,300、两房$2,900"
+  ],
+  "url": "https://www.summitly.ca/on/toronto/average-rent",
+  "image": "/summaries/summitly-toronto-rent-nov2026-monthly.jpg"
+},
+{
   "date": "2026-12-01",
   "time": "09:05",
   "firstHand": true,
