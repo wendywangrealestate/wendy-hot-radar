@@ -21,6 +21,75 @@ export interface RadarItem {
 export const radarItems: RadarItem[] = [
 {
   "date": "2026-12-02",
+  "time": "08:25",
+  "firstHand": true,
+  "id": "ltb-audit-dec1-2026",
+  "heat": 88,
+  "tags": [
+    "租务政策",
+    "LTB审计",
+    "风险预算"
+  ],
+  "source": "安省审计长办公室12月1日原始新闻稿及Tribunals Ontario回应",
+  "title": "LTB审计：案件处理有改善，仍不能承诺收租或腾空日期",
+  "summary": "12月1日审计长办公室发布：LTB在2026年8月约有35,000宗活跃案件，未达到夏季30,000宗目标；平均结案时间由2023/24年度7.8个月降至2025/26年度5.3个月。欠租驱逐类房东案件平均3.6个月，租客案件超过14个月，均为历史统计而非个案保证。同日Tribunals Ontario表示当前活跃案件已低于32,000宗，统计时点不同。",
+  "wendyNote": "这是运营审计与回应，不是新租务立法，也不能将整体结案均值解释为排期或执行期限。行动：有欠租或带租约出售的客户，整理租金台账、送达证明和程序文件，由持牌法律专业人士确认个案程序；现金流及交割预算预留缓冲，不保证某日收回房屋。",
+  "points": [
+    "12月1日审计与官方回应",
+    "整体结案均值降至5.3个月",
+    "历史平均不保证个案期限"
+  ],
+  "url": "https://www.newswire.ca/fr/news-releases/ontario-auditor-general-tables-2026-annual-report-834192021.html",
+  "image": "/summaries/ltb-audit-dec1-2026.svg"
+},
+{
+  "date": "2026-12-02",
+  "time": "08:25",
+  "firstHand": true,
+  "id": "evans-arnold-mzo-dec1-2026-proposal",
+  "heat": 73,
+  "tags": [
+    "Etobicoke",
+    "住房供应",
+    "征询提案"
+  ],
+  "source": "Ontario Environmental Registry · ERO 026-1231，12月1日",
+  "title": "Etobicoke新征询：Evans/Arnold拟建约4,500户，尚未获批",
+  "summary": "安省12月1日就Habitat for Humanity GTA提出的MZO请求开放征询，涉及340–364 Evans Avenue及12–16 Arnold Street。提案为6栋12至42层建筑、约4,483至4,623户，拟含1,171户可负担住房及至少1,520户专建出租住房。意见期至12月31日23:59。现阶段为请求/提案，不是已发出的MZO或已批准开工。",
+  "wendyNote": "可纳入South Etobicoke社区资料和长期供应观察，但不能当成短期可交付房源或附近价格上涨保证。行动：为关注Kipling/Evans一带的客户标注项目位置、提案状态及征询期限，待省府决定和后续审批再更新预计供应。",
+  "points": [
+    "12月1日开放；12月31日截止",
+    "拟约4,500户，含可负担及出租",
+    "MZO请求征询中，未批准"
+  ],
+  "url": "https://ero.ontario.ca/notice/026-1231",
+  "image": "/summaries/evans-arnold-mzo-dec1-2026-proposal.svg"
+},
+{
+  "date": "2026-12-02",
+  "time": "08:25",
+  "firstHand": true,
+  "id": "vercel-byok-fallback-dec1-2026",
+  "heat": 48,
+  "tags": [
+    "AI工具",
+    "网站技术",
+    "调用可靠性"
+  ],
+  "source": "Vercel官方 · 12月1日更新",
+  "title": "AI网站新功能：Vercel可让备用请求只使用自有供应商密钥",
+  "summary": "Vercel于12月1日宣布，AI Gateway自带供应商密钥（BYOK）的团队可关闭Vercel密钥回退，仅以自有密钥尝试其他提供商或配置的备用模型；全部失败时请求失败。此模式需已购积分及正余额，自有密钥/私有模型成功请求收取每1,000次0.20美元；关闭该回退后Gateway网页搜索等工具不可用。",
+  "wendyNote": "若网站AI问答实际使用AI Gateway，功能有助于明确备用请求的供应商账户与费用归属，但需权衡可用性和网页搜索能力。行动：先让维护方画清当前模型、备用路径和计费账户，以虚构客户问题做故障测试，再决定是否适用；本次只报道，不改凭证、配置或访问设置。",
+  "points": [
+    "12月1日新功能",
+    "备用请求可限于自有密钥",
+    "需评估费用、失败与搜索限制"
+  ],
+  "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+  "image": "/summaries/vercel-byok-fallback-dec1-2026.svg"
+},
+{
+  "date": "2026-12-02",
   "time": "07:00",
   "firstHand": false,
   "id": "dec-hike-odds-dec02-2026",
@@ -102,14 +171,14 @@ export const radarItems: RadarItem[] = [
   "source": "Summitly 多伦多租金报告 · 12月1日更新",
   "title": "11月多伦多租出7,054宗，中位租金$2,500较10月回落$50",
   "summary": "Summitly 12月1日更新：按TRREB MLS已签租约，11月多伦多租出7,054宗，中位租金$2,500，较10月的$2,550回落$50、宗数较10月的5,709宗明显回升；去年11月为$2,500、4,504宗。过去12个月中位租金$2,500，一房$2,300、两房$2,900；Condo公寓中位$2,450。这是第三方整理的已签租约样本，非TRREB官方月报，也不是挂牌要价。",
-  "wendyNote": "11月租约量回升但中位租金小幅回落，租赁市场仍是租客占优、房东须凭定价抢租客的格局。租赁客户仍取同楼或同社区、同户型、相近成交日期的租约定价；空置房东可参考$2,500中位线评估挂牌价是否偏高。",
+  "wendyNote": "这是第三方整理的已签租约样本，不能与昨天的挂牌要价快照直接混用；整体中位数变化也受房型组合影响，不足以断言所有单位租金下跌。行动：给416出租房源重新筛选同楼或同社区、相似面积与停车条件的近期已租案例，不直接以全市$2,500为单套定价。",
   "points": [
-    "11月租出7,054宗",
-    "中位租金$2,500",
-    "一房$2,300、两房$2,900"
+    "11月已签租约7,054宗",
+    "单月中位租金$2,500",
+    "较10月$2,550低$50"
   ],
   "url": "https://www.summitly.ca/on/toronto/average-rent",
-  "image": "/summaries/summitly-toronto-rent-nov2026-monthly.jpg"
+  "image": "/summaries/summitly-toronto-rent-nov2026-monthly-verified.svg"
 },
 {
   "date": "2026-12-01",
@@ -1429,19 +1498,19 @@ export const radarItems: RadarItem[] = [
     "房贷预算",
     "观察事项"
   ],
-  "title": "经济日程更新：11月30日GDP已公布，12月4日就业待发布",
-  "summary": "11月30日08:30的季度及月度GDP已公布，本观察项的GDP预告已兑现，实际结果见当日统计局GDP独立条目。官方日程列示12月4日08:30公布11月劳动力调查；央行12月9日议息，方向尚未决定。不预报尚未公布的就业结果。",
-  "wendyNote": "下周数据可改变市场预期，但央行政策利率不是客户的银行房贷报价。行动：周末先向贷款顾问确认买家的当前报价、锁定有效期及融资条件截止，数据实际公布后再按客户合同和新报价调整预算，不因预测平台小幅波动提前放弃融资条件。",
+  "title": "本周房贷观察：12月4日就业发布，12月9日央行议息",
+  "summary": "统计局官方日程列明12月4日08:30发布11月劳动力调查，反映11月8日至14日参考周；央行下一次利率公告为12月9日09:45。当前央行政策利率2.50%。这是未来观察事项，没有新的就业结果或利率决定；11月30日GDP实际结果仍见独立条目。",
+  "wendyNote": "本周数据可能改变市场预期，但固定房贷还受债券收益率、贷款方定价及个人条件影响，央行政策利率不是客户报价。行动：本周提交offer或续贷前，让贷款顾问确认报价、锁息有效期和融资截止；数据公布后再按实际合同更新预算，不依据预测市场一两个百分点的变化反复改变建议。",
   "url": "https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm",
-  "source": "统计局日程及央行日程 · 11月30日状态更新",
+  "source": "Statistics Canada及Bank of Canada官方日程 · 12月2日复核",
   "date": "2026-11-23",
   "time": "08:25",
   "firstHand": true,
-  "image": "/summaries/statcan-payroll-gdp-nov2026-watch-nov28.svg",
+  "image": "/summaries/statcan-payroll-gdp-nov2026-watch-dec2.svg",
   "points": [
-    "11月30日GDP已公布",
     "12月4日08:30：11月就业",
-    "12月9日：央行议息"
+    "12月9日09:45：央行决定",
+    "政策利率2.50% ≠ 房贷报价"
   ]
 },
 {
