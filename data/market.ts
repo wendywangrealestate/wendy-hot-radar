@@ -23,17 +23,17 @@ export const marketSections: MarketSection[] = [
   {
     id: "gta-overview",
     title: "GTA 整体市场",
-    asOf: "2026 年 10 月",
+    asOf: "2026 年 11 月",
     source: "TRREB Market Watch",
     metrics: [
-      { label: "成交套数", value: "5,603", change: "同比 -7.9%", trend: "down", note: "季调后环比 +1.2% 至 5,274 套" },
-      { label: "新增房源", value: "14,173", change: "同比 -11.9%", trend: "down", note: "卖家退场比买家更快" },
-      { label: "平均成交价", value: "$1,024,108", change: "同比 -2.7%", trend: "down" },
-      { label: "MLS 房价指数", value: "-4.3%", change: "同比", trend: "down", note: "季调后环比 +0.1% 至 $928,800" },
-      { label: "在售库存", value: "25,098", change: "同比 -10%", trend: "down", note: "买家持续观望" },
+      { label: "成交套数", value: "4,471", change: "同比 -9.9%", trend: "down", note: "季调后环比 -9.2% 至 4,752 套，2月以来最低" },
+      { label: "新增房源", value: "10,207", change: "同比 -8.4%", trend: "down", note: "在售库存同比 -7.2% 至 22,396 套" },
+      { label: "平均成交价", value: "$991,853", change: "同比 -4.6%", trend: "down", note: "8月以来首次跌破100万" },
+      { label: "MLS 房价指数", value: "-4.4%", change: "同比", trend: "down", note: "基准价 $919,000；季调后环比 -0.6% 至 $930,000" },
+      { label: "在售库存", value: "22,396", change: "同比 -7.2%", trend: "down", note: "新挂牌与在售同步收缩" },
     ],
     wendyTake:
-      "10月同比仍跌、环比止跌：成交5,603套同比-7.9%、均价$1,024,108同比-2.7%，但季调后成交环比+1.2%、房价指数环比+0.1%，是三个月来首次环比回升。议价空间还在，但别把单月环比当反转——连续两个月回升才算趋势，现在仍是挑房的时机，不是追涨的时机。",
+      "11月成交4,471套同比-9.9%、季调环比-9.2%，为2月以来最低月成交；均价$991,853同比-4.6%、8月以来首次跌破100万；Condo基准价跌7.1%至$524,100，跌幅最大。这是10月加息后遗症仍在释放，但新挂牌也同比少8.4%、在售库存同比-7.2%，供应没有泛滥。12月9日议息与12月4日就业数据是下一个变数，买家仍有议价空间，卖家定价要贴紧成交价。",
   },
   {
     id: "housing-types",
@@ -52,14 +52,14 @@ export const marketSections: MarketSection[] = [
   {
     id: "rates",
     title: "利率追踪",
-    asOf: "2026 年 10 月 28 日（央行议息）",
+    asOf: "2026 年 12 月 2 日（WOWA 报价）",
     source: "Bank of Canada / 市场报价",
     metrics: [
       { label: "政策利率", value: "2.50%", change: "10 月 28 日 +25 基点，2023 年 7 月以来首次加息", trend: "up" },
       { label: "最优惠利率 Prime", value: "4.70%", change: "随政策利率上调", trend: "up" },
-      { label: "5 年固定最低", value: "~4.59%", change: "nesto 10 月 28 日最低报价", trend: "up", note: "锚定国债收益率" },
-      { label: "5 年浮动最低", value: "随 prime 上调约 25 基点", change: "以各 lender 实时报价为准", trend: "up" },
-      { label: "5 年国债收益率", value: "3.57%", change: "10 月 27 日", trend: "up" },
+      { label: "5 年固定最低", value: "~4.34%", change: "WOWA 12 月 2 日最低报价", trend: "up", note: "一年期固定最低 4.79%，30 天升 70 基点" },
+      { label: "5 年浮动最低", value: "3.59%", change: "WOWA 12 月 2 日最低报价", trend: "flat", note: "prime 4.70%，30 天基本持平" },
+      { label: "5 年国债收益率", value: "3.52%", change: "12 月 2 日", trend: "flat" },
       { label: "下次议息", value: "12 月 9 日", note: "下份货币政策报告 2027 年 1 月 27 日" },
     ],
     wendyTake:
@@ -95,4 +95,4 @@ export const marketSections: MarketSection[] = [
   },
 ];
 
-export const marketUpdatedAt = "2026-11-04";
+export const marketUpdatedAt = "2026-12-03";

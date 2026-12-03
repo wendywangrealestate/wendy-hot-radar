@@ -20,6 +20,98 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "date": "2026-12-03",
+  "time": "07:00",
+  "firstHand": true,
+  "id": "trreb-nov2026-market-watch",
+  "heat": 85,
+  "tags": [
+    "TRREB月报",
+    "GTA成交",
+    "房价"
+  ],
+  "source": "TRREB Market Watch · 12月3日发布",
+  "title": "TRREB 11月月报：成交4,471套同比跌9.9%，均价跌破100万",
+  "summary": "TRREB 12月3日发布11月Market Watch：GTA成交4,471套，同比跌9.9%、为2月以来最低月成交；季调后环比跌9.2%至4,752套，10个月来最大单月跌幅、3月以来最低。平均成交价$991,853，同比跌4.6%，8月以来首次跌破100万；MLS房价指数同比跌4.4%，基准价$919,000。新挂牌10,207套同比跌8.4%，在售22,396套同比跌7.2%。",
+  "wendyNote": "成交与价格双双走弱，是10月加息后遗症仍在释放，但新挂牌与在售库存同步收缩，供应没有泛滥。Condo基准价跌7.1%至$524,100，仍是议价空间最大的房型；买家继续按成交价还价，卖家定价别贴挂牌价、要贴成交价。",
+  "points": [
+    "成交4,471套同比-9.9%",
+    "均价$991,853跌破100万",
+    "Condo基准价跌7.1%"
+  ],
+  "url": "https://trreb.ca/market-data/market-watch/",
+  "image": "/summaries/trreb-nov2026-market-watch.jpg"
+},
+{
+  "date": "2026-12-03",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "dec-hike-odds-dec03-2026",
+  "heat": 72,
+  "tags": [
+    "央行议息",
+    "利率",
+    "加息概率"
+  ],
+  "source": "bips 12月议息预测追踪 · 12月3日",
+  "title": "加息押注升至95%：CIBC改口押12月加息，就业数据成最后考验",
+  "summary": "bips 12月3日追踪：Polymarket对12月9日加息的报价升至95%（12月2日为90%），Kalshi升至92%（87%）；按兵不动仅5%与7%。CIBC首席经济学家Shenfeld在Macklem 12月1日讲话后改口，称讲话“指向12月加息”，原预期为明年1月；FinChiefs汇总的5家研究机构全部押加息、0家押按兵不动。三季度GDP年化2.2%超预期后，LSEG数据显示市场定价加息概率约84%。政策利率现为2.50%，12月4日就业数据是议息前最后一个关键数据，下次公告为12月9日09:45。",
+  "wendyNote": "预测市场与大行研究几乎一边倒押加息，但bips页面经济学家栏仍是10月旧表态、3人押按兵不动，分歧并未消失。12月4日就业数据可能再翻盘，浮动利率与续贷客户仍按两种情景准备，月供以贷款合同与银行报价为准。",
+  "points": [
+    "12月3日：95% / 92%",
+    "CIBC改口押12月加息",
+    "12月4日就业数据待公布"
+  ],
+  "url": "https://bips.ca/resources/bank-of-canada-forecasting",
+  "image": "/summaries/dec-hike-odds-dec03-2026.jpg"
+},
+{
+  "date": "2026-12-03",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "wowa-mortgage-rates-dec02-2026",
+  "heat": 56,
+  "tags": [
+    "房贷利率",
+    "固定利率",
+    "WOWA"
+  ],
+  "source": "WOWA 加拿大房贷利率 · 12月2日更新",
+  "title": "短期固定利率一个月急升：一年期最低4.79%",
+  "summary": "WOWA 12月2日更新：一年期固定最低4.79%，30天升70基点、7天升60基点；二至五年固定最低4.34%–4.39%，30天升8–25基点；五年浮动最低3.59%，30天基本持平。prime仍为4.70%，五年国债收益率3.52%。固定利率随债市先行上行，与12月9日议息结果无关。",
+  "wendyNote": "想锁短期固定的客户注意：一年期利率一个月贵了0.7个点，等议息结果再锁可能更贵。五年固定最低仍为4.34%，与浮动3.59%相差0.75个点，选固定还是浮动要按持有期与罚金条款算，不要只看利率高低。",
+  "points": [
+    "一年期固定4.79%",
+    "30天升70基点",
+    "五年固定最低4.34%"
+  ],
+  "url": "https://wowa.ca/mortgage-rates",
+  "image": "/summaries/wowa-mortgage-rates-dec02-2026.jpg"
+},
+{
+  "date": "2026-12-03",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "homeh-toronto-condo-nov2026",
+  "heat": 58,
+  "tags": [
+    "多伦多Condo",
+    "成交价",
+    "中位价"
+  ],
+  "source": "HOMEH 多伦多Condo成交 · 截至11月",
+  "title": "多伦多市Condo中位成交价$564,628，12个月跌7.7%",
+  "summary": "HOMEH按TRREB MLS成交统计：截至11月的12个月，多伦多市10,546套Condo成交，中位价$564,628、同比跌7.7%，平均32天成交、每平方英尺$757。目前在售4,613套，中位要价$574,900；按户型，一房中位要价$475,000、两房$580,000。这是多伦多市（416）口径，与TRREB全GTA基准价$524,100口径不同。",
+  "wendyNote": "市中心Condo中位成交价一年跌了7.7%，但32天就能成交，说明定价合理的盘仍走得动。在售4,613套、中位要价$574,900，只比成交中位高约1.8%，议价空间已收窄；买家重点看同楼近期成交价，卖家别按要价定预期。",
+  "points": [
+    "中位价$564,628",
+    "12个月跌7.7%",
+    "平均32天成交"
+  ],
+  "url": "https://homeh.com/on/toronto/condos-for-sale",
+  "image": "/summaries/homeh-toronto-condo-nov2026.jpg"
+},
+{
   "date": "2026-12-02",
   "time": "08:25",
   "firstHand": true,

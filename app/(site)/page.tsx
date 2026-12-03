@@ -42,8 +42,8 @@ export default function Home() {
             <div className="flex flex-wrap items-center gap-x-6 gap-y-1 text-sm">
               <span className="font-bold text-heat">GTA 关键数据</span>
               <span className="text-muted">
-                均价 <span className="font-mono font-bold text-ink">$1,024,108</span>
-                <span className="text-xs">（同比 -5.1%）</span>
+                均价 <span className="font-mono font-bold text-ink">$991,853</span>
+                <span className="text-xs">（同比 -4.6%）</span>
               </span>
               <span className="text-muted">
                 政策利率 <a className="font-mono font-bold text-ink underline" href="https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/" target="_blank" rel="noopener noreferrer" title="加拿大央行 · 2026年10月28日决定；并非贷款机构的房贷报价">2.50%</a>
