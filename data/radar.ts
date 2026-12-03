@@ -21,6 +21,75 @@ export interface RadarItem {
 export const radarItems: RadarItem[] = [
 {
   "date": "2026-12-03",
+  "time": "08:55",
+  "firstHand": true,
+  "id": "toronto-transit-zoning-dec2-2026-proposal",
+  "heat": 76,
+  "tags": [
+    "Toronto 416",
+    "交通站点",
+    "拟议分区"
+  ],
+  "title": "Toronto拟调整120个交通站点周边分区，尚非全面生效的新建权",
+  "source": "Toronto市府 · 12月2日媒体公告",
+  "summary": "市府12月2日公告，拟在120个Major Transit Station Areas/Protected Major Transit Station Areas周边调整zoning，允许更多六户住宅、小型公寓及更高密度，并安排12月3日09:00–10:00媒体说明会。25个MTSA和95个PMTSA的相关省级Official Plan批准在2025年已发生；这次是为落实政策而提出的市级分区调整，不代表所有地块已自动获得相同建设权限。",
+  "wendyNote": "416交通站点附近的买家、业主和小型投资客可关注长期用途与供应变化，但可建层数/户数必须按具体地址、站区范围及最终附例核查。行动：给关注地块标注现行zoning、站区和提案状态，待正式文本与通过情况明确后再更新开发潜力，暂不把拟议权限计入收益承诺。",
+  "points": [
+    "拟覆盖120个站点周边区域",
+    "更多六户住宅、小型公寓和密度",
+    "提案与现行地块权限须区分"
+  ],
+  "url": "https://www.toronto.ca/news/city-of-toronto-briefing-on-zoning-bylaw-updates-to-support-housing-near-transit/",
+  "image": "/summaries/toronto-transit-zoning-dec2-2026-proposal.svg"
+},
+{
+  "date": "2026-12-03",
+  "time": "08:55",
+  "firstHand": true,
+  "id": "gemini4-live-dec2-2026",
+  "heat": 58,
+  "tags": [
+    "AI工具",
+    "双语沟通",
+    "语音助理"
+  ],
+  "title": "Google发布Gemini 4 Live：可评估双语接待与实时翻译",
+  "source": "Google官方 · 12月2日发布",
+  "summary": "Google于12月2日发布Gemini 4 Live及Gemini 4 Live Translate，称新版降低实时语音等待时间，翻译覆盖70多种语言，并向开发者提供2,000多种预设声音。功能在Gemini应用、Google Translate、Meet和开发平台分批推出，具体可用性取决于产品、资格和推出进度；自定义声音复制另有Tier 3及同意验证要求，不等于普通账户已可用。",
+  "wendyNote": "可评估英文看房问答、中文客户接待和Amy语音体验，但翻译流畅不代表金额、日期或合同含义准确。行动：用虚构的租金、入住日期及停车条件做一段中英双语预约测试，逐项核对数字与遗漏，再决定是否值得接入；本次不调整现有Amy或订阅。",
+  "points": [
+    "12月2日发布；分批推出",
+    "实时翻译70多种语言",
+    "先测试地产金额、日期与术语"
+  ],
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "image": "/summaries/gemini4-live-dec2-2026.svg"
+},
+{
+  "date": "2026-12-03",
+  "time": "08:55",
+  "firstHand": true,
+  "id": "google-ai-search-guide-dec2-2026",
+  "heat": 54,
+  "tags": [
+    "网站获客",
+    "AI搜索",
+    "内容分析"
+  ],
+  "title": "Google更新AI搜索指南：用真实点击判断Insights内容价值",
+  "source": "Google Search Central · 12月2日文档更新",
+  "summary": "Google于12月2日将旧AI features页面整合进AI optimization guide，补充内容控制、出处链接及网站分析指引。新版指南强调原创经验与基础SEO，并建议用Search Console看AI搜索的点击、CTR及主题表现；相关新增报告于12月1日宣布，部分Insights查询分组先向全球部分站点逐步推出，不能假定每个账户立即可见。",
+  "wendyNote": "对Wendy’s Insights，更有价值的是带本地经验的社区、租务及成交解读，以及能否产生咨询；不是只增加通用AI文章。行动：在可访问的Search Console报告中记录最近28天重要文章的展示、点击及咨询线索，选一篇有曝光但点击弱的文章改善标题、日期和原始来源，再比较变化；不将展示量视作客户数。",
+  "points": [
+    "12月2日整合AI搜索指南",
+    "原创本地经验及基础SEO仍重要",
+    "按点击、CTR与咨询评估内容"
+  ],
+  "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+  "image": "/summaries/google-ai-search-guide-dec2-2026.svg"
+},
+{
+  "date": "2026-12-03",
   "time": "07:00",
   "firstHand": true,
   "id": "trreb-nov2026-market-watch",
@@ -31,16 +100,16 @@ export const radarItems: RadarItem[] = [
     "房价"
   ],
   "source": "TRREB Market Watch · 12月3日发布",
-  "title": "TRREB 11月月报：成交4,471套同比跌9.9%，均价跌破100万",
-  "summary": "TRREB 12月3日发布11月Market Watch：GTA成交4,471套，同比跌9.9%、为2月以来最低月成交；季调后环比跌9.2%至4,752套，10个月来最大单月跌幅、3月以来最低。平均成交价$991,853，同比跌4.6%，8月以来首次跌破100万；MLS房价指数同比跌4.4%，基准价$919,000。新挂牌10,207套同比跌8.4%，在售22,396套同比跌7.2%。",
-  "wendyNote": "成交与价格双双走弱，是10月加息后遗症仍在释放，但新挂牌与在售库存同步收缩，供应没有泛滥。Condo基准价跌7.1%至$524,100，仍是议价空间最大的房型；买家继续按成交价还价，卖家定价别贴挂牌价、要贴成交价。",
+  "title": "TRREB十一月月报：GTA成交4,471套，均价$991,853",
+  "summary": "12月3日复核TRREB官方11月Market Watch页面：GTA成交4,471套，同比下降9.9%；新挂牌10,207套，同比下降8.4%。平均成交价$991,853，同比下降4.6%；MLS HPI综合基准指数同比下降4.4%。季调成交、新挂牌及两项价格指标较10月均回落。平均成交价与HPI是不同口径，不能直接当成单套物业价格变动。 官方PDF首页另列416 Condo Apartment成交780套、平均成交价$650,092；这不是全GTA Condo价格或12个月中位数。",
+  "wendyNote": "买家仍可用近期可比成交支持议价，卖家需重新审视定价；全国或GTA平均不能直接套到416某栋Condo、独立屋或学区。行动：为本周活跃买卖客户更新同楼或同社区、同房型的最近成交、在售竞争及持有成本，再调整出价/挂牌建议；不把加息与成交变化写成已证实的单一因果。",
   "points": [
-    "成交4,471套同比-9.9%",
-    "均价$991,853跌破100万",
-    "Condo基准价跌7.1%"
+    "11月成交4,471套：同比-9.9%",
+    "平均成交价$991,853：同比-4.6%",
+    "416 Condo：780套，均价$650,092"
   ],
   "url": "https://trreb.ca/market-data/market-watch/",
-  "image": "/summaries/trreb-nov2026-market-watch.jpg"
+  "image": "/summaries/trreb-nov2026-market-watch-verified.svg"
 },
 {
   "date": "2026-12-03",
@@ -77,16 +146,16 @@ export const radarItems: RadarItem[] = [
     "WOWA"
   ],
   "source": "WOWA 加拿大房贷利率 · 12月2日更新",
-  "title": "短期固定利率一个月急升：一年期最低4.79%",
-  "summary": "WOWA 12月2日更新：一年期固定最低4.79%，30天升70基点、7天升60基点；二至五年固定最低4.34%–4.39%，30天升8–25基点；五年浮动最低3.59%，30天基本持平。prime仍为4.70%，五年国债收益率3.52%。固定利率随债市先行上行，与12月9日议息结果无关。",
-  "wendyNote": "想锁短期固定的客户注意：一年期利率一个月贵了0.7个点，等议息结果再锁可能更贵。五年固定最低仍为4.34%，与浮动3.59%相差0.75个点，选固定还是浮动要按持有期与罚金条款算，不要只看利率高低。",
+  "title": "短期房贷报价更新：WOWA一年期固定受保贷款最低4.79%",
+  "summary": "WOWA页面标注12月2日12:17 ET更新，其分期限摘要显示一年期固定受保房贷最低4.79%，较30天前高70基点、较7天前高60基点。这里是比价平台所收集的特定资格报价，不是所有贷款方的保证最低价，也不适用于所有首付、出租房、续贷或再融资。页面另有动态卡片与摘要报价差异，本条不将其合并为统一五年期最低价。",
+  "wendyNote": "选一年短期固定的客户不能假定短期一定更便宜；政策利率与贷款方房贷报价不同，固定房贷也受债市、银行定价与预期影响。行动：让贷款顾问按客户保险资格、用途、摊还期及罚金条款提供同日书面报价并确认锁息期限。12月9日央行决定尚未公布，今天不预测锁定时点或保证未来报价方向。",
   "points": [
-    "一年期固定4.79%",
-    "30天升70基点",
-    "五年固定最低4.34%"
+    "12月2日12:17 ET报价快照",
+    "一年期固定受保：4.79%",
+    "30天+70基点；须核实资格"
   ],
   "url": "https://wowa.ca/mortgage-rates",
-  "image": "/summaries/wowa-mortgage-rates-dec02-2026.jpg"
+  "image": "/summaries/wowa-mortgage-rates-dec02-2026-verified.svg"
 },
 {
   "date": "2026-12-03",
