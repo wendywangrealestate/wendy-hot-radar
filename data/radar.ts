@@ -20,6 +20,75 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "date": "2026-12-04",
+  "time": "07:00",
+  "firstHand": true,
+  "id": "cmhc-newbuild-affordability-dec2026",
+  "heat": 74,
+  "tags": [
+    "CMHC",
+    "新建房负担力",
+    "多伦多"
+  ],
+  "title": "CMHC：多伦多单薪家庭几乎买不起新建房，双薪也仅够叠拼",
+  "source": "CMHC · 12月3日新分析",
+  "summary": "CMHC 12月3日发布六大城市新建房负担力分析（2025年数据、17个行业平均收入对照）：多伦多单薪家庭对新建产权房“几乎没有选择”，新建一房租金也只有少数行业负担得起；双薪家庭也仅能负担叠拼排屋和低价排屋。埃德蒙顿12个行业单薪可负担新建排屋；五大城市中，医护行业平均收入者租新建一房需花超三成收入。",
+  "wendyNote": "新建房负担力是多伦多最硬的约束：单薪买家基本被挡在新建市场外，双薪也只能看叠拼和低价排屋。行动：给首购客户讲清楚新建与二手的价格差，优先用二手Condo和排屋的可比成交做预算锚；出租投资看新建租金时，别按挂牌价算回报，先扣掉空置与优惠。",
+  "points": [
+    "多伦多单薪几无新建产权选择",
+    "双薪仅够叠拼与低价排屋",
+    "新建一房租金也超三成收入"
+  ],
+  "url": "https://www.newswire.ca/news-releases/access-to-newly-built-housing-varies-widely-across-canada-s-six-largest-metropolitan-areas-834154834.html",
+  "image": "/summaries/cmhc-newbuild-affordability-dec2026.jpg"
+},
+{
+  "date": "2026-12-04",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "td-final-hike-dec2026",
+  "heat": 72,
+  "tags": [
+    "央行议息",
+    "利率",
+    "TD预测"
+  ],
+  "title": "TD：12月加至2.75%将是本轮最后一次加息，随后暂停",
+  "source": "TD Securities · 12月3日",
+  "summary": "TD Securities 12月3日预计央行12月9日再加息25基点至2.75%，到达中性利率区间中点后结束本轮紧缩，2027年按兵不动；但通胀上行风险偏高，2027年6月行长换届增加不确定性。C.D. Howe智库货币政策小组同日6比3投票支持加息至2.75%，对之后是否再加存在分歧。今早8:30公布的11月就业数据是议息前最后一项关键数据。",
+  "wendyNote": "大行与智库口径趋同：12月加息、随后暂停，但这仍是预测、不是央行决定，今早就业数据可能再改预期。行动：浮动利率与12月续贷客户仍按加息与按兵不动两种情景测算月供，等12月9日09:45公告后再定；不要按预测提前锁息或承诺客户。",
+  "points": [
+    "TD：加至2.75%后暂停",
+    "C.D. Howe 6比3支持加息",
+    "今早8:30就业数据待公布"
+  ],
+  "url": "https://www.fxstreet.com/news/bank-of-canada-final-hike-to-275-expected-in-december-td-securities-202612031600",
+  "image": "/summaries/td-final-hike-dec2026.jpg"
+},
+{
+  "date": "2026-12-04",
+  "time": "07:00",
+  "firstHand": true,
+  "id": "toronto-transit-zoning-draft-dec2026",
+  "heat": 62,
+  "tags": [
+    "Toronto 416",
+    "交通站点",
+    "分区草案"
+  ],
+  "title": "120站区分区草案文本与地图已公布，12月7日首场公众说明会",
+  "source": "Toronto市府 · 12月3日更新",
+  "summary": "市府12月3日技术说明会后，120个交通站点周边的分区附例草案、地图与官方规划修正案已上线供公众查阅；全市线上说明会定于12月7日18:30–20:30，第二场为2027年1月11日。草案延续省批权限：大型地块距站200米内最高30层、200–500米最高20层；邻里街道距站200米内最高6层、其余站区4层。提案新年提交市议会前仍可能调整。",
+  "wendyNote": "草案文本终于能按地址查了：站区买家、业主可先看自家地块落在哪个高度带，再决定是否参与12月7日说明会。行动：给站区附近客户标注拟议高度与现行zoning，提醒草案未通过前不把拟议层数计入售价或开发收益；14个被省暂扣的站区不在本次范围。",
+  "points": [
+    "草案文本与地图已上线",
+    "12月7日首场线上说明会",
+    "站内200米大型地块最高30层"
+  ],
+  "url": "https://www.toronto.ca/city-government/planning-development/planning-studies-initiatives/zoning-for-major-transit-station-areas/",
+  "image": "/summaries/toronto-transit-zoning-draft-dec2026.jpg"
+},
+{
   "date": "2026-12-03",
   "time": "08:55",
   "firstHand": true,
