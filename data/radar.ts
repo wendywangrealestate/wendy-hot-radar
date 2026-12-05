@@ -20,6 +20,52 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "gemini4-durable-cache-dec4-2026",
+  "date": "2026-12-05",
+  "time": "09:00",
+  "source": "Google Gemini API官方更新 · 12月4日；示意图：Hot Radar",
+  "firstHand": true,
+  "tags": [
+    "AI工具",
+    "网站问答",
+    "调用成本"
+  ],
+  "heat": 58,
+  "title": "Gemini API更新：Gemini 4增加SSD隐式缓存，可评估地产FAQ调用成本",
+  "summary": "Google 12月4日更新Gemini API：Gemini 4从内存淘汰的相同请求前缀可在加密SSD中尽力保留最多12小时，无额外缓存存储费；获批零数据保留例外的项目仍只用内存。缓存命中与实际节省并不保证，也不代表所有输入或整个AI服务免费。这是API能力，非消费者聊天订阅优惠。",
+  "wendyNote": "若网站问答实际使用Gemini 4 API，重复的公开社区介绍、FAQ及工具说明可能复用缓存，减少重复输入费用。行动：先确认实际模型，用公开FAQ测试并比较缓存命中、总账单及保留要求，再决定是否采用。",
+  "points": [
+    "12月4日：Gemini 4缓存扩展至SSD",
+    "尽力保留最多12小时，无额外存储费",
+    "公开FAQ先测命中与实际总费用"
+  ],
+  "image": "/summaries/brief-dec5-gemini.svg",
+  "url": "https://aistudio.google.com/docs/changelog#12-04-2026"
+},
+{
+  "id": "vercel-drives-snapshots-dec4-2026",
+  "date": "2026-12-05",
+  "time": "09:00",
+  "source": "Vercel官方Changelog · 12月4日；示意图：Hot Radar",
+  "firstHand": true,
+  "tags": [
+    "网站技术",
+    "内容恢复",
+    "成本核查"
+  ],
+  "heat": 45,
+  "title": "Vercel Drives新增命名快照：可保留内容检查点，需计入存储费用",
+  "summary": "Vercel 12月4日发布Drives命名快照：保存Drive当时内容的只读副本，之后写入不会改变该副本；可挂载到多个Sandbox或分叉成新的可写Drive。功能面向Hobby、Pro和Enterprise，快照按实际使用容量持续收取Drive存储费直至删除。它仅覆盖相应Drive内容，不等于整个网站或数据库自动备份。",
+  "wendyNote": "若日后用Vercel Drives存放社区资料或AI生成内容，可在批量编辑前保存检查点，降低内容误改后的恢复成本；尚未确认Wendy网站使用Drives。行动：请维护人员先核对实际存储架构及已有恢复机制，再评估此功能和存储费用，避免重复付费。",
+  "points": [
+    "12月4日：Drive可保存命名检查点",
+    "只读副本可分叉，按容量计费",
+    "先核对网站是否实际使用Drives"
+  ],
+  "image": "/summaries/brief-dec5-vercel.svg",
+  "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots"
+},
+{
   "date": "2026-12-05",
   "time": "07:00",
   "firstHand": false,
@@ -47,46 +93,46 @@ export const radarItems: RadarItem[] = [
   "time": "07:00",
   "firstHand": false,
   "id": "reuters-boc-poll-dec2026",
-  "heat": 70,
+  "heat": 97,
   "tags": [
     "央行议息",
     "利率预测",
     "房价展望"
   ],
-  "title": "路透调查：12月加息至2.75%几成定局，半数经济学家料明年再加一次",
-  "source": "Reuters · 12月4日",
-  "summary": "路透12月4日调查：30位经济学家中24位预计央行12月9日加息25基点至2.75%；28位受访者中15位预计2027年上半年至少再加一次、随后稳定在3.00%，市场定价甚至计入年底前三次以上加息。另有调查预计全国房价今年跌1.8%、2027年仅涨1.1%。",
-  "wendyNote": "与TD“加完就停”的判断不同，路透调查显示市场对2027年再加息的预期更强，浮动利率客户不能只按“最后一次”做计划。行动：12月9日09:45等央行公告再定；给客户同时算2.75%与3.00%两档月供，房价预期上别承诺2027年反弹。",
+  "title": "路透新调查：24/30经济学家预计12月9日加息；央行尚未决定",
+  "source": "Reuters（Kitco转载）12月4日 · 12月5日复核；示意图：Hot Radar",
+  "summary": "路透12月4日调查中，30位经济学家有24位预计加拿大央行12月9日加息25基点至2.75%；另一个问题的28位受访者中，15位预计2027年上半年至少再加一次。这是调查预测，并非已公布的央行决定。央行官网当前隔夜目标利率为2.50%，下一决定日期12月9日；政策利率不是贷款机构向客户提供的房贷利率。",
+  "wendyNote": "新的调查共识会影响买家、续贷及浮息客户的预期，但不能据此承诺实际报价或月供走势。行动：让贷款顾问按客户实际合同利率和最新书面报价，比较利率不变与上升25基点的预算情景，并核对锁息期限；12月9日公告后再更新。",
   "points": [
-    "24/30经济学家料12月加息",
-    "半数料明年上半年再加一次",
-    "全国房价今年料跌1.8%"
+    "24/30受访者预测12月加25基点",
+    "现行政策利率2.50%，尚未决定",
+    "房贷预算须使用客户实际报价"
   ],
   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year",
-  "image": "/summaries/reuters-boc-poll-dec2026.jpg"
+  "image": "/summaries/brief-dec5-boc.svg"
 },
 {
   "date": "2026-12-04",
   "time": "09:00",
   "firstHand": true,
   "id": "statcan-nov-jobs-dec4-2026",
-  "heat": 96,
+  "heat": 94,
   "tags": [
     "就业实绩",
     "央行背景",
     "房贷预算"
   ],
-  "title": "今早就业：全国新增24,000个职位，安省就业基本持平",
-  "source": "Statistics Canada · 12月4日08:30发布",
-  "summary": "统计局12月4日08:30公布11月劳动力调查：全国就业增加24,000（+0.1%），失业率下降0.3个百分点至6.4%。下降同时受寻找工作人数减少57,000影响；就业率仍为60.5%，参与率降至64.7%。安省就业连续第四个月基本持平，失业率7.2%；多伦多单月减少21,200个岗位，失业率升至7.6%。雇员平均时薪同比增2.4%。全国就业改善不代表安省或每个行业同步复苏。",
-  "wendyNote": "这是12月9日央行决定前的新实绩，但不能据一份报告保证加息或房贷报价方向。当前央行政策利率2.50%，不同于客户实际固定/浮动房贷利率。行动：本周出价及续贷客户让贷款顾问复核书面报价、锁息期限、收入资料与月供情景，仍按本地成交和客户预算决策。",
+  "title": "就业地方分项：Toronto CMA 11月估计减少21,200人，须注意抽样波动",
+  "source": "Statistics Canada · 12月4日发布，12月5日核对月度表8；示意图：Hot Radar",
+  "summary": "统计局12月4日发布11月劳动力调查：全国就业增加约24,000人，失业率6.4%；安省就业基本持平，失业率7.2%。季调月度表8显示Toronto CMA就业估计较10月减少21,200人、失业率由7.4%升至7.6%；月度就业变动的标准误为23,500人，不能凭单月估计认定趋势。CMA是统计都会区，不等同416市界；不要与表7的三个月移动平均数混用。",
+  "wendyNote": "全国标题不能直接代表Toronto买家及租客收入状况，地方月度数据也有明显抽样不确定性。行动：买卖客户重新核对收入与融资预算；租赁申请按一致标准核实收入、资金及付款能力，成交或租金定价仍用本社区同类近期成交。",
   "points": [
-    "11月全国就业+24,000",
-    "失业率6.4%；求职人数亦减少",
-    "安省就业基本持平，失业率7.2%"
+    "Toronto CMA月度就业估计−21,200",
+    "失业率7.6%；CMA不等于416",
+    "变动标准误23,500，单月须审慎"
   ],
-  "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
-  "image": "/summaries/statcan-nov-jobs-dec4-2026.svg"
+  "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/t008a-eng.htm",
+  "image": "/summaries/brief-dec5-jobs.svg"
 },
 {
   "date": "2026-12-04",
@@ -1860,7 +1906,7 @@ export const radarItems: RadarItem[] = [
 },
 {
   "id": "toronto-tax-rent-reduction-dec2026-watch",
-  "heat": 65,
+  "heat": 77,
   "tags": [
     "租务规则",
     "年末核查",
@@ -1870,11 +1916,11 @@ export const radarItems: RadarItem[] = [
   "summary": "多伦多市府现行指引说明，符合条件的出租物业若年度地税降幅超过2.49%，可触发RTA第131条下的自动减租；市府向租客发通知的年度期限为12月15日，减租通常12月31日生效。租金降幅并不等于地税降幅，须按物业税类乘15%或20%计算并核对适用条件。这是既有规则的年末观察，不是今日新政策，也不是所有出租屋统一减租。",
   "wendyNote": "租赁续约、出租物业买卖及收益估算，应核对合法租金有没有受税务通知影响。行动：请房东核对2025及2026地税单和市府通知，将适用变动交专业人士确认后更新租金记录。",
   "url": "https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/rent-reduction/",
-  "source": "多伦多市府现行指引 · 12月15日及31日观察；示意图：本简报依据官方规则制作",
+  "source": "多伦多市府现行指引 · 12月5日复核；12月15日/31日期限观察；示意图：Hot Radar",
   "date": "2026-11-23",
   "time": "08:25",
   "firstHand": true,
-  "image": "/summaries/toronto-tax-rent-reduction-dec2026-watch.svg",
+  "image": "/summaries/brief-dec5-rent.svg",
   "points": [
     "有条件：地税降幅超过2.49%",
     "12月15日通知；12月31日生效",
