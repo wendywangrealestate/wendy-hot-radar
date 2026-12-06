@@ -20,50 +20,73 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "google-favorites-labels-dec4-2026",
+  "date": "2026-12-06",
+  "time": "08:40",
+  "firstHand": true,
+  "heat": 49,
+  "tags": [
+    "网站获客",
+    "AI搜索",
+    "读者留存"
+  ],
+  "source": "Google Search Central · 12月4日文档更新，12月6日核实；示意图：Hot Radar",
+  "title": "Google更新Favorites按钮说明：Insights可评估读者收藏入口，先查站点资格",
+  "summary": "Google于12月4日为Favorites按钮文档新增default、source、creator三种标签选项及新的google-favorites-btn属性；旧属性实现仍可继续工作。官方指引说明，用户收藏站点后，该用户在Top Stories或AI Mode/AI Overviews更可能看到相关内容；这不是全站排名提升保证。仅域名或子域名可作为收藏对象，/insights等子目录不单独适用；AI功能展示另有站点资格要求。",
+  "wendyNote": "对持续发布本地原创解读的Insights，这是读者留存和AI搜索展示的可评估入口，适用性比单纯增加文章数量更重要。行动：先在官方Favorites工具查实际域名是否可选，再评估是否需要入口及如何衡量回访；本轮仅报道，不改网站布局。",
+  "points": [
+    "12月4日新增按钮标签及属性说明",
+    "域名/子域名适用，非单独/insights目录",
+    "先核资格；个性化展示不保证排名"
+  ],
+  "url": "https://developers.google.com/search/docs/appearance/favorites",
+  "image": "/summaries/brief-dec6-google.svg"
+},
+{
   "date": "2026-12-06",
   "time": "07:00",
   "firstHand": false,
   "id": "valery-foreign-buyers-condo-supply-dec2026",
-  "heat": 72,
+  "heat": 88,
   "tags": [
     "海外买家禁令",
     "新盘供应",
     "Condo转售"
   ],
-  "title": "2026年多伦多仅4个Condo新盘开盘，海外买家新房豁免仍无细则",
-  "source": "Valery Research · 12月1日",
-  "summary": "Valery Research 12月1日研究：2026年多伦多市仅4个Condo项目开盘，2018年为77个；1–11月多伦多市Condo转售中位价$573,720，较2022年同期跌20.2%，成交11,500套、跌30.3%，平均38天售出。联邦预算拟把海外买家禁令延至2029年1月1日并豁免新房，但法案C-42未含豁免细则，部长称明年才启动规管程序；多伦多海外买家税仍为35%。",
-  "wendyNote": "新盘几近停摆、转售价回到2019年水平，意味着未来几年新Condo供应会断档，但短期买家仍有议价空间。行动：买转售Condo按中位价$573,720与每平方英尺$699–$802锚定出价；楼花要等豁免细则与开发商融资落地再谈，别为“海外买家回归”提前加价。",
+  "title": "海外买家政策观察：C-42到参院三读阶段，新房豁免不能当作已生效",
+  "source": "加拿大国会/财政部；Valery 12月1日研究 · 12月6日复核；示意图：Hot Radar",
+  "summary": "12月6日核对国会官方页面：C-42于12月3日完成参议院二读，目前处于三读阶段，不能写成已获御准。财政部11月16日说明，拟将针对外国人购买现有住宅的禁令延至2029年1月1日，新住宅豁免另走规管程序；这些政策意向不等于新房购买资格已放开。Valery 12月1日研究按Red Bricks记录统计，截至12月1日Toronto市2026年Condo新盘开盘4个（2018年77个）；这是第三方项目记录口径，不应写成全年最终数字或官方供应总量。",
+  "wendyNote": "海外客户的购买资格和税务成本须逐案核实，不能把拟议豁免作为推荐楼花或提前签约的依据，也不能凭开盘数量保证未来涨价。行动：带海外客户出价前，把身份、工签有效期、物业类别与现行豁免条件交律师确认，并另核税务；等待正式生效文本。",
   "points": [
-    "2026年多伦多仅4个Condo开盘",
-    "转售中位价较2022年跌20.2%",
-    "新房豁免无细则，税仍35%"
+    "12月3日完成参院二读，现三读阶段",
+    "新住宅豁免仍须规管，不等于已生效",
+    "项目记录：截至12月1日开盘4个"
   ],
   "url": "https://valery.ca/research/foreign-buyers-pre-construction-lessons-from-australia/",
-  "image": "/summaries/valery-foreign-buyers-condo-supply-dec2026.jpg"
+  "image": "/summaries/brief-dec6-policy.svg"
 },
 {
   "date": "2026-12-06",
   "time": "07:00",
   "firstHand": false,
   "id": "pureproperty-toronto-dec2026-price-cuts",
-  "heat": 60,
+  "heat": 78,
   "tags": [
     "降价潮",
     "多伦多成交",
     "2027展望"
   ],
-  "title": "多伦多近三月成交5,924套，在售房源28%已降价、中位降幅8.3%",
-  "source": "PureProperty · 12月5日更新",
-  "summary": "PureProperty 12月5日更新的多伦多12月报告（MLS数据）：9–11月成交5,924套，同比增13%；三月平均中位售价$825,764，同比跌2.2%，较2025年4–6月高点低10.7%。过去12个月73%的成交低于首挂价，中位低3.2%；目前在售10,242套中28%已降价，中位降幅8.3%。四大机构对安省2027年房价预测为+0.6%至+2.3%。",
-  "wendyNote": "成交量回升但价格仍在让步，降价已成常态而非个案。行动：卖家首挂价一步到位比先高后降更省时间；买家看到“已降价”标签别直接当底价，仍以近三个月同户型成交核价。",
+  "title": "Toronto定价观察：第三方样本28%在售房源曾降价",
+  "source": "PureProperty动态页面 · 12月6日读取，页面标注12月4日更新；示意图：Hot Radar",
+  "summary": "12月6日读取PureProperty Toronto动态页面，当前版本标注12月4日更新：28%在售房源曾降价，这部分房源的中位降幅8.3%；过去12个月成交中73%低于首挂价，相关中位差幅3.2%。这是第三方基于MLS数据的自行统计，不是TRREB官方降价率。滚动页面的成交总数、在售数和更新时间在不同读取版本间略有差异，因此本次不以其作为固定官方总量，保留原ID更新口径说明。",
+  "wendyNote": "降价比例说明卖家需要面对在售竞争，但不能把样本中位降幅当作每套房应砍的幅度。行动：对本周416活跃房源重新拉取同楼或同社区近期成交、首挂价与降价轨迹，再调整挂牌价或报价。",
   "points": [
-    "9–11月成交5,924套、同比+13%",
-    "73%成交低于首挂价3.2%",
-    "在售28%已降价、中位降8.3%"
+    "第三方样本：28%在售房源曾降价",
+    "降价房源中位降幅8.3%",
+    "按同楼近期成交核价，不套统一折扣"
   ],
   "url": "https://www.pureproperty.ca/data/housing-market/toronto",
-  "image": "/summaries/pureproperty-toronto-dec2026-price-cuts.jpg"
+  "image": "/summaries/brief-dec6-pricing.svg"
 },
 {
   "date": "2026-12-06",
@@ -77,16 +100,16 @@ export const radarItems: RadarItem[] = [
     "拖欠信号"
   ],
   "title": "多伦多法拍在售71套，较30天前增18%，中位要价$699,900",
-  "source": "HomeLeader Realty · 12月6日06:15更新",
-  "summary": "HomeLeader 12月6日06:15更新：多伦多在售法拍房71套，较30天前多11套（+18%）；近30天新增23套、售出8套、11套未售下架；中位要价$699,900，中位在市55天，16套已降价、中位降幅7.4%。这是经纪公司按公开挂牌备注识别的样本，不是TRREB官方法拍统计，也不等于违约或法院收楼总数。",
-  "wendyNote": "法拍量仍在缓慢爬升，但绝对数仍小、不足以定义市场。行动：把它当作还款压力的温度计而非抄底信号；对个别法拍房源先查欠款与维修状况，现状出售、交割期短，报价前先与贷款顾问确认。",
+  "source": "HomeLeader自有挂牌追踪 · 12月6日复核；读取页面版本标注12月5日22:45；示意图：Hot Radar",
+  "summary": "12月6日读取HomeLeader Toronto Power of Sale追踪页，版本标注12月5日22:45：在售71套，较30天前多11套（+18%）；近30天新增23套、售出8套、11套未售下架，中位要价$699,900。这是该公司按挂牌备注识别并去重的自有样本，不是TRREB官方违约或法院收楼总数；滚动页面更新时间及在市天数会随刷新变化，本条不将不同快照混写成固定统计。",
+  "wendyNote": "该样本提示部分业主融资压力，不能证明整个市场出现抛售潮或每套法拍都有折扣。行动：如客户看中个别Power of Sale房源，先让律师审核附表、产权及交割条件，并核实贷款与维修预算，再报价。",
   "points": [
-    "在售71套，较30天前+18%",
-    "近30天新增23套、售出8套",
-    "中位要价$699,900、在市55天"
+    "追踪样本在售71套，较30天前+18%",
+    "中位要价$699,900，不是成交价",
+    "挂牌备注样本，非官方违约总数"
   ],
   "url": "https://homeleaderrealty.com/power-of-sale-tracker/toronto/",
-  "image": "/summaries/homeleader-toronto-pos-dec06-2026.jpg"
+  "image": "/summaries/brief-dec6-pos.svg"
 },
 {
   "id": "gemini4-durable-cache-dec4-2026",
@@ -898,14 +921,14 @@ export const radarItems: RadarItem[] = [
   "time": "08:30",
   "firstHand": true,
   "id": "cmhc-rental-report-dec8-2026-watch",
-  "heat": 64,
+  "heat": 75,
   "tags": [
     "Toronto租赁",
     "CMHC日程",
     "未来观察"
   ],
   "title": "租赁数据观察：CMHC年度Rental Market Report计划12月8日发布",
-  "source": "CMHC官方Reports Calendar · 11月30日复核",
+  "source": "CMHC官方Reports Calendar · 12月6日复核；下周观察；示意图：Hot Radar",
   "summary": "CMHC官方报告日程列明，下一份Rental Market Report计划于2026年12月8日发布，上次发布日期为2025年12月11日；官方提示日期可能调整。今天尚未公布该年度报告的新空置率或租金结果，不能把第三方挂牌或滚动租约数据写成这份官方报告。",
   "wendyNote": "Toronto及GTA房东的租金、空置期和续租预算值得在报告发布后再用当地指标核对。行动：先记录现有房源的实际租金、空置天数及同楼近期成交租约，报告发布后比较相应地区、房型和统计口径，避免把全市均值直接套到单套房。",
   "points": [
@@ -914,7 +937,7 @@ export const radarItems: RadarItem[] = [
     "先整理同楼租约与空置期"
   ],
   "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/news-releases-reports-calendar",
-  "image": "/summaries/cmhc-rental-report-dec8-2026-watch-nov30.svg"
+  "image": "/summaries/brief-dec6-rental.svg"
 },
 {
   "date": "2026-11-30",
