@@ -20,6 +20,75 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "date": "2026-12-06",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "valery-foreign-buyers-condo-supply-dec2026",
+  "heat": 72,
+  "tags": [
+    "海外买家禁令",
+    "新盘供应",
+    "Condo转售"
+  ],
+  "title": "2026年多伦多仅4个Condo新盘开盘，海外买家新房豁免仍无细则",
+  "source": "Valery Research · 12月1日",
+  "summary": "Valery Research 12月1日研究：2026年多伦多市仅4个Condo项目开盘，2018年为77个；1–11月多伦多市Condo转售中位价$573,720，较2022年同期跌20.2%，成交11,500套、跌30.3%，平均38天售出。联邦预算拟把海外买家禁令延至2029年1月1日并豁免新房，但法案C-42未含豁免细则，部长称明年才启动规管程序；多伦多海外买家税仍为35%。",
+  "wendyNote": "新盘几近停摆、转售价回到2019年水平，意味着未来几年新Condo供应会断档，但短期买家仍有议价空间。行动：买转售Condo按中位价$573,720与每平方英尺$699–$802锚定出价；楼花要等豁免细则与开发商融资落地再谈，别为“海外买家回归”提前加价。",
+  "points": [
+    "2026年多伦多仅4个Condo开盘",
+    "转售中位价较2022年跌20.2%",
+    "新房豁免无细则，税仍35%"
+  ],
+  "url": "https://valery.ca/research/foreign-buyers-pre-construction-lessons-from-australia/",
+  "image": "/summaries/valery-foreign-buyers-condo-supply-dec2026.jpg"
+},
+{
+  "date": "2026-12-06",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "pureproperty-toronto-dec2026-price-cuts",
+  "heat": 60,
+  "tags": [
+    "降价潮",
+    "多伦多成交",
+    "2027展望"
+  ],
+  "title": "多伦多近三月成交5,924套，在售房源28%已降价、中位降幅8.3%",
+  "source": "PureProperty · 12月5日更新",
+  "summary": "PureProperty 12月5日更新的多伦多12月报告（MLS数据）：9–11月成交5,924套，同比增13%；三月平均中位售价$825,764，同比跌2.2%，较2025年4–6月高点低10.7%。过去12个月73%的成交低于首挂价，中位低3.2%；目前在售10,242套中28%已降价，中位降幅8.3%。四大机构对安省2027年房价预测为+0.6%至+2.3%。",
+  "wendyNote": "成交量回升但价格仍在让步，降价已成常态而非个案。行动：卖家首挂价一步到位比先高后降更省时间；买家看到“已降价”标签别直接当底价，仍以近三个月同户型成交核价。",
+  "points": [
+    "9–11月成交5,924套、同比+13%",
+    "73%成交低于首挂价3.2%",
+    "在售28%已降价、中位降8.3%"
+  ],
+  "url": "https://www.pureproperty.ca/data/housing-market/toronto",
+  "image": "/summaries/pureproperty-toronto-dec2026-price-cuts.jpg"
+},
+{
+  "date": "2026-12-06",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "homeleader-toronto-pos-dec06-2026",
+  "heat": 55,
+  "tags": [
+    "法拍房",
+    "多伦多",
+    "拖欠信号"
+  ],
+  "title": "多伦多法拍在售71套，较30天前增18%，中位要价$699,900",
+  "source": "HomeLeader Realty · 12月6日06:15更新",
+  "summary": "HomeLeader 12月6日06:15更新：多伦多在售法拍房71套，较30天前多11套（+18%）；近30天新增23套、售出8套、11套未售下架；中位要价$699,900，中位在市55天，16套已降价、中位降幅7.4%。这是经纪公司按公开挂牌备注识别的样本，不是TRREB官方法拍统计，也不等于违约或法院收楼总数。",
+  "wendyNote": "法拍量仍在缓慢爬升，但绝对数仍小、不足以定义市场。行动：把它当作还款压力的温度计而非抄底信号；对个别法拍房源先查欠款与维修状况，现状出售、交割期短，报价前先与贷款顾问确认。",
+  "points": [
+    "在售71套，较30天前+18%",
+    "近30天新增23套、售出8套",
+    "中位要价$699,900、在市55天"
+  ],
+  "url": "https://homeleaderrealty.com/power-of-sale-tracker/toronto/",
+  "image": "/summaries/homeleader-toronto-pos-dec06-2026.jpg"
+},
+{
   "id": "gemini4-durable-cache-dec4-2026",
   "date": "2026-12-05",
   "time": "09:00",
