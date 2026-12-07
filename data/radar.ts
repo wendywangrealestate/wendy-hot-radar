@@ -43,6 +43,75 @@ export const radarItems: RadarItem[] = [
   "image": "/summaries/brief-dec6-google.svg"
 },
 {
+  "date": "2026-12-07",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "ratehub-bond-yields-fixed-dec2026",
+  "heat": 66,
+  "tags": [
+    "房贷利率",
+    "债券收益率",
+    "央行议息"
+  ],
+  "title": "债券收益率逼近战时高点，固定房贷利率面临上行压力",
+  "source": "Ratehub.ca · 12月7日",
+  "summary": "Ratehub.ca 12月7日提示：3年与5年期加拿大国债收益率本周急升，距伊朗战争期间高点仅10个基点；收益率再升，固定房贷利率将跟涨。当前多伦多最优高成数5年固定利率4.34%、5年浮动3.65%；市场预计12月9日央行议息后浮动利率至少再升25个基点。",
+  "wendyNote": "固定利率看债券收益率、浮动利率看央行，两条线都在往上走。行动：正在锁息或续贷的客户先拿120天锁息报价保底，别等12月9日议息后再比价；浮动利率客户按加25个基点重算月供再决定。",
+  "points": [
+    "3/5年期国债收益率急升",
+    "距伊朗战争高点仅10基点",
+    "最优5年固定利率4.34%"
+  ],
+  "url": "https://www.ratehub.ca/mortgage-rates-toronto",
+  "image": "/summaries/ratehub-bond-yields-fixed-dec2026.jpg"
+},
+{
+  "date": "2026-12-07",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "condoconnect-toronto-condo-dec2026",
+  "heat": 64,
+  "tags": [
+    "Condo市场",
+    "成交价",
+    "租金回报"
+  ],
+  "title": "多伦多Condo 90天成交中位价$560,000，同比跌6.3%",
+  "source": "Condo Connect · 12月1日数据",
+  "summary": "Condo Connect 12月1日多伦多Condo报告：90天内成交2,847套、同比少15%，中位成交价$560,000、同比跌6.3%；在售5,523套、中位要价$588,400，中位成交为最终要价的96.6%、13%高于要价成交。90天10,575宗租赁中位租金$2,500/月，中位管理费$717/月。",
+  "wendyNote": "成交量与价格双双回落，但九成以上成交仍接近要价，说明不是恐慌抛售而是议价市场。行动：买家按中位价$560,000锚定出价；投资者扣掉$717管理费后毛收益率约3.8%，先算净现金流再谈入手。",
+  "points": [
+    "90天成交2,847套、同比-15%",
+    "中位成交价$560,000",
+    "中位租金$2,500/月"
+  ],
+  "url": "https://condoconnect.com/blog/toronto-condo-market-report-december-2026",
+  "image": "/summaries/condoconnect-toronto-condo-dec2026.jpg"
+},
+{
+  "date": "2026-12-07",
+  "time": "07:00",
+  "firstHand": false,
+  "id": "nestabode-gta-rent-dec2026",
+  "heat": 62,
+  "tags": [
+    "租赁市场",
+    "租金",
+    "GTA"
+  ],
+  "title": "GTA 12月租金快照：中位要价$2,550，一房Condo多伦多$2,300",
+  "source": "NestAbode · 12月1日MLS数据",
+  "summary": "NestAbode 12月1日GTA租金报告（TRREB MLS挂牌要价）：在租14,180套，中位要价$2,550/月，一房$1,999、两房$2,475，环比基本持平；Condo一房要价$2,250、两房$2,650。多伦多市一房Condo要价$2,300、两房$2,700；在租量较11月少98套。",
+  "wendyNote": "要价租金连续横盘，租客选择仍多、房东议价空间有限。行动：租客看一房Condo按$2,300锚定还价；房东挂牌别高于同区中位价，空置一周的损失比每月多租$50更大；注意这是要价、不是最终成交租金。",
+  "points": [
+    "GTA在租14,180套",
+    "中位要价$2,550/月",
+    "多伦多一房Condo$2,300"
+  ],
+  "url": "https://nestabode.com/rent-report/",
+  "image": "/summaries/nestabode-gta-rent-dec2026.jpg"
+},
+{
   "date": "2026-12-06",
   "time": "07:00",
   "firstHand": false,
