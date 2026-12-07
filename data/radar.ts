@@ -20,6 +20,52 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "claude-sonnet46-dec8-2026-watch",
+  "date": "2026-12-07",
+  "time": "08:15",
+  "source": "Anthropic官方 · 11月24日公告；12月8日期限观察；示意图：Hot Radar",
+  "firstHand": true,
+  "heat": 66,
+  "tags": [
+    "AI工具",
+    "模型迁移",
+    "期限观察"
+  ],
+  "title": "明日AI工具观察：Claude个人版Sonnet 4.6于12月8日退出模型选择器",
+  "summary": "Anthropic 11月24日公告称，12月8日Sonnet 4.6将从Free、Pro、Max及Ultra个人套餐的聊天/Cowork模型选择器移除；原聊天不会删除，继续时会逐步转到Sonnet 5.5或默认模型，但部分聊天及任务不会自行切换。Claude Code、Team、Enterprise及Claude API不在本次变更范围。属于明日既定变更观察，并非今天新发布或全部API停用。",
+  "wendyNote": "若地产文案、双语翻译或日常整理流程实际用上述个人版模型，应先检查迁移后输出是否符合原格式；尚未确认Wendy使用它。行动：如适用，今天逐项检查相关聊天和任务的模型选择，并用一段公开房源文案复测，不凭公告自行改现有自动化。",
+  "points": [
+    "12月8日：个人版选择器移除Sonnet 4.6",
+    "聊天不删除，部分任务须检查切换",
+    "Claude Code/团队版/API不在此次范围"
+  ],
+  "image": "/summaries/brief-dec7-claude.svg",
+  "url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector"
+},
+{
+  "id": "fish-audio-gateway-dec31-2026-watch",
+  "date": "2026-12-07",
+  "time": "08:15",
+  "source": "Vercel官方 · 12月2日发布；12月31日优惠期限观察；示意图：Hot Radar",
+  "firstHand": true,
+  "heat": 50,
+  "tags": [
+    "网站语音",
+    "视频字幕",
+    "AI成本"
+  ],
+  "title": "网站语音工具近期更新：Fish Audio两模型经AI Gateway免费至12月31日",
+  "summary": "Vercel 12月2日宣布，Fish Audio S3 Pro文字转语音与Transcribe 2 Pro录音转文字接入AI Gateway，两模型免费至12月31日；转写支持说话者区分和逐词时间段。另有s3-pro-free端点，速度较慢、无延迟或在线率保证，官方建议用于批量工作而非实时语音。优惠仅针对指定模型渠道，不等于网站托管、电话或整个语音服务免费。",
+  "wendyNote": "可评估公开看房说明配音、短视频字幕或网站语音样稿，先验证中文地址、金额和日期的效果；不能据促销判断Amy现有服务可免费替换。行动：用公开脚本做小样，比较准确度、延迟及到期后成本，再决定是否值得采用，本轮不改订阅或网站服务。",
+  "points": [
+    "12月2日发布，指定模型免费至12月31日",
+    "配音与录音转写，可试公开营销素材",
+    "慢速free端点不保证实时体验"
+  ],
+  "image": "/summaries/brief-dec7-audio.svg",
+  "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+},
+{
   "id": "google-favorites-labels-dec4-2026",
   "date": "2026-12-06",
   "time": "08:40",
@@ -47,70 +93,48 @@ export const radarItems: RadarItem[] = [
   "time": "07:00",
   "firstHand": false,
   "id": "ratehub-bond-yields-fixed-dec2026",
-  "heat": 66,
+  "heat": 94,
   "tags": [
     "房贷利率",
     "债券收益率",
     "央行议息"
   ],
-  "title": "债券收益率逼近战时高点，固定房贷利率面临上行压力",
-  "source": "Ratehub.ca · 12月7日",
-  "summary": "Ratehub.ca 12月7日提示：3年与5年期加拿大国债收益率本周急升，距伊朗战争期间高点仅10个基点；收益率再升，固定房贷利率将跟涨。当前多伦多最优高成数5年固定利率4.34%、5年浮动3.65%；市场预计12月9日央行议息后浮动利率至少再升25个基点。",
-  "wendyNote": "固定利率看债券收益率、浮动利率看央行，两条线都在往上走。行动：正在锁息或续贷的客户先拿120天锁息报价保底，别等12月9日议息后再比价；浮动利率客户按加25个基点重算月供再决定。",
+  "title": "议息前房贷报价更新：受保5年固定4.34%、浮动3.65%，均须核资格",
+  "source": "Ratehub报价表12月6日18:20；央行官网12月7日复核；示意图：Hot Radar",
+  "summary": "Ratehub Toronto报价页于12月6日18:20更新，12月7日FAQ列最低高成数（受保）5年固定4.34%、5年浮动3.65%；这是特定条件下的比较平台报价，不是人人可获的利率。该平台提示债券收益率上升可能推高固定报价，并预计12月9日议息后浮动报价上行；这是其判断，不是央行已作决定。央行官方当前隔夜目标利率仍为2.50%，下一决定日期12月9日；政策利率不同于贷款报价。",
+  "wendyNote": "买家和续贷客户应同时核固定与浮动方案，不能把央行利率直接代入月供。行动：请贷款顾问提供适用客户的书面报价，核实锁息期限、受保资格、提前还款条款，并按实际合同比较不变与上升25基点的预算。",
   "points": [
-    "3/5年期国债收益率急升",
-    "距伊朗战争高点仅10基点",
-    "最优5年固定利率4.34%"
+    "报价快照：受保固定4.34% / 浮动3.65%",
+    "央行政策利率仍2.50%，12月9日待决定",
+    "锁息及资格以客户书面报价为准"
   ],
   "url": "https://www.ratehub.ca/mortgage-rates-toronto",
-  "image": "/summaries/ratehub-bond-yields-fixed-dec2026.jpg"
+  "image": "/summaries/brief-dec7-rates.svg"
 },
 {
   "date": "2026-12-07",
   "time": "07:00",
   "firstHand": false,
   "id": "condoconnect-toronto-condo-dec2026",
-  "heat": 64,
+  "heat": 81,
   "tags": [
     "Condo市场",
     "成交价",
     "租金回报"
   ],
-  "title": "多伦多Condo 90天成交中位价$560,000，同比跌6.3%",
-  "source": "Condo Connect · 12月1日数据",
-  "summary": "Condo Connect 12月1日多伦多Condo报告：90天内成交2,847套、同比少15%，中位成交价$560,000、同比跌6.3%；在售5,523套、中位要价$588,400，中位成交为最终要价的96.6%、13%高于要价成交。90天10,575宗租赁中位租金$2,500/月，中位管理费$717/月。",
-  "wendyNote": "成交量与价格双双回落，但九成以上成交仍接近要价，说明不是恐慌抛售而是议价市场。行动：买家按中位价$560,000锚定出价；投资者扣掉$717管理费后毛收益率约3.8%，先算净现金流再谈入手。",
+  "title": "近期Condo数据：Toronto 90天成交中位价$560,000，须与同楼成交核对",
+  "source": "Condo Connect · 12月1日报告，12月7日复核；示意图：Hot Radar",
+  "summary": "Condo Connect 12月1日Toronto报告统计此前90天：成交2,847套，同比减少15%，成交中位价$560,000、同比下降6.3%；中位成交价为最终要价的96.6%，13%高于要价成交；租赁中位租金$2,500/月。属于第三方汇总的Toronto Condo样本，不是今日新增成交，也不能与TRREB单月均价或其他房型直接比较。管理费须查具体单位，不能把不同样本的租金、售价及管理费中位数组合为单套实际投资收益。",
+  "wendyNote": "本地Condo买卖与出租预算值得同时核对，但全市中位数不能作为每套房统一报价锚。行动：为客户筛同楼同户型近期成交及租约，加入该单位实际管理费、地税、融资、维修和空置预算后再出价。",
   "points": [
-    "90天成交2,847套、同比-15%",
-    "中位成交价$560,000",
-    "中位租金$2,500/月"
+    "12月1日报告：此前90天成交2,847套",
+    "成交中位$560,000；租金中位$2,500",
+    "全市中位数不能当单套价格或收益率"
   ],
   "url": "https://condoconnect.com/blog/toronto-condo-market-report-december-2026",
-  "image": "/summaries/condoconnect-toronto-condo-dec2026.jpg"
+  "image": "/summaries/brief-dec7-condo.svg"
 },
-{
-  "date": "2026-12-07",
-  "time": "07:00",
-  "firstHand": false,
-  "id": "nestabode-gta-rent-dec2026",
-  "heat": 62,
-  "tags": [
-    "租赁市场",
-    "租金",
-    "GTA"
-  ],
-  "title": "GTA 12月租金快照：中位要价$2,550，一房Condo多伦多$2,300",
-  "source": "NestAbode · 12月1日MLS数据",
-  "summary": "NestAbode 12月1日GTA租金报告（TRREB MLS挂牌要价）：在租14,180套，中位要价$2,550/月，一房$1,999、两房$2,475，环比基本持平；Condo一房要价$2,250、两房$2,650。多伦多市一房Condo要价$2,300、两房$2,700；在租量较11月少98套。",
-  "wendyNote": "要价租金连续横盘，租客选择仍多、房东议价空间有限。行动：租客看一房Condo按$2,300锚定还价；房东挂牌别高于同区中位价，空置一周的损失比每月多租$50更大；注意这是要价、不是最终成交租金。",
-  "points": [
-    "GTA在租14,180套",
-    "中位要价$2,550/月",
-    "多伦多一房Condo$2,300"
-  ],
-  "url": "https://nestabode.com/rent-report/",
-  "image": "/summaries/nestabode-gta-rent-dec2026.jpg"
-},
+
 {
   "date": "2026-12-06",
   "time": "07:00",
@@ -743,7 +767,7 @@ export const radarItems: RadarItem[] = [
     "2027预算",
     "年末观察"
   ],
-  "source": "Ontario官方 · 既定规则/2027年观察项",
+  "source": "Ontario官方既定2027规则 · 12月7日年末观察；示意图：Hot Radar",
   "title": "年末租务观察：2027年受管制租金指引为1.9%，须预留通知期",
   "summary": "安省官方Residential rent increases页面列明2027年租金涨幅指引为1.9%。这是已公布的2027年度规则，不是12月1日新立法。多数受管制租约在未获LTB超指引批准等例外时适用；通常须距上次涨租或起租满12个月，并至少提前90日以正确表格通知。2018年11月15日后首次供住宅使用的合资格单位等存在豁免。",
   "wendyNote": "新年不代表所有租约可自动涨租。行动：现在建立2027年租约清单，逐套核实是否受管制、上次涨租时间、拟生效日期和实际送达方式；邮寄等送达须另留规则要求的时间。不要把今天解释成所有房东共同的通知截止日。",
@@ -753,7 +777,7 @@ export const radarItems: RadarItem[] = [
     "逐套核实管制与送达规则"
   ],
   "url": "https://www.ontario.ca/page/residential-rent-increases",
-  "image": "/summaries/ontario-2027-rent-guideline-dec1-watch.svg"
+  "image": "/summaries/brief-dec7-policy.svg"
 },
 {
   "date": "2026-12-01",
@@ -851,7 +875,7 @@ export const radarItems: RadarItem[] = [
   "id": "nestabode-gta-rent-dec2026",
   "date": "2026-12-01",
   "time": "07:00",
-  "source": "NestAbode GTA租金报告 · 12月1日",
+  "source": "NestAbode · 12月1日挂牌快照，12月7日复核并合并重复条目",
   "firstHand": false,
   "tags": [
     "租金",
@@ -867,7 +891,7 @@ export const radarItems: RadarItem[] = [
   "image": "/summaries/nestabode-gta-rent-dec2026-verified.svg",
   "title": "12月GTA租金快照：中位要价$2,550，一房$1,999、两房$2,475",
   "summary": "NestAbode 12月1日快照（TRREB MLS挂牌租金）：GTA在租14,180套，中位要价$2,550/月；一房中位$1,999（环比-0.1%）、两房$2,475（环比-1.0%）、单间$1,800；Condo一房$2,250、两房$2,650。多伦多在租7,715套，Condo一房$2,300、两房$2,700。这是挂牌要价，非最终成交租金。",
-  "wendyNote": "这是MLS挂牌要价快照，不是最终租金或全市场空置率。多伦多Condo与GTA全部房型不可混用，不能直接用GTA一房$1,999为Toronto Condo定价。行动：为Scarborough、North York及Downtown房源分别筛选同楼、同房型、相似面积及停车条件的实际租约，再评估报价与空置成本。",
+  "wendyNote": "这是MLS挂牌要价快照，不是最终租金或全市场空置率。多伦多Condo与GTA全部房型不可混用，不能直接用GTA一房$1,999为Toronto Condo定价。行动：为Scarborough、North York及Downtown房源分别筛选同楼、同房型、相似面积及停车条件的实际租约，再评估报价与空置成本。 本次沿用原12月1日ID和日期，合并12月7日重复收录；无新租金数据。",
   "url": "https://nestabode.com/rent-report/"
 },
 {
