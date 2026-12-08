@@ -20,6 +20,75 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "rbc-nov2026-toronto-slump-dec2026",
+  "date": "2026-12-08",
+  "time": "07:05",
+  "source": "RBC Economics · 12月7日报告（Robert Hogue）",
+  "firstHand": true,
+  "heat": 85,
+  "tags": [
+    "多伦多转售",
+    "房价指数",
+    "Condo跌幅"
+  ],
+  "title": "RBC：多伦多11月转售量创2008年以来最弱，Condo指数跌7.1%",
+  "summary": "RBC Economics 12月7日报告：多伦多11月转售量环比-9.2%、同比-10%，为2008年以来最弱；MLS房价指数环比-0.6%、同比-4.4%，房价较2022年峰值已跌28%；Condo指数同比跌7.1%，为各房型最深。RBC预计短期疲软持续，央行进一步加息将使复苏之路崎岖。",
+  "wendyNote": "买家现在有时间和议价空间，尤其Condo议价余地最大；卖家定价必须贴紧最新成交价。行动：本周看房重点核对同楼Condo近30天成交价与挂牌天数，报价留足谈判空间；12月9日议息后复核浮动利率成本再定出价节奏。",
+  "points": [
+    "11月转售2008年来最弱",
+    "HPI同比-4.4%，环比-0.6%",
+    "Condo指数同比-7.1%"
+  ],
+  "image": "/summaries/rbc-nov2026-toronto-slump-dec2026.jpg",
+  "url": "https://www.rbc.com/en/economics/canadian-analysis/canadian-housing/local-real-estate-markets/canadas-housing-markets-slip-further-as-buyers-dither/"
+},
+{
+  "id": "movesmartly-central-vs-suburbs-dec2026",
+  "date": "2026-12-08",
+  "time": "07:05",
+  "source": "Move Smartly 12月4日分析 · Starke Group 12月7日刊出",
+  "firstHand": false,
+  "heat": 78,
+  "tags": [
+    "市中心独立屋",
+    "416与905分化",
+    "抢Offer"
+  ],
+  "title": "市中心与郊区分化拉大：市中心独立屋销量涨7%，42%高于要价成交",
+  "summary": "Move Smartly 12月4日分析（Starke Group 12月7日刊出）：过去三个月市中心多伦多独立屋销量同比涨7%，郊区（Durham、Halton、Peel、York）跌11%；今秋市中心42%的独立屋高于要价成交，郊区仅19%；库存市中心3.0个月、郊区4.4个月，平均售出天数20天对一个多月。TRREB 11月数据印证同一分化：416独立屋销量仅跌1.7%，905跌9.5%。",
+  "wendyNote": "GTA均价掩盖了街区冷热：市中心好房仍要抢，郊区则可以慢慢谈。行动：市中心买家先备好预批、看到合适房源果断出手；郊区买家用最近可比成交压价并争取更好交割条件；卖家按自己小区的数据定价，别被全市均价带偏。",
+  "points": [
+    "市中心销量+7%，郊区-11%",
+    "42%高于要价成交，郊区19%",
+    "库存3.0个月，郊区4.4个月"
+  ],
+  "image": "/summaries/movesmartly-central-vs-suburbs-dec2026.jpg",
+  "url": "https://www.thestarkegroup.com/blog/is-torontos-house-market-really-slow-central-toronto-house-sales-up-7-as-suburbs-fall-11"
+},
+{
+  "id": "pureproperty-ontario-2027-forecasts-dec2026",
+  "date": "2026-12-08",
+  "time": "07:05",
+  "source": "PureProperty 12月报告 · 12月8日更新，四家机构预测汇总",
+  "firstHand": false,
+  "heat": 62,
+  "tags": [
+    "2027展望",
+    "安省房价预测",
+    "成交量预测"
+  ],
+  "title": "2027展望汇总：四家机构料安省房价涨0.6%–2.3%，成交量增4.6%–8.2%",
+  "summary": "PureProperty 12月报告（12月8日更新）汇总四家机构对安省2027年的预测：房价涨幅0.6%–2.3%（Desjardins最高+2.3%，TD最低+0.6%），成交量增幅4.6%–8.2%；没有一家单独预测多伦多。同期多伦多9–11月月均中位价$825,012，同比跌2.2%。",
+  "wendyNote": "预测是区间不是承诺：四家都看小幅回暖而非反弹，说明2027年更可能是温和修复年。行动：自住买家不必等“抄底”信号，按自身换房节奏决策；投资者用区间上限做压力测试，别按最高预测算回报；卖家可把挂牌窗口往2027年春市看。",
+  "points": [
+    "安省2027房价料涨0.6%–2.3%",
+    "成交量料增4.6%–8.2%",
+    "四家预测均为安省口径"
+  ],
+  "image": "/summaries/pureproperty-ontario-2027-forecasts-dec2026.jpg",
+  "url": "https://www.pureproperty.ca/data/housing-market/toronto"
+},
+{
   "id": "claude-sonnet46-dec8-2026-watch",
   "date": "2026-12-07",
   "time": "08:15",
