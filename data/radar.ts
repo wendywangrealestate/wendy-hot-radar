@@ -20,33 +20,102 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "rentals-ca-nov-data-dec7-2026",
+  "date": "2026-12-08",
+  "time": "08:20",
+  "firstHand": true,
+  "heat": 88,
+  "tags": [
+    "租金新报告",
+    "挂牌要价",
+    "Ontario"
+  ],
+  "title": "Rentals.ca新报告：11月安省平均要价租金$2,237，同比降2.6%",
+  "source": "Rentals.ca / Urbanation · 12月7日发布；示意图：Hot Radar",
+  "summary": "Rentals.ca与Urbanation于12月7日发布12月报告（统计11月）：全国所有房型平均挂牌要价$2,027/月，同比降2.3%；安省$2,237，同比降2.6%。均为其网络挂牌样本的平均要价，并非已签租约、续租合法租金或官方空置率；Toronto、Scarborough、North York等区域及房型口径须分开，不能把全省跌幅套到每套416出租房。",
+  "wendyNote": "报告提供房东定价背景，但新挂牌要价变化不自动改变既有租约租金。行动：按房源所在社区、同楼、房型和停车条件查实际成交租约，再评估挂牌价、优惠及空置成本。",
+  "points": [
+    "12月7日发布：11月要价数据",
+    "安省平均$2,237，同比-2.6%",
+    "挂牌平均数，不是成交或续租规则"
+  ],
+  "image": "/summaries/brief-dec8-rents.svg",
+  "url": "https://rentals.ca/national-rent-report"
+},
+{
+  "id": "mpac-backyard-structures-dec7-2026",
+  "date": "2026-12-08",
+  "time": "08:20",
+  "firstHand": true,
+  "heat": 78,
+  "tags": [
+    "后院屋",
+    "巷道屋",
+    "住房供应"
+  ],
+  "title": "MPAC新数据更正版：Toronto在2021–2025年新增594栋独立附属住宅",
+  "source": "MPAC · 12月7日18:43更正通稿（CNW）；示意图：Hot Radar",
+  "summary": "MPAC 12月7日更正通稿显示，安省2021–2025年建成2,529栋独立附属住宅结构，较2016–2020年的739栋逾三倍；Toronto为594栋，前五年43栋。口径为与主要住宅同一物业上的独立、自成一体住宅结构，可包括garden suites和laneway structures；这是历史建设数据新发布，不是今日新增批文，也不是所有地块已获开发许可。",
+  "wendyNote": "后院屋和巷道屋可作为多代居住或出租用途的评估方向，但建设趋势不能保证个别物业可建或能取得预期回报。行动：客户看地块时，先核适用分区、出入通道、服务接驳和许可可行性，再预算建设、融资与出租费用。",
+  "points": [
+    "MPAC更正版：安省五年新增2,529栋",
+    "Toronto 594栋，前五年43栋",
+    "建设数据不代表单个地块已获许可"
+  ],
+  "image": "/summaries/brief-dec8-mpac.svg",
+  "url": "https://www.newswire.ca/news-releases/construction-of-detached-additional-residential-structures-more-than-tripled-in-ontario-led-by-toronto-windsor-and-barrie-876173162.html"
+},
+{
+  "id": "vercel-durable-rate-limits-dec8-2026",
+  "date": "2026-12-08",
+  "time": "08:20",
+  "firstHand": true,
+  "heat": 53,
+  "tags": [
+    "AI工作流",
+    "网站技术",
+    "调用限流"
+  ],
+  "title": "Vercel Workflow SDK新增持久限流：可评估新闻及AI内容任务的调用节奏",
+  "source": "Vercel官方 · 12月8日；实验性API；示意图：Hot Radar",
+  "summary": "Vercel 12月8日宣布Workflow SDK的experimental_rateLimit()：同一项目和环境内，共用key的运行共享调用限额；等待调用槽位时可挂起工作流，不占等待期间计算资源。适用于workflow 5.8.0及以上，接口名称明确为experimental；不能把等待不占计算理解为整个工作流、模型或托管服务免费。",
+  "wendyNote": "若内容采集、摘要或网站AI流程使用该SDK，可评估分散集中调用，减少撞到外部限额的机会；尚未确认Hot Radar现有架构采用它。行动：先让维护人员确认实际工作流、限额、重试及去重机制，在测试环境评估后再决定采用；本轮仅报道，不改运行设置。",
+  "points": [
+    "12月8日：共享key跨运行限流",
+    "等待可挂起，非整套服务免费",
+    "实验性API，先核现有架构再测试"
+  ],
+  "image": "/summaries/brief-dec8-workflow.svg",
+  "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
+},
+{
   "id": "rbc-nov2026-toronto-slump-dec2026",
   "date": "2026-12-08",
   "time": "07:05",
-  "source": "RBC Economics · 12月7日报告（Robert Hogue）",
+  "source": "RBC Economics · 12月7日报告；12月8日复核；示意图：Hot Radar",
   "firstHand": true,
-  "heat": 85,
+  "heat": 94,
   "tags": [
     "多伦多转售",
     "房价指数",
     "Condo跌幅"
   ],
-  "title": "RBC：多伦多11月转售量创2008年以来最弱，Condo指数跌7.1%",
-  "summary": "RBC Economics 12月7日报告：多伦多11月转售量环比-9.2%、同比-10%，为2008年以来最弱；MLS房价指数环比-0.6%、同比-4.4%，房价较2022年峰值已跌28%；Condo指数同比跌7.1%，为各房型最深。RBC预计短期疲软持续，央行进一步加息将使复苏之路崎岖。",
-  "wendyNote": "买家现在有时间和议价空间，尤其Condo议价余地最大；卖家定价必须贴紧最新成交价。行动：本周看房重点核对同楼Condo近30天成交价与挂牌天数，报价留足谈判空间；12月9日议息后复核浮动利率成本再定出价节奏。",
+  "title": "RBC新分析：Toronto地区11月转售再转弱，Condo指数同比降7.1%",
+  "summary": "RBC Economics 12月7日分析Toronto地区转售：11月较10月下降9.2%、同比约降10%，称为2008年以来最弱；MLS HPI环比降0.6%、同比降4.4%，Condo指数同比降7.1%。这些是地区/指数口径，不是416每个街区或单套物业价格变动。RBC预计短期疲软持续，并预计央行进一步加息；属于机构预测，非已公布的12月9日决定。",
+  "wendyNote": "Condo卖家需关注同楼竞争，买家也不能凭地区指数假定每套房都有同等折扣。行动：今天更新同楼同户型近30–90天成交和在售竞争，出价前请贷款顾问按客户实际合同测预算；央行现行政策利率2.50%不同于实际房贷利率，明日决定后再复核。",
   "points": [
     "11月转售2008年来最弱",
     "HPI同比-4.4%，环比-0.6%",
     "Condo指数同比-7.1%"
   ],
-  "image": "/summaries/rbc-nov2026-toronto-slump-dec2026.jpg",
+  "image": "/summaries/brief-dec8-rbc.svg",
   "url": "https://www.rbc.com/en/economics/canadian-analysis/canadian-housing/local-real-estate-markets/canadas-housing-markets-slip-further-as-buyers-dither/"
 },
 {
   "id": "movesmartly-central-vs-suburbs-dec2026",
   "date": "2026-12-08",
   "time": "07:05",
-  "source": "Move Smartly 12月4日分析 · Starke Group 12月7日刊出",
+  "source": "Starke Group 12月7日刊文，引Move Smartly 12月4日低层住宅分析；12月8日复核",
   "firstHand": false,
   "heat": 78,
   "tags": [
@@ -54,22 +123,22 @@ export const radarItems: RadarItem[] = [
     "416与905分化",
     "抢Offer"
   ],
-  "title": "市中心与郊区分化拉大：市中心独立屋销量涨7%，42%高于要价成交",
-  "summary": "Move Smartly 12月4日分析（Starke Group 12月7日刊出）：过去三个月市中心多伦多独立屋销量同比涨7%，郊区（Durham、Halton、Peel、York）跌11%；今秋市中心42%的独立屋高于要价成交，郊区仅19%；库存市中心3.0个月、郊区4.4个月，平均售出天数20天对一个多月。TRREB 11月数据印证同一分化：416独立屋销量仅跌1.7%，905跌9.5%。",
-  "wendyNote": "GTA均价掩盖了街区冷热：市中心好房仍要抢，郊区则可以慢慢谈。行动：市中心买家先备好预批、看到合适房源果断出手；郊区买家用最近可比成交压价并争取更好交割条件；卖家按自己小区的数据定价，别被全市均价带偏。",
+  "title": "旧多伦多市低层住宅与郊区分化：近三月销量+7%对-11%",
+  "summary": "Starke Group 12月7日刊文引述Move Smartly 12月4日低层住宅分析：近三个月旧多伦多市销量同比+7%，Durham、Halton、Peel、York郊区-11%；今秋高于要价成交比例42%对19%；过去一年平均库存月数3.0对4.4。统计是低层住宅，不是只统计独立屋，也不含Condo Apartment；“Central Toronto”指合并前旧多伦多市，不等于416全部或TRREB Toronto Central分区。高于要价成交亦不等于高于市场价值。",
+  "wendyNote": "地区和房型会改变议价环境，不能把GTA总量或低挂牌策略当作单套估值。行动：按客户目标社区和房型查近期成交、首挂价策略及当前竞争，结合实际条件定报价和融资准备。",
   "points": [
-    "市中心销量+7%，郊区-11%",
-    "42%高于要价成交，郊区19%",
-    "库存3.0个月，郊区4.4个月"
+    "低层住宅近三月：旧市+7%，郊区-11%",
+    "旧市不等于416全部或TRREB Central",
+    "库存3.0/4.4为过去一年平均"
   ],
-  "image": "/summaries/movesmartly-central-vs-suburbs-dec2026.jpg",
+  "image": "/summaries/brief-dec8-lowrise-correction.svg",
   "url": "https://www.thestarkegroup.com/blog/is-torontos-house-market-really-slow-central-toronto-house-sales-up-7-as-suburbs-fall-11"
 },
 {
   "id": "pureproperty-ontario-2027-forecasts-dec2026",
   "date": "2026-12-08",
   "time": "07:05",
-  "source": "PureProperty 12月报告 · 12月8日更新，四家机构预测汇总",
+  "source": "PureProperty预测汇总 · 原预测发布于2026年9–11月；12月8日复核",
   "firstHand": false,
   "heat": 62,
   "tags": [
@@ -78,8 +147,8 @@ export const radarItems: RadarItem[] = [
     "成交量预测"
   ],
   "title": "2027展望汇总：四家机构料安省房价涨0.6%–2.3%，成交量增4.6%–8.2%",
-  "summary": "PureProperty 12月报告（12月8日更新）汇总四家机构对安省2027年的预测：房价涨幅0.6%–2.3%（Desjardins最高+2.3%，TD最低+0.6%），成交量增幅4.6%–8.2%；没有一家单独预测多伦多。同期多伦多9–11月月均中位价$825,012，同比跌2.2%。",
-  "wendyNote": "预测是区间不是承诺：四家都看小幅回暖而非反弹，说明2027年更可能是温和修复年。行动：自住买家不必等“抄底”信号，按自身换房节奏决策；投资者用区间上限做压力测试，别按最高预测算回报；卖家可把挂牌窗口往2027年春市看。",
+  "summary": "PureProperty汇总2026年9–11月发布的安省2027年预测：Desjardins房价+2.3%、CREA +0.7%、TD +0.6%、RBC RPS指数+0.7%；成交预测范围+4.6%至+8.2%。RBC使用RPS指数，其余采用平均价格口径，并非完全可比的同一指标；都是安省层面机构观点，不是多伦多单独预测或12月8日新预测。",
+  "wendyNote": "不以预测上限作为压力测试或投资回报保证。行动：按单套物业现金流分别测算价格、租金不变及下降情景，加入利率和空置成本；挂牌时机按客户需求与本地竞争决定。",
   "points": [
     "安省2027房价料涨0.6%–2.3%",
     "成交量料增4.6%–8.2%",
@@ -1083,23 +1152,23 @@ export const radarItems: RadarItem[] = [
   "time": "08:30",
   "firstHand": true,
   "id": "cmhc-rental-report-dec8-2026-watch",
-  "heat": 75,
+  "heat": 80,
   "tags": [
     "Toronto租赁",
     "CMHC日程",
     "未来观察"
   ],
-  "title": "租赁数据观察：CMHC年度Rental Market Report计划12月8日发布",
-  "source": "CMHC官方Reports Calendar · 12月6日复核；下周观察；示意图：Hot Radar",
-  "summary": "CMHC官方报告日程列明，下一份Rental Market Report计划于2026年12月8日发布，上次发布日期为2025年12月11日；官方提示日期可能调整。今天尚未公布该年度报告的新空置率或租金结果，不能把第三方挂牌或滚动租约数据写成这份官方报告。",
-  "wendyNote": "Toronto及GTA房东的租金、空置期和续租预算值得在报告发布后再用当地指标核对。行动：先记录现有房源的实际租金、空置天数及同楼近期成交租约，报告发布后比较相应地区、房型和统计口径，避免把全市均值直接套到单套房。",
+  "title": "今日10:00租赁数据观察：CMHC确认发布年度Rental Market Report",
+  "source": "CMHC 12月7日14:30媒体通告（CNW）· 12月8日晨复核；示意图：Hot Radar",
+  "summary": "CMHC于12月7日14:30发布媒体通告，确认12月8日10:00 ET发布年度Rental Market Report，涵盖主要CMA的专用租赁市场及出租Condo市场。截至本简报早间核查，正式发布时间尚未到，不能提前引用新空置率或租金结果。这是对既有观察项新增确切发布时间的更新，不另建重复条目。",
+  "wendyNote": "新报告可帮助核对房东的租金和空置期预期，但CMA、专用租赁及出租Condo须分别看。行动：发布后优先比较Toronto相关分区及房型，并与同楼近期实际租约核对，再调整挂牌与收益测算。",
   "points": [
-    "官方日程：12月8日",
-    "尚无新年度报告结果",
-    "先整理同楼租约与空置期"
+    "CMHC通告确认：今日10:00 ET",
+    "分别看专用租赁与出租Condo",
+    "早间尚无正式新结果，不提前引用"
   ],
-  "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/news-releases-reports-calendar",
-  "image": "/summaries/brief-dec6-rental.svg"
+  "url": "https://www.newswire.ca/news-releases/media-advisory-cmhc-to-release-latest-rental-market-report-842137457.html",
+  "image": "/summaries/brief-dec8-cmhc.svg"
 },
 {
   "date": "2026-11-30",
