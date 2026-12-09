@@ -20,6 +20,98 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "boc-decision-day-dec2026",
+  "date": "2026-12-09",
+  "time": "07:00",
+  "source": "MoneySense · 12月8日预测（Ratehub专家）",
+  "firstHand": false,
+  "heat": 90,
+  "tags": [
+    "央行议息",
+    "今日公布",
+    "浮动利率"
+  ],
+  "title": "今日9:45议息：市场押注再加息25基点至2.75%，浮动利率或升至3.90%",
+  "summary": "加拿大央行今日9:45公布年内最后一次利率决定，市场定价加息25基点至2.75%的概率约84%（LSEG，11月30日），路透调查24/30经济学家同押加息；若兑现，5年浮动利率将由3.65%升至约3.90%，全国平均房价按CREA 10月$678,584计、月供约多$84。10月CPI 3.1%、三季度GDP年化2.2%，花旗是少数押按兵不动的大行。",
+  "wendyNote": "注意：这仍是预测，决定9:45才公布，本文不代表结果。今天有浮动利率或续贷在谈的客户先别锁死方案，等公告后再按实际利率重算月供；买家出价仍按最坏情形（3.90%浮动）做压力测试，公告后我会第一时间更新雷达。",
+  "points": [
+    "今日9:45公布，押加息至2.75%",
+    "浮动利率或由3.65%升至3.90%",
+    "月供约多$84，仍是预测非结果"
+  ],
+  "image": "/summaries/boc-decision-day-dec2026.jpg",
+  "url": "https://www.moneysense.ca/news/bank-of-canada-interest-rate-forecast-december-2026/"
+},
+{
+  "id": "mortgagesandbox-buyers-market-dec2026",
+  "date": "2026-12-09",
+  "time": "07:00",
+  "source": "Mortgage Sandbox · 12月9日（TRREB 11月数据）",
+  "firstHand": false,
+  "heat": 76,
+  "tags": [
+    "Condo买方市场",
+    "库存月数",
+    "较峰值回调"
+  ],
+  "title": "Condo与排屋双双进入买方市场：库存6.4与6.1个月，基准价较峰值跌27%–30%",
+  "summary": "Mortgage Sandbox 12月9日基于TRREB 11月数据：Condo公寓库存6.4个月、排屋6.1个月，双双越过6个月买方市场线（10月Condo为5.8个月平衡）；独立屋4.9个月仍平衡。基准价较2022年3月峰值：独立屋$1,198,700跌30.0%、排屋$665,100跌26.6%、Condo $524,100跌28.3%，同比分别跌4.4%、5.2%、7.1%。",
+  "wendyNote": "Condo与排屋正式进入买方市场，意味着议价窗口比10月更宽：同楼近30天成交价是谈判锚，挂牌超过60天或多次降价的单位可大胆压价。独立屋仍平衡，好小区好房源别等降价。提醒：11月是加息后首个完整月，成交跌8.4%–16.8%，今天议息结果会决定这波买方市场能持续多久。",
+  "points": [
+    "Condo库存6.4个月，排屋6.1个月",
+    "基准价较2022峰值跌27%–30%",
+    "独立屋4.9个月，仍属平衡"
+  ],
+  "image": "/summaries/mortgagesandbox-buyers-market-dec2026.jpg",
+  "url": "https://www.mortgagesandbox.com/news/toronto-condos-and-townhouses-tip-into-a-buyers-market-20261209"
+},
+{
+  "id": "zumper-toronto-rent-dec2026",
+  "date": "2026-12-09",
+  "time": "07:00",
+  "source": "Zumper · 12月8日更新；GTA MLS 12月1日",
+  "firstHand": false,
+  "heat": 66,
+  "tags": [
+    "多伦多租金",
+    "租赁市场",
+    "12月淡季"
+  ],
+  "title": "多伦多租金继续降温：中位$2,394/月环比-0.5%，一房$2,075、两房$2,750",
+  "summary": "Zumper 12月8日更新：多伦多中位租金$2,394/月，环比-0.5%、同比基本持平（仅比去年低$3）；一房中位$2,075、两房$2,750、三房$3,529。GTA方面，MLS 12月1日待租14,180套，中位要价$2,550，一房$1,999、两房$2,475。Zumper指出12月是全年租房最划算的时段，竞争最少。",
+  "wendyNote": "租客现在是全年议价最好的窗口：12月房源多、竞争少，一房$2,075、两房$2,750是谈判起点，可谈免租期或含车位。房东注意：空置一套的成本远高于降$50–100出租，定价贴紧同楼最近成交租金；有租约1月到期的租客，现在就可以开始看房锁定淡季价。",
+  "points": [
+    "中位租金$2,394，环比-0.5%",
+    "一房$2,075，两房$2,750",
+    "12月是全年租房最划算时段"
+  ],
+  "image": "/summaries/zumper-toronto-rent-dec2026.jpg",
+  "url": "https://www.zumper.com/rent-research/toronto-on"
+},
+{
+  "id": "chow-rental-homes-phase2-dec2026",
+  "date": "2026-12-09",
+  "time": "07:00",
+  "source": "N环球 · 12月8日（市长手记/加通社）",
+  "firstHand": false,
+  "heat": 62,
+  "tags": [
+    "市长手记",
+    "租赁供应",
+    "住房政策"
+  ],
+  "title": "市长邹至蕙新任期首务：再建1万套租赁房，已支持8,000套",
+  "summary": "多伦多市长邹至蕙12月8日发表新任期首份市长手记：首要任务是再建10,000套新租赁房，市府租赁激励计划已支持8,000套、第二阶段现已启动；计划内容包括开发费全免、地税降15%，换取五分之一单位为可负担房。新市议会12月9–10日召开本届首次全体会议，也是年内最后一次。",
+  "wendyNote": "这是供给端的中长期利好，不是明天就多1万套房：第二阶段项目仍要融资、审批与施工，短期租金与房价不受直接影响。投资者关注点在租赁新盘周边：激励项目集中区未来几年出租房源会增加，收租定价要留余地；自住买家不必因这条消息改变出价节奏。",
+  "points": [
+    "新任期首务：再建1万套租赁房",
+    "开发费全免，地税降15%",
+    "五分之一单位须为可负担房"
+  ],
+  "image": "/summaries/chow-rental-homes-phase2-dec2026.jpg",
+  "url": "https://www.nglobenews.com/en/article/toronto-chow-mayor-note-new-council-term-housing-2026-12-08/"
+},
+{
   "id": "rentals-ca-nov-data-dec7-2026",
   "date": "2026-12-08",
   "time": "08:20",
