@@ -20,33 +20,102 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "cmhc-gta-rental-results-dec8-2026",
+  "date": "2026-12-09",
+  "time": "08:20",
+  "firstHand": true,
+  "heat": 99,
+  "tags": [
+    "CMHC正式报告",
+    "GTA租赁",
+    "416差异"
+  ],
+  "title": "CMHC正式结果：GTA专用租赁空置3.5%，出租Condo仅1.1%",
+  "source": "CMHC 2026 Rental Market Report · 12月8日发布；示意图：Hot Radar",
+  "summary": "CMHC于12月8日发布2026年报告：GTA专用租赁公寓空置率3.5%，出租Condo 1.1%；专用租赁两房平均租金$2,034、换租平均$2,446，出租Condo两房平均$2,829。专用租赁两房换租租金同比下降4%，但同样本平均租金仍增1.2%，新租与存量不能混用。报告指Bay Street Corridor、Waterfront Communities等旧市部分区域空置收紧，不能把GTA平均直接套到每个416社区。均为调查结果，不是每套房挂牌指导价或涨租许可。",
+  "wendyNote": "房东需要同时看本地竞争和租赁类型，不能据全国空置率就认定Downtown Condo全面过剩。行动：为本周出租房匹配CMHC相应分区与房型，再与同楼实际租约和空置天数比较，调整挂牌及收益预算。",
+  "points": [
+    "专用租赁空置3.5%，出租Condo1.1%",
+    "两房换租$2,446，不等于存量均租",
+    "416部分核心区仍较紧，须分区核对"
+  ],
+  "image": "/summaries/brief-dec9-cmhc.svg",
+  "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres?selected=gtaDiv"
+},
+{
+  "id": "gemini-nano-banana3-dec8-2026",
+  "date": "2026-12-09",
+  "time": "08:20",
+  "firstHand": true,
+  "heat": 62,
+  "tags": [
+    "AI修图",
+    "房源营销",
+    "局部编辑"
+  ],
+  "title": "Google图像模型更新：Nano Banana 3正式上线，可用蒙版约束局部编辑",
+  "source": "Google Gemini API官方 · 12月8日；付费层；示意图：Hot Radar",
+  "summary": "Google 12月8日宣布Gemini Nano Banana 3在Gemini API付费层正式可用，无免费层。新增透明PNG、对象分割、分层输出、保留构图的放大，以及硬蒙版局部编辑；官方说明蒙版可将修改限制在指定白色区域。该公告是API能力与厂商说明，不代表每次房源编辑都必然准确。",
+  "wendyNote": "可评估房源照片局部提亮、海报抠图和多尺寸素材，但应保持房屋实况。行动：用一张公开或获授权照片测试局部蒙版，逐项检查窗外景、固定设施、文字及边缘，再决定是否采用；先核调用成本，不改现有订阅。",
+  "points": [
+    "12月8日：Nano Banana 3 API正式可用",
+    "付费层；支持局部蒙版与透明输出",
+    "先测提亮及真实细节，核实际成本"
+  ],
+  "image": "/summaries/brief-dec9-gemini.svg",
+  "url": "https://aistudio.google.com/docs/changelog#12-08-2026"
+},
+{
+  "id": "vercel-analytics-monitors-dec9-2026",
+  "date": "2026-12-09",
+  "time": "08:20",
+  "firstHand": true,
+  "heat": 57,
+  "tags": [
+    "网站获客",
+    "流量告警",
+    "费用核查"
+  ],
+  "title": "Vercel新增网站监控选项：Pro可设流量及速度告警，仍有产品与费用条件",
+  "source": "Vercel官方 · 12月9日；示意图：Hot Radar",
+  "summary": "Vercel 12月9日宣布，Pro及Enterprise团队可为Speed Insights与Web Analytics建立自定义监控，无须Observability Plus订阅；可观察页面浏览量异常下降或加载指标超阈值。Speed Insights监控仍要求启用Speed Insights Plus，Web Analytics需启用对应产品并累积足够数据；既有监控扫描费用继续适用。不是Hobby免费通用告警，也不代表已为Wendy启用。",
+  "wendyNote": "可帮助发现网页变慢或访问异常，辅助排查Insights获客入口；浏览量仍不等于有效客户。行动：先核网站实际套餐、现有分析数据及告警成本，再评估有意义的流量和移动端速度阈值，不因功能发布直接升级或改设置。",
+  "points": [
+    "12月9日：Pro/Enterprise监控条件调整",
+    "流量及速度异常可告警，仍有费用条件",
+    "先核套餐与数据，不自动升级启用"
+  ],
+  "image": "/summaries/brief-dec9-monitor.svg",
+  "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics"
+},
+{
   "id": "boc-decision-day-dec2026",
   "date": "2026-12-09",
   "time": "07:00",
-  "source": "MoneySense · 12月8日预测（Ratehub专家）",
-  "firstHand": false,
-  "heat": 90,
+  "source": "Bank of Canada官方日程及利率页 · 12月9日08:20复核；示意图：Hot Radar",
+  "firstHand": true,
+  "heat": 98,
   "tags": [
     "央行议息",
     "今日公布",
     "浮动利率"
   ],
-  "title": "今日9:45议息：市场押注再加息25基点至2.75%，浮动利率或升至3.90%",
-  "summary": "加拿大央行今日9:45公布年内最后一次利率决定，市场定价加息25基点至2.75%的概率约84%（LSEG，11月30日），路透调查24/30经济学家同押加息；若兑现，5年浮动利率将由3.65%升至约3.90%，全国平均房价按CREA 10月$678,584计、月供约多$84。10月CPI 3.1%、三季度GDP年化2.2%，花旗是少数押按兵不动的大行。",
-  "wendyNote": "注意：这仍是预测，决定9:45才公布，本文不代表结果。今天有浮动利率或续贷在谈的客户先别锁死方案，等公告后再按实际利率重算月供；买家出价仍按最坏情形（3.90%浮动）做压力测试，公告后我会第一时间更新雷达。",
+  "title": "今日9:45议息观察：现行政策利率2.50%，尚未公布新决定",
+  "summary": "央行官方媒体通告确认，12月9日9:45 ET发布利率决定。早间核查时尚未到发布时间，官方现行隔夜目标利率仍为2.50%。市场或机构对加息25基点至2.75%的预测不等于结果，11月30日的概率也不能当作今早最新定价。政策利率不同于贷款机构的prime及客户房贷合同利率，不能把假设3.90%浮动报价当成统一利率或最坏情形。",
+  "wendyNote": "今天出价及续贷客户应保留融资余量，不能靠预测保证成交预算。行动：让贷款顾问按客户实际合同分别测算利率不变及上升情景，核对锁息和有效期；公告后再以官方决定及贷款机构书面报价复核，不必一概延后所有贷款安排。",
   "points": [
-    "今日9:45公布，押加息至2.75%",
-    "浮动利率或由3.65%升至3.90%",
-    "月供约多$84，仍是预测非结果"
+    "今日9:45 ET公布，早间尚无新决定",
+    "现行政策利率2.50%，非客户房贷利率",
+    "预测不当结果，预算按实际合同测算"
   ],
-  "image": "/summaries/boc-decision-day-dec2026.jpg",
-  "url": "https://www.moneysense.ca/news/bank-of-canada-interest-rate-forecast-december-2026/"
+  "image": "/summaries/brief-dec9-boc.svg",
+  "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
 },
 {
   "id": "mortgagesandbox-buyers-market-dec2026",
   "date": "2026-12-09",
   "time": "07:00",
-  "source": "Mortgage Sandbox · 12月9日（TRREB 11月数据）",
+  "source": "Mortgage Sandbox 12月9日分析；TRREB 11月原表交叉核对；示意图：Hot Radar",
   "firstHand": false,
   "heat": 76,
   "tags": [
@@ -54,22 +123,22 @@ export const radarItems: RadarItem[] = [
     "库存月数",
     "较峰值回调"
   ],
-  "title": "Condo与排屋双双进入买方市场：库存6.4与6.1个月，基准价较峰值跌27%–30%",
-  "summary": "Mortgage Sandbox 12月9日基于TRREB 11月数据：Condo公寓库存6.4个月、排屋6.1个月，双双越过6个月买方市场线（10月Condo为5.8个月平衡）；独立屋4.9个月仍平衡。基准价较2022年3月峰值：独立屋$1,198,700跌30.0%、排屋$665,100跌26.6%、Condo $524,100跌28.3%，同比分别跌4.4%、5.2%、7.1%。",
-  "wendyNote": "Condo与排屋正式进入买方市场，意味着议价窗口比10月更宽：同楼近30天成交价是谈判锚，挂牌超过60天或多次降价的单位可大胆压价。独立屋仍平衡，好小区好房源别等降价。提醒：11月是加息后首个完整月，成交跌8.4%–16.8%，今天议息结果会决定这波买方市场能持续多久。",
+  "title": "TRREB覆盖区库存观察：Condo公寓6.4个月，Condo排屋6.1个月",
+  "summary": "Mortgage Sandbox 12月9日分析，以11月TRREB覆盖区在售除当月成交计算：Condo Apartment 7,501/1,163，约6.4个月；Condo Townhouse 1,794/292，约6.1个月；Detached 10,243/2,102，约4.9个月。上述成交及在售数已与TRREB原PDF核对。超过6个月属该分析者采用的买方市场分界，不是法定门槛；这是全TRREB覆盖区、非416单区，排屋口径是Condo Townhouse，不包括所有Freehold Townhouse。非季调单月比值会受季节及成交量影响。",
+  "wendyNote": "库存月数提示议价环境，不能保证每套房都可压价或断言议息决定后市场走向。行动：按客户目标社区、楼宇和准确房型核对近30–90天成交及现有竞争，再定报价与条件。",
   "points": [
-    "Condo库存6.4个月，排屋6.1个月",
-    "基准价较2022峰值跌27%–30%",
-    "独立屋4.9个月，仍属平衡"
+    "公寓7,501/1,163≈6.4个月",
+    "Condo排屋1,794/292≈6.1个月",
+    "全TRREB范围，非416或全部排屋"
   ],
-  "image": "/summaries/mortgagesandbox-buyers-market-dec2026.jpg",
+  "image": "/summaries/brief-dec9-inventory.svg",
   "url": "https://www.mortgagesandbox.com/news/toronto-condos-and-townhouses-tip-into-a-buyers-market-20261209"
 },
 {
   "id": "zumper-toronto-rent-dec2026",
   "date": "2026-12-09",
   "time": "07:00",
-  "source": "Zumper · 12月8日更新；GTA MLS 12月1日",
+  "source": "Zumper动态页 · 12月9日读取；示意图：Hot Radar",
   "firstHand": false,
   "heat": 66,
   "tags": [
@@ -77,39 +146,39 @@ export const radarItems: RadarItem[] = [
     "租赁市场",
     "12月淡季"
   ],
-  "title": "多伦多租金继续降温：中位$2,394/月环比-0.5%，一房$2,075、两房$2,750",
-  "summary": "Zumper 12月8日更新：多伦多中位租金$2,394/月，环比-0.5%、同比基本持平（仅比去年低$3）；一房中位$2,075、两房$2,750、三房$3,529。GTA方面，MLS 12月1日待租14,180套，中位要价$2,550，一房$1,999、两房$2,475。Zumper指出12月是全年租房最划算的时段，竞争最少。",
-  "wendyNote": "租客现在是全年议价最好的窗口：12月房源多、竞争少，一房$2,075、两房$2,750是谈判起点，可谈免租期或含车位。房东注意：空置一套的成本远高于降$50–100出租，定价贴紧同楼最近成交租金；有租约1月到期的租客，现在就可以开始看房锁定淡季价。",
+  "title": "Zumper滚动样本：Toronto中位要价$2,394/月，须按社区房型比较",
+  "summary": "12月9日读取Zumper Toronto租金研究页：中位租金$2,394/月，环比-0.5%；一房$2,075、两房$2,750、三房$3,529。是平台动态样本，非CMHC空置率或已签MLS租约，不能与GTA其他来源的房型及范围混用。季节性观点也不能证明每位租客在12月都能得到全年最低价。",
+  "wendyNote": "平台中位数可作背景，不能直接作为单套还价起点。行动：分别筛同楼或同社区、面积、停车及租期相近的实际租约，比较空置成本和条件后报价，不承诺淡季一定更便宜。",
   "points": [
-    "中位租金$2,394，环比-0.5%",
+    "Zumper样本中位$2,394/月",
     "一房$2,075，两房$2,750",
-    "12月是全年租房最划算时段"
+    "动态要价样本，不保证全年最低"
   ],
-  "image": "/summaries/zumper-toronto-rent-dec2026.jpg",
+  "image": "/summaries/brief-dec9-zumper-correction.svg",
   "url": "https://www.zumper.com/rent-research/toronto-on"
 },
 {
   "id": "chow-rental-homes-phase2-dec2026",
   "date": "2026-12-09",
   "time": "07:00",
-  "source": "N环球 · 12月8日（市长手记/加通社）",
-  "firstHand": false,
+  "source": "Toronto市府11月16日正式通告 · 12月9日政策核查；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 62,
   "tags": [
     "市长手记",
     "租赁供应",
     "住房政策"
   ],
-  "title": "市长邹至蕙新任期首务：再建1万套租赁房，已支持8,000套",
-  "summary": "多伦多市长邹至蕙12月8日发表新任期首份市长手记：首要任务是再建10,000套新租赁房，市府租赁激励计划已支持8,000套、第二阶段现已启动；计划内容包括开发费全免、地税降15%，换取五分之一单位为可负担房。新市议会12月9–10日召开本届首次全体会议，也是年内最后一次。",
-  "wendyNote": "这是供给端的中长期利好，不是明天就多1万套房：第二阶段项目仍要融资、审批与施工，短期租金与房价不受直接影响。投资者关注点在租赁新盘周边：激励项目集中区未来几年出租房源会增加，收租定价要留余地；自住买家不必因这条消息改变出价节奏。",
+  "title": "租赁政策核查：Phase 2是有条件项目支持，市场租赁开发费主要为递延",
+  "summary": "市府11月16日正式通告说明，PBR第二阶段选定19个项目、9,667套租赁房，其中2,059套可负担并受租金管制；当时仍需完成省府协议及项目条件，不代表全部已建成。市场租赁单位主要获开发费无限期递延；可负担单位另获相关费用及地税激励，不能简化为所有项目开发费全免、统一地税减15%。这不是12月8日才新批的供应政策，原文已把分阶段、项目条件及开工要求分开。",
+  "wendyNote": "供应计划的规模与交付时间须分开看，不能把目标套数直接加入当前可出租库存。行动：评估附近出租投资时，按具体项目审批、资金与开工进度监测供应，不按口号估算短期租金。",
   "points": [
-    "新任期首务：再建1万套租赁房",
-    "开发费全免，地税降15%",
-    "五分之一单位须为可负担房"
+    "Phase 2：19项目，9,667套有条件支持",
+    "市场租赁开发费为递延，不是一律免除",
+    "可负担单位另有激励，供应非即时交付"
   ],
-  "image": "/summaries/chow-rental-homes-phase2-dec2026.jpg",
-  "url": "https://www.nglobenews.com/en/article/toronto-chow-mayor-note-new-council-term-housing-2026-12-08/"
+  "image": "/summaries/brief-dec9-policy-correction.svg",
+  "url": "https://www.toronto.ca/news/toronto-moves-nearly-10000-new-rental-homes-closer-to-construction-including-more-than-2000-affordable-homes/"
 },
 {
   "id": "rentals-ca-nov-data-dec7-2026",
@@ -1250,9 +1319,9 @@ export const radarItems: RadarItem[] = [
     "CMHC日程",
     "未来观察"
   ],
-  "title": "今日10:00租赁数据观察：CMHC确认发布年度Rental Market Report",
+  "title": "12月8日10:00租赁报告发布观察（已公布，保留原观察记录）",
   "source": "CMHC 12月7日14:30媒体通告（CNW）· 12月8日晨复核；示意图：Hot Radar",
-  "summary": "CMHC于12月7日14:30发布媒体通告，确认12月8日10:00 ET发布年度Rental Market Report，涵盖主要CMA的专用租赁市场及出租Condo市场。截至本简报早间核查，正式发布时间尚未到，不能提前引用新空置率或租金结果。这是对既有观察项新增确切发布时间的更新，不另建重复条目。",
+  "summary": "CMHC于12月7日14:30发布媒体通告，确认12月8日10:00 ET发布年度Rental Market Report，涵盖主要CMA的专用租赁市场及出租Condo市场。截至本简报早间核查，正式发布时间尚未到，不能提前引用新空置率或租金结果。这是对既有观察项新增确切发布时间的更新，不另建重复条目。 12月9日更新：该报告已于12月8日正式发布；请参阅新结果条目cmhc-gta-rental-results-dec8-2026，原文早间待发布状态仅为历史记录。",
   "wendyNote": "新报告可帮助核对房东的租金和空置期预期，但CMA、专用租赁及出租Condo须分别看。行动：发布后优先比较Toronto相关分区及房型，并与同楼近期实际租约核对，再调整挂牌与收益测算。",
   "points": [
     "CMHC通告确认：今日10:00 ET",
