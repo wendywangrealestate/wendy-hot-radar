@@ -20,10 +20,56 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "claude-explore-beta-dec9-2026",
+  "date": "2026-12-10",
+  "time": "08:20",
+  "source": "Anthropic官方 · 12月9日；Team/Enterprise Beta；示意图：Hot Radar",
+  "firstHand": true,
+  "heat": 55,
+  "tags": [
+    "AI工具",
+    "团队模板",
+    "Artifacts"
+  ],
+  "title": "Claude Explore测试上线：团队可查找及复制同事共享的计算器与工具",
+  "summary": "Anthropic 12月9日推出Explore Beta，适用于合资格Team及Enterprise套餐的网页与桌面端，可查找同事分享的Artifacts、仪表盘及计算器，直接使用或建立可修改的私人副本。Team默认开放，Enterprise由管理员启用；副本可能包含该同事可见的文件和保存数据。另有公开Explore页面，不等于个人套餐自动取得团队功能，也不保证工具计算正确。",
+  "wendyNote": "若团队实际采用相关套餐，可评估复用公开的看房清单、费用估算或社区比较模板，减少重复制作；尚未确认Wendy使用该工作区。行动：先用无客户资料的模板复测公式、币种和日期，再决定是否适用，不调整共享或访问设置。",
+  "points": [
+    "12月9日：Explore Beta网页/桌面推出",
+    "合资格Team/Enterprise，可复制Artifacts",
+    "先核公式及副本所含数据"
+  ],
+  "image": "/summaries/brief-dec10-explore.svg",
+  "url": "https://claude.com/changelog/explore-is-now-in-beta"
+},
+{
+  "id": "vercel-ci-deployment-check-dec9-2026",
+  "date": "2026-12-10",
+  "time": "08:20",
+  "source": "Vercel官方 · 12月9日；示意图：Hot Radar",
+  "firstHand": true,
+  "heat": 49,
+  "tags": [
+    "网站技术",
+    "发布核验",
+    "CI"
+  ],
+  "title": "Vercel新增CI发布检查：可要求指定任务通过后才自动切换生产版本",
+  "summary": "Vercel 12月9日宣布可将Vercel CI作为Deployment Check，要求项目及依赖的CI任务或指定任务通过，才自动提升新部署到production；必要检查未通过时，生产域名继续服务旧版本。须先启用Vercel CI并配置相应任务和项目检查，不是所有项目自动生效，也不是部署状态READY就一定已切换固定域名。",
+  "wendyNote": "对地产网站，可评估在上线前检查最新文章、图片、咨询入口和手机页面，降低坏版本影响获客的机会；未确认本站已配置此功能。行动：先核现有发布流程与成本，再评估最有用的检查；本轮只报道，不改变部署规则或访问设置。",
+  "points": [
+    "12月9日新增CI作为发布检查",
+    "任务通过后才自动提升production",
+    "固定域名是否更新仍须实测"
+  ],
+  "image": "/summaries/brief-dec10-ci.svg",
+  "url": "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check"
+},
+{
   "id": "boc-hike-275-dec9-2026",
   "date": "2026-12-10",
   "time": "07:00",
-  "source": "Bank of Canada 官方新闻稿 · 12月9日",
+  "source": "Bank of Canada官方12月9日决定 · 12月10日复核；示意图：Hot Radar",
   "firstHand": true,
   "heat": 98,
   "tags": [
@@ -32,44 +78,44 @@ export const radarItems: RadarItem[] = [
     "房贷"
   ],
   "title": "央行连续第二次加息：政策利率升至2.75%，下次议息1月27日",
-  "summary": "加拿大央行12月9日将隔夜目标利率再加25基点至2.75%，银行利率3%、存款利率2.70%，为连续第二次加息。央行称经济有韧性但通胀仍太高（10月CPI 3.1%）、成本压力未消，此举撤走此前所需刺激；未来路径看新数据，下次议息与货币政策报告为2027年1月27日。",
-  "wendyNote": "浮动利率与HELOC成本今天起再上一个台阶，买家预算和续贷测算都要按新利率重跑，不要再用10月前的报价。卖家定价也要预留买家月供被压缩的空间；1月27日前以锁息和书面报价为准，不押注暂停。",
+  "summary": "央行12月9日宣布将隔夜目标利率提高25基点至2.75%，Bank Rate为3%、存款利率2.70%；下次计划决定与MPR于2027年1月27日发布。央行表示通胀仍高、未来路径视经济与通胀数据而定，并未承诺暂停或继续加息。政策利率不等于贷款机构Prime或客户实际合同利率。",
+  "wendyNote": "买家融资、续贷和出租物业现金流需要用最新适用报价重新核对。行动：让贷款顾问核实客户合同基准、折扣、下一调整日、付款及摊销变化，并以书面报价更新出价预算；固定利率贷款不会因这次公告自动统一加25基点。",
   "points": [
-    "12月9日再加25基点至2.75%",
-    "10月CPI 3.1%，成本压力未消",
-    "下次议息2027年1月27日"
+    "12月9日宣布加25基点至2.75%",
+    "政策利率、Prime及实际贷款利率不同",
+    "下一计划决定：2027年1月27日"
   ],
-  "image": "/summaries/boc-hike-275-dec9-2026.jpg",
+  "image": "/summaries/brief-dec10-rates.svg",
   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
 },
 {
   "id": "prime-495-dec10-2026",
   "date": "2026-12-10",
   "time": "07:00",
-  "source": "Canadian Mortgage Trends · 12月9日",
-  "firstHand": false,
+  "source": "RBC与TD官方利率页 · 12月10日；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 92,
   "tags": [
     "Prime利率",
     "浮动房贷",
     "月供"
   ],
-  "title": "六大行Prime今天升至4.95%：浮动房贷与HELOC同步加25基点",
-  "summary": "央行加息后，RBC、TD、BMO、CIBC、Scotiabank与National Bank将Prime上调25基点至4.95%，12月10日生效。TD另有Mortgage Prime，按其惯常15基点利差预计约5.10%。与Prime挂钩的浮动房贷和HELOC利率随之上升，固定利率则看债券市场、不直接跟随。",
-  "wendyNote": "手上有浮动贷款的客户今天就该核对新月供和摊销变化，固定付款浮动产品要留意触发利率距离。正在谈offer的买家，预批额度可能缩水，先让贷款顾问按4.95% Prime重算再出价。",
+  "title": "RBC及TD官网：Prime今日4.95%，客户月供与摊销须按合同核对",
+  "summary": "RBC及TD官方页面均列明12月10日起加拿大Prime为4.95%。这是贷款机构基准，不是央行2.75%政策利率，也不是人人房贷报价。客户利率须核所用基准和合同加减点；TD Mortgage Prime等特定产品基准另核，不按惯常差额推定已公布数字。浮动产品有可变付款及固定付款等安排，利息、月供或摊销的实际变化须按合同及贷款机构通知确认；固定贷款不会自动同步调整。",
+  "wendyNote": "避免直接以4.95%代替客户贷款利率计算月供。行动：请客户向贷款顾问索取适用基准、合同利率及付款生效日的书面确认，并核对固定付款浮动产品的摊销和触发条件。",
   "points": [
-    "六大行Prime升至4.95%，今日生效",
-    "TD Mortgage Prime预计约5.10%",
-    "浮动与HELOC同步上调，固定看债券"
+    "RBC与TD：Prime4.95%，12月10日生效",
+    "Prime不是实际房贷合同利率",
+    "付款、摊销及产品基准须逐项核实"
   ],
-  "image": "/summaries/prime-495-dec10-2026.jpg",
-  "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/09/big-banks-raise-prime-rates-to-4-95/"
+  "image": "/summaries/brief-dec10-rates.svg",
+  "url": "https://www.td.com/ca/en/personal-banking/products/todays-rates-and-prime"
 },
 {
   "id": "royal-lepage-2027-forecast-dec9-2026",
   "date": "2026-12-10",
   "time": "07:00",
-  "source": "Royal LePage 2027 Market Survey Forecast · 12月9日",
+  "source": "Royal LePage官方2027预测表 · 12月9日发布，12月10日复核；示意图：Hot Radar",
   "firstHand": true,
   "heat": 88,
   "tags": [
@@ -78,15 +124,15 @@ export const radarItems: RadarItem[] = [
     "Condo"
   ],
   "title": "Royal LePage预测2027：GTA综合价涨2%至$1,091,279，Condo再跌1%",
-  "summary": "Royal LePage 12月9日发布2027年预测：GTA综合房价2027年Q4同比涨2.0%至$1,091,279，独立屋中位价涨3.0%至$1,399,710，Condo中位价则跌1.0%至$628,734。全国综合价料涨2.0%至$820,417；其称买家将谨慎回归、2027年或成转折点，Condo预计再软两至三年。",
-  "wendyNote": "这是机构预测不是保证，但分化方向很清楚：独立屋先稳、Condo仍承压。Condo买家可继续用库存谈价，卖家别等明年自动回暖；独立屋买家若遇到合理定价，拖延的议价收益可能变小。",
+  "summary": "Royal LePage 12月9日发布预测，以2027年Q4对2026年Q4估计值同比计算：GTA综合价格预计+2.0%至$1,091,279，独立屋中位价+3.0%至$1,399,710，Condo中位价-1.0%至$628,734。不是2027全年平均涨幅，也不是416各区或单套房预测；2026年Q4比较基数仍为估计值。机构预测不等于已成交价格或未来保证。",
+  "wendyNote": "预测分化可帮助讨论不同房型风险，但不能据此认定某套独立屋必涨、Condo必跌或必须抢先入市。行动：为客户分别测算价格、租金不变及下降情景，并与目标社区近期成交、持有成本和实际融资条件比较。",
   "points": [
-    "GTA综合价料涨2%至$1,091,279",
-    "独立屋中位料涨3%，Condo跌1%",
-    "预测非保证，Condo或再软两三年"
+    "预测口径：2027Q4对2026Q4估计",
+    "GTA综合+2%，独立屋+3%、Condo-1%",
+    "非全年平均、非单套价格保证"
   ],
-  "image": "/summaries/royal-lepage-2027-forecast-dec9-2026.jpg",
-  "url": "https://www.teamzold.com/site/blog/2026/12/08/royal-lepage-2027-market-forecast"
+  "image": "/summaries/brief-dec10-forecast.svg",
+  "url": "https://www.royallepage.ca/en/realestate/royal-lepage-2027-market-survey-forecast"
 },
 {
   "id": "rps-toronto-nov2026-hpi-dec9-2026",
@@ -115,7 +161,7 @@ export const radarItems: RadarItem[] = [
   "id": "storey-condo-sellthrough-2026-dec9-2026",
   "date": "2026-12-10",
   "time": "07:00",
-  "source": "The Storey Team 2026年多伦多Condo盘点 · 12月9日",
+  "source": "The Storey Team · 12月9日视频及原文摘要；2026年截至当时统计；示意图：Hot Radar",
   "firstHand": false,
   "heat": 78,
   "tags": [
@@ -123,15 +169,15 @@ export const radarItems: RadarItem[] = [
     "带租客",
     "车位"
   ],
-  "title": "2026年多伦多Condo盘点：约31%挂牌售出，带租客成交率仅约两成",
-  "summary": "Storey Team 12月9日盘点2026年多伦多Condo公寓：约31%挂牌售出，38%（11,375套）下架、14%过期、约4,700套仍在售；因重复挂牌，实际单位售出率估计近五成。带租客挂牌售出率不足20%（约1,000/5,300），空置近40%；带车位36%、无车位28%。",
-  "wendyNote": "想卖Condo先处理租客与定价：空置交房的成交机会明显更高，但清租必须走合法程序。买家挑大户型、带车位、两房或一加书房的议价与转售逻辑都更好，小户型无车位要更压价。",
+  "title": "Toronto Condo挂牌观察：带租客与空置样本成交率不同，不能推定因果",
+  "summary": "Storey Team 12月9日分析2026年截至当时Toronto Condo Apartment挂牌：约31%挂牌记录售出；带租客新挂牌记录售出比例不足20%（约1,000/5,300），空置约40%；有车位36%、无车位28%。重复挂牌会影响分母，因此挂牌记录售出率不等于不同单位最终成交概率。不是TRREB官方年度最终统计，也不能排除定价、面积、位置、租约和房源结构等差异。",
+  "wendyNote": "带租约Condo交易需要更细致地说明实际交付条件，统计关联不能证明让租客搬离就可使某套房成交机会翻倍。行动：先核租约、带看安排、交割约定及同类成交，并请适当专业人士审阅租务与交割可行性；不据统计建议清空租客。",
   "points": [
-    "约31%挂牌售出，38%下架",
-    "带租客售出率不足20%，空置近40%",
-    "带车位36%，无车位仅28%"
+    "12月9日：2026年截至当时挂牌样本",
+    "带租记录不足20%，空置约40%",
+    "挂牌≠独立单位，关联不等于因果"
   ],
-  "image": "/summaries/storey-condo-sellthrough-2026-dec9-2026.jpg",
+  "image": "/summaries/brief-dec10-tenanted.svg",
   "url": "https://storeyteam.ca/video/you-wont-believe-what-the-toronto-condo-market-did-this-year/"
 },
 {
@@ -215,8 +261,8 @@ export const radarItems: RadarItem[] = [
     "今日公布",
     "浮动利率"
   ],
-  "title": "今日9:45议息观察：现行政策利率2.50%，尚未公布新决定",
-  "summary": "央行官方媒体通告确认，12月9日9:45 ET发布利率决定。早间核查时尚未到发布时间，官方现行隔夜目标利率仍为2.50%。市场或机构对加息25基点至2.75%的预测不等于结果，11月30日的概率也不能当作今早最新定价。政策利率不同于贷款机构的prime及客户房贷合同利率，不能把假设3.90%浮动报价当成统一利率或最坏情形。",
+  "title": "12月9日9:45议息前观察（结果已公布，保留历史记录）",
+  "summary": "央行官方媒体通告确认，12月9日9:45 ET发布利率决定。早间核查时尚未到发布时间，官方现行隔夜目标利率仍为2.50%。市场或机构对加息25基点至2.75%的预测不等于结果，11月30日的概率也不能当作今早最新定价。政策利率不同于贷款机构的prime及客户房贷合同利率，不能把假设3.90%浮动报价当成统一利率或最坏情形。 12月10日补记：以上是12月9日公告前状态；官方已宣布加25基点至2.75%，请参阅boc-hike-275-dec9-2026正式结果，不把本历史观察作为现行利率。",
   "wendyNote": "今天出价及续贷客户应保留融资余量，不能靠预测保证成交预算。行动：让贷款顾问按客户实际合同分别测算利率不变及上升情景，核对锁息和有效期；公告后再以官方决定及贷款机构书面报价复核，不必一概延后所有贷款安排。",
   "points": [
     "今日9:45 ET公布，早间尚无新决定",
