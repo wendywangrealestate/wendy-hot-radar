@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "boc-hike-275-dec9-2026",
+  "date": "2026-12-10",
+  "time": "07:00",
+  "source": "Bank of Canada 官方新闻稿 · 12月9日",
+  "firstHand": true,
+  "heat": 98,
+  "tags": [
+    "央行加息",
+    "政策利率",
+    "房贷"
+  ],
+  "title": "央行连续第二次加息：政策利率升至2.75%，下次议息1月27日",
+  "summary": "加拿大央行12月9日将隔夜目标利率再加25基点至2.75%，银行利率3%、存款利率2.70%，为连续第二次加息。央行称经济有韧性但通胀仍太高（10月CPI 3.1%）、成本压力未消，此举撤走此前所需刺激；未来路径看新数据，下次议息与货币政策报告为2027年1月27日。",
+  "wendyNote": "浮动利率与HELOC成本今天起再上一个台阶，买家预算和续贷测算都要按新利率重跑，不要再用10月前的报价。卖家定价也要预留买家月供被压缩的空间；1月27日前以锁息和书面报价为准，不押注暂停。",
+  "points": [
+    "12月9日再加25基点至2.75%",
+    "10月CPI 3.1%，成本压力未消",
+    "下次议息2027年1月27日"
+  ],
+  "image": "/summaries/boc-hike-275-dec9-2026.jpg",
+  "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+},
+{
+  "id": "prime-495-dec10-2026",
+  "date": "2026-12-10",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends · 12月9日",
+  "firstHand": false,
+  "heat": 92,
+  "tags": [
+    "Prime利率",
+    "浮动房贷",
+    "月供"
+  ],
+  "title": "六大行Prime今天升至4.95%：浮动房贷与HELOC同步加25基点",
+  "summary": "央行加息后，RBC、TD、BMO、CIBC、Scotiabank与National Bank将Prime上调25基点至4.95%，12月10日生效。TD另有Mortgage Prime，按其惯常15基点利差预计约5.10%。与Prime挂钩的浮动房贷和HELOC利率随之上升，固定利率则看债券市场、不直接跟随。",
+  "wendyNote": "手上有浮动贷款的客户今天就该核对新月供和摊销变化，固定付款浮动产品要留意触发利率距离。正在谈offer的买家，预批额度可能缩水，先让贷款顾问按4.95% Prime重算再出价。",
+  "points": [
+    "六大行Prime升至4.95%，今日生效",
+    "TD Mortgage Prime预计约5.10%",
+    "浮动与HELOC同步上调，固定看债券"
+  ],
+  "image": "/summaries/prime-495-dec10-2026.jpg",
+  "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/09/big-banks-raise-prime-rates-to-4-95/"
+},
+{
+  "id": "royal-lepage-2027-forecast-dec9-2026",
+  "date": "2026-12-10",
+  "time": "07:00",
+  "source": "Royal LePage 2027 Market Survey Forecast · 12月9日",
+  "firstHand": true,
+  "heat": 88,
+  "tags": [
+    "2027预测",
+    "GTA房价",
+    "Condo"
+  ],
+  "title": "Royal LePage预测2027：GTA综合价涨2%至$1,091,279，Condo再跌1%",
+  "summary": "Royal LePage 12月9日发布2027年预测：GTA综合房价2027年Q4同比涨2.0%至$1,091,279，独立屋中位价涨3.0%至$1,399,710，Condo中位价则跌1.0%至$628,734。全国综合价料涨2.0%至$820,417；其称买家将谨慎回归、2027年或成转折点，Condo预计再软两至三年。",
+  "wendyNote": "这是机构预测不是保证，但分化方向很清楚：独立屋先稳、Condo仍承压。Condo买家可继续用库存谈价，卖家别等明年自动回暖；独立屋买家若遇到合理定价，拖延的议价收益可能变小。",
+  "points": [
+    "GTA综合价料涨2%至$1,091,279",
+    "独立屋中位料涨3%，Condo跌1%",
+    "预测非保证，Condo或再软两三年"
+  ],
+  "image": "/summaries/royal-lepage-2027-forecast-dec9-2026.jpg",
+  "url": "https://www.teamzold.com/site/blog/2026/12/08/royal-lepage-2027-market-forecast"
+},
+{
+  "id": "rps-toronto-nov2026-hpi-dec9-2026",
+  "date": "2026-12-10",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends / RPS House Price Index · 12月9日",
+  "firstHand": false,
+  "heat": 82,
+  "tags": [
+    "RPS房价指数",
+    "多伦多",
+    "Condo"
+  ],
+  "title": "RPS 11月指数：多伦多房价同比跌5%为一年多最小跌幅，Condo跌6%",
+  "summary": "RPS房价指数显示，加拿大11月房价同比跌2%，自2025年末以来的修正延续。多伦多同比跌5%，是逾一年来最小年度跌幅；市内Condo跌6%，较2026年大半年的双位数跌幅明显收窄。全国独立屋与半独立跌2%，Condo与镇屋分别跌6%与7%。",
+  "wendyNote": "跌幅收窄不等于见底，但说明多伦多下行斜率在放缓。谈判时可把RPS与TRREB基准价互相印证，避免只用挂牌价锚定；Condo仍弱于低层住宅，出价要分房型。",
+  "points": [
+    "全国11月房价同比跌2%",
+    "多伦多跌5%，逾一年最小跌幅",
+    "市内Condo跌6%，跌幅明显收窄"
+  ],
+  "image": "/summaries/rps-toronto-nov2026-hpi-dec9-2026.jpg",
+  "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/09/canadian-home-values-fall-2-in-november-rps/"
+},
+{
+  "id": "storey-condo-sellthrough-2026-dec9-2026",
+  "date": "2026-12-10",
+  "time": "07:00",
+  "source": "The Storey Team 2026年多伦多Condo盘点 · 12月9日",
+  "firstHand": false,
+  "heat": 78,
+  "tags": [
+    "Condo去化",
+    "带租客",
+    "车位"
+  ],
+  "title": "2026年多伦多Condo盘点：约31%挂牌售出，带租客成交率仅约两成",
+  "summary": "Storey Team 12月9日盘点2026年多伦多Condo公寓：约31%挂牌售出，38%（11,375套）下架、14%过期、约4,700套仍在售；因重复挂牌，实际单位售出率估计近五成。带租客挂牌售出率不足20%（约1,000/5,300），空置近40%；带车位36%、无车位28%。",
+  "wendyNote": "想卖Condo先处理租客与定价：空置交房的成交机会明显更高，但清租必须走合法程序。买家挑大户型、带车位、两房或一加书房的议价与转售逻辑都更好，小户型无车位要更压价。",
+  "points": [
+    "约31%挂牌售出，38%下架",
+    "带租客售出率不足20%，空置近40%",
+    "带车位36%，无车位仅28%"
+  ],
+  "image": "/summaries/storey-condo-sellthrough-2026-dec9-2026.jpg",
+  "url": "https://storeyteam.ca/video/you-wont-believe-what-the-toronto-condo-market-did-this-year/"
+},
+{
   "id": "cmhc-gta-rental-results-dec8-2026",
   "date": "2026-12-09",
   "time": "08:20",

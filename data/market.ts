@@ -52,18 +52,18 @@ export const marketSections: MarketSection[] = [
   {
     id: "rates",
     title: "利率追踪",
-    asOf: "2026 年 12 月 2 日（WOWA 报价）",
+    asOf: "2026 年 12 月 10 日（央行/Prime）",
     source: "Bank of Canada / 市场报价",
     metrics: [
-      { label: "政策利率", value: "2.50%", change: "10 月 28 日 +25 基点，2023 年 7 月以来首次加息", trend: "up" },
-      { label: "最优惠利率 Prime", value: "4.70%", change: "随政策利率上调", trend: "up" },
+      { label: "政策利率", value: "2.75%", change: "12 月 9 日再 +25 基点，连续第二次加息", trend: "up" },
+      { label: "最优惠利率 Prime", value: "4.95%", change: "六大行 12 月 10 日生效", trend: "up", note: "TD Mortgage Prime 预计约 5.10%" },
       { label: "5 年固定最低", value: "~4.34%", change: "WOWA 12 月 2 日最低报价", trend: "up", note: "一年期固定最低 4.79%，30 天升 70 基点" },
-      { label: "5 年浮动最低", value: "3.59%", change: "WOWA 12 月 2 日最低报价", trend: "flat", note: "prime 4.70%，30 天基本持平" },
+      { label: "5 年浮动最低", value: "3.59%", change: "WOWA 12 月 2 日最低报价", trend: "flat", note: "12 月 2 日报价，当时 prime 4.70%；加息后须重报" },
       { label: "5 年国债收益率", value: "3.52%", change: "12 月 2 日", trend: "flat" },
-      { label: "下次议息", value: "12 月 9 日", note: "下份货币政策报告 2027 年 1 月 27 日" },
+      { label: "下次议息", value: "2027 年 1 月 27 日", note: "同日发布货币政策报告" },
     ],
     wendyTake:
-      "加息周期回来了：政策利率 2.50%，prime 4.70%，央行还说“可能需要进一步加息”。浮动利率持有者现在就要重算月供，续约在即的按加息路径谈锁定；固定利率看债券，报价已先行上行，别等 12 月 9 日议息才动手。",
+      "12 月 9 日央行连续第二次加息至 2.75%，六大行 Prime 12 月 10 日升至 4.95%。浮动与 HELOC 持有者立即重算月供，买家预批按新 Prime 复核；固定利率看债券市场，12 月 2 日的低报价已过期、须重新询价。下次议息 2027 年 1 月 27 日。",
   },
   {
     id: "condo-market",
@@ -95,4 +95,4 @@ export const marketSections: MarketSection[] = [
   },
 ];
 
-export const marketUpdatedAt = "2026-12-03";
+export const marketUpdatedAt = "2026-12-10";
