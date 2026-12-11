@@ -20,10 +20,33 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "gemini-chrome-skills-dec10-2026",
+  "date": "2026-12-11",
+  "time": "08:20",
+  "firstHand": true,
+  "heat": 64,
+  "tags": [
+    "AI工作流",
+    "营销文案",
+    "浏览器技术"
+  ],
+  "title": "Gemini in Chrome更新：参考文件、对话建模板与自动选用技能",
+  "summary": "Google 12月10日宣布Gemini in Chrome新增三项能力：为保存的技能附参考文件、通过对话创建技能、按当前页面和任务自动选用合适技能。更新向支持Gemini in Chrome的地区与语言的桌面版逐步推出；自动使用可逐技能关闭，发送邮件等敏感操作仍需确认，不保证Wendy账户已获功能。",
+  "wendyNote": "可评估把房源文案标准、品牌语气和新闻解读模板保存下来，减少每日网站及营销内容的重复提示。行动：用公开房源做一个中英双语摘要模板测试，核对面积、价格、来源日期与链接，人工审稿后再用；不自动发布或发送。",
+  "points": [
+    "12月10日：桌面Chrome逐步推出",
+    "参考文件＋对话创建＋自动选用",
+    "先试公开资料，核事实后发布"
+  ],
+  "source": "Google Chrome官方博客 · 12月10日；12月11日复核；示意图：Hot Radar",
+  "image": "/summaries/brief-dec11-chrome.svg",
+  "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+},
+{
   "id": "wowa-mortgage-quotes-dec10-2026",
   "date": "2026-12-11",
   "time": "07:00",
-  "source": "WOWA 房贷报价表 · 12月10日15:29 ET更新",
+  "source": "WOWA报价采集页 · 12月10日15:29 ET；12月11日复核；示意图：Hot Radar",
   "firstHand": false,
   "heat": 90,
   "tags": [
@@ -32,21 +55,21 @@ export const radarItems: RadarItem[] = [
     "浮动利率"
   ],
   "title": "加息后报价快照：受保5年固定最低4.39%，浮动最低3.75%",
-  "summary": "WOWA 12月10日15:29 ET报价显示，受保5年固定最低4.39%（30天升13基点）、受保5年浮动最低3.75%；常规（20%首付类）5年固定最低4.44%、浮动最低3.90%（30天升25基点）。这是其采集的最低报价、须符合信用与资格条件，不是每位借款人都能拿到的利率，平台之间口径亦有差异。",
-  "wendyNote": "买家和续贷客户不要只盯最低价：先分清受保还是常规、锁息多久、提前还款罚金怎么算，再让贷款顾问出书面报价。浮动已随Prime上调，固定则看债券收益率，两边都要按今天的数字重算月供。",
+  "summary": "WOWA 12月10日15:29 ET报价快照：受保5年固定最低4.39%、浮动最低3.75%；常规5年固定最低4.44%、浮动最低3.90%。这是平台采集的条件报价，不是所有客户都可获得，须核贷款保险资格、物业用途及产品条件。央行政策利率、贷款机构Prime与客户实际合同利率不同；本条是公告后的报价更新，不把旧报价称为今早实时承诺。",
+  "wendyNote": "固定与浮动报价的差距不能单独决定哪款更合适；浮动合同的付款及摊销调整也须逐份核对。行动：请贷款顾问给买家或续贷客户出适用资格、锁息期限、提前还款条款及月供的书面比较，再更新出价与现金流预算。",
   "points": [
     "受保5年固定最低4.39%",
     "受保浮动3.75%，常规浮动3.90%",
     "最低报价须核资格与锁息期"
   ],
-  "image": "/summaries/wowa-mortgage-quotes-dec10-2026.jpg",
+  "image": "/summaries/brief-dec11-rates.svg",
   "url": "https://wowa.ca/mortgage-rates"
 },
 {
   "id": "remax-2027-outlook-dec10-2026",
   "date": "2026-12-11",
   "time": "07:00",
-  "source": "RE/MAX Canada 2027 Housing Outlook · 12月10日发布",
+  "source": "RE/MAX Canada官方2027展望 · 12月10日；12月11日复核；示意图：Hot Radar",
   "firstHand": true,
   "heat": 88,
   "tags": [
@@ -55,22 +78,22 @@ export const radarItems: RadarItem[] = [
     "买家调查"
   ],
   "title": "RE/MAX 2027展望：GTA均价料持平、成交增6%，York区价料跌6.3%",
-  "summary": "RE/MAX Canada 12月10日发布2027年展望：其经纪调查估计GTA平均价2027年持平、成交量增6%，York Region均价料跌6.3%、成交增2.7%，全国均价料涨1.1%。Leger对1,527名加拿大人（11月6–8日）调查显示，仅18%准买家会借满最高批准额，56%想在首付与交割费后留1–6个月生活费储备。",
-  "wendyNote": "这是经纪估计与意向调查、不是保证，但信号一致：2027年可能是量先回、价未必回。卖家定价别预支涨幅；买家把月供舒适度和应急储备放在批准额度之前，谈判时也更有底气。",
+  "summary": "RE/MAX 12月10日发布2027展望，经纪调查预计GTA平均住宅成交价持平、成交量增6%；York Region平均价预计跌6.3%、成交量增2.7%。属于经纪估计，不是已成交结果或保证。官方展示2026年1–10月价格基数；不可直接与Royal LePage的Q4同比综合价格预测比较，二者指标和比较期不同。",
+  "wendyNote": "成交量回升预测不代表每个社区或房型价格必涨，官方页面的估计基数也不应当作2026全年最终成交均价。行动：卖家以同社区同房型近期成交定价；买家保留交割后现金储备，不按最高批准贷款额自动设预算。",
   "points": [
     "GTA均价料持平，成交料增6%",
     "York区均价料跌6.3%",
     "仅18%买家愿借满批准额"
   ],
-  "image": "/summaries/remax-2027-outlook-dec10-2026.jpg",
-  "url": "https://www.mpamag.com/ca/mortgage-industry/industry-trends/canadian-homebuyers-hold-back-on-mortgage-limits/600699"
+  "image": "/summaries/brief-dec11-forecast.svg",
+  "url": "https://blog.remax.ca/canadian-housing-market-outlook/"
 },
 {
   "id": "bill-c42-foreign-buyer-senate-dec2026",
   "date": "2026-12-11",
   "time": "07:00",
-  "source": "Immigration.ca · 12月10日更新（C-42立法进度）",
-  "firstHand": false,
+  "source": "加拿大国会LEGISinfo及C-42三读文本 · 12月11日复核",
+  "firstHand": true,
   "heat": 84,
   "tags": [
     "海外买家禁令",
@@ -78,7 +101,7 @@ export const radarItems: RadarItem[] = [
     "住房政策"
   ],
   "title": "海外买家禁令延长案过参院三读：延至2029年只差御准，新房豁免仍未生效",
-  "summary": "延长海外买家禁令的C-42法案已于12月8日完成参议院三读，两院均已通过，现等待御准（royal assent）；生效后禁令到期日将由2027年1月1日延至2029年1月1日。法案本身不设新房豁免，预算提出的新住宅豁免仍待规管程序，现行禁令与豁免条件不变。",
+  "summary": "截至12月11日早间，国会LEGISinfo列C-42为等待御准，最新活动是12月8日参议院三读通过。三读文本拟将非加拿大人购住宅禁令相关法律及规例的废止日延至2029年1月1日，不能把两院通过视为已经御准。本法案文本未加入普遍新房豁免；拟议豁免不等于当前可据以签约的规则。",
   "wendyNote": "海外客户别把「只差御准」当成已可签约，也别把拟议新房豁免当成已放开。出价前把身份、工签、物业类别交律师按现行法核实，并预留御准与规管文本公布后再复核。",
   "points": [
     "12月8日参院三读通过",
@@ -86,13 +109,13 @@ export const radarItems: RadarItem[] = [
     "新房豁免仍未生效"
   ],
   "image": "/summaries/bill-c42-foreign-buyer-senate-dec2026.jpg",
-  "url": "https://immigration.ca/canada-passes-legislation-to-extend-foreign-home-buyer-ban-until-2029/"
+  "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-42"
 },
 {
   "id": "valery-gta-rental-nov2026-dec2026",
   "date": "2026-12-11",
   "time": "07:00",
-  "source": "Valery Research GTA租赁报告（11月数据，12月7日读取TRREB MLS）",
+  "source": "Valery Research · 12月8日发布，TRREB MLS样本12月7日读取；12月11日复核；示意图：Hot Radar",
   "firstHand": false,
   "heat": 80,
   "tags": [
@@ -101,38 +124,38 @@ export const radarItems: RadarItem[] = [
     "成交租约"
   ],
   "title": "GTA Condo租赁11月：成交4,194套跌6.9%，平均租金$2,640涨2%、中位持平",
-  "summary": "Valery按TRREB MLS统计：11月GTA Condo公寓成交租约4,194套，同比跌6.9%，连续第五个月低于去年；新挂牌6,336套跌19.0%，月末在租6,429套、库存1.53个月。平均成交租金$2,640同比涨2.0%，中位$2,450持平；多伦多平均涨2.8%、Peel涨1.7%，York与Durham分别跌0.9%与1.5%。",
-  "wendyNote": "挂牌量跌得比成交快，房东议价环境没表面那么差，但中位租金没涨说明不能普遍提价。定价按同楼同户型成交租约和空置天数算，York、Durham的房源尤其要贴市。",
+  "summary": "近期报告（12月8日发布，非今日新月报）：Valery分析TRREB MLS记录，11月GTA Condo公寓成交租约4,194套、同比跌6.9%；平均成交租金$2,640、同比涨2.0%，中位$2,450持平。Toronto平均涨2.8%，York跌0.9%、Durham跌1.5%。该样本不包括专用租赁与MLS外租约，也不是TRREB官方独立月报、平台要价或法定涨租许可。",
+  "wendyNote": "平均涨幅与中位数不变说明房型组合和区域差异值得细查，不能据整体平均为每套房加价。行动：本周出租房以同楼同户型近期签约、车位及空置天数作比较，再调整挂牌和收益预算。",
   "points": [
     "11月成交租约4,194套，跌6.9%",
     "平均租金$2,640涨2%，中位持平",
     "在租库存降至1.53个月"
   ],
-  "image": "/summaries/valery-gta-rental-nov2026-dec2026.jpg",
-  "url": "http://valery.ca/research/gta-rental-market-report-december-2026/"
+  "image": "/summaries/brief-dec11-rental.svg",
+  "url": "https://valery.ca/research/gta-rental-market-report-december-2026/"
 },
 {
   "id": "toronto-mtsa-zoning-dec10-2026",
   "date": "2026-12-11",
   "time": "07:00",
-  "source": "多伦多市议员 Shelley Carroll · 12月10日；市府站区规划页交叉核对",
-  "firstHand": false,
+  "source": "Toronto市府站区分区草案及日程 · 12月11日复核；12月10日议员消息跟进；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 78,
   "tags": [
     "站区规划",
     "Toronto 416",
     "住房供应"
   ],
-  "title": "120个站区增密草案：容量估55万–65万套，1月21日上委员会、2月议会表决",
-  "summary": "市议员Shelley Carroll 12月10日说明120个交通站区拟议分区：住宅区可出现五plex、六plex及最高4层30套小公寓，距站200米内部分地块可达6层60套；市规划估新增容量55万–65万套，但不等于都会建成。最终建议1月21日交规划与住房委员会，预计2月3–4日上议会，1月11日另有线上说明会。",
-  "wendyNote": "站区附近地块的开发潜力要逐址查地图、退界与市政服务容量，容量数字不能直接折成售价溢价。手上有站区房源的卖家，现在就该把地址对应的草案图层查清，表决前别承诺买家一定能建。",
+  "title": "Toronto 120站区分区草案待审：1月11日说明会、1月21日委员会",
+  "summary": "Toronto市府已公开120个P/MTSA站区的分区附例草案、地图及Official Plan Amendment，计划2027年1月11日18:30–20:30线上说明会、1月21日提交Planning and Housing Committee审议。站区一般距地铁、GO或LRT约500–800米；2025年省府批准的政策与目前待审分区草案是不同阶段。具体地块须结合分区文本和对应地图，不能当作全市统一已生效的建房权。",
+  "wendyNote": "对416近站房源，规划潜力可能影响买卖双方评估，但不等于审批保证或已落成供应。行动：把客户目标地址对应到市府草案地图，记录适用限制和待审事项，在定价或宣传前核实，不保证任何地块必能增建。",
   "points": [
-    "120站区容量估55万–65万套",
-    "近站可达6层60套（部分地块）",
-    "1月21日委员会，2月议会"
+    "120站区：附例草案及地图可查",
+    "2027年1月11日线上说明会",
+    "1月21日委员会审议，非已获建房批准"
   ],
-  "image": "/summaries/toronto-mtsa-zoning-dec10-2026.jpg",
-  "url": "https://www.shelleycarroll.ca/post/what-could-more-housing-near-transit-mean-for-our-neighbourhoods"
+  "image": "/summaries/brief-dec11-zoning.svg",
+  "url": "https://www.toronto.ca/city-government/planning-development/planning-studies-initiatives/zoning-for-major-transit-station-areas/"
 },
 {
   "id": "gta-buy-sell-first-dec10-2026",
