@@ -20,6 +20,144 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "wowa-mortgage-quotes-dec10-2026",
+  "date": "2026-12-11",
+  "time": "07:00",
+  "source": "WOWA 房贷报价表 · 12月10日15:29 ET更新",
+  "firstHand": false,
+  "heat": 90,
+  "tags": [
+    "房贷报价",
+    "固定利率",
+    "浮动利率"
+  ],
+  "title": "加息后报价快照：受保5年固定最低4.39%，浮动最低3.75%",
+  "summary": "WOWA 12月10日15:29 ET报价显示，受保5年固定最低4.39%（30天升13基点）、受保5年浮动最低3.75%；常规（20%首付类）5年固定最低4.44%、浮动最低3.90%（30天升25基点）。这是其采集的最低报价、须符合信用与资格条件，不是每位借款人都能拿到的利率，平台之间口径亦有差异。",
+  "wendyNote": "买家和续贷客户不要只盯最低价：先分清受保还是常规、锁息多久、提前还款罚金怎么算，再让贷款顾问出书面报价。浮动已随Prime上调，固定则看债券收益率，两边都要按今天的数字重算月供。",
+  "points": [
+    "受保5年固定最低4.39%",
+    "受保浮动3.75%，常规浮动3.90%",
+    "最低报价须核资格与锁息期"
+  ],
+  "image": "/summaries/wowa-mortgage-quotes-dec10-2026.jpg",
+  "url": "https://wowa.ca/mortgage-rates"
+},
+{
+  "id": "remax-2027-outlook-dec10-2026",
+  "date": "2026-12-11",
+  "time": "07:00",
+  "source": "RE/MAX Canada 2027 Housing Outlook · 12月10日发布",
+  "firstHand": true,
+  "heat": 88,
+  "tags": [
+    "2027展望",
+    "GTA成交",
+    "买家调查"
+  ],
+  "title": "RE/MAX 2027展望：GTA均价料持平、成交增6%，York区价料跌6.3%",
+  "summary": "RE/MAX Canada 12月10日发布2027年展望：其经纪调查估计GTA平均价2027年持平、成交量增6%，York Region均价料跌6.3%、成交增2.7%，全国均价料涨1.1%。Leger对1,527名加拿大人（11月6–8日）调查显示，仅18%准买家会借满最高批准额，56%想在首付与交割费后留1–6个月生活费储备。",
+  "wendyNote": "这是经纪估计与意向调查、不是保证，但信号一致：2027年可能是量先回、价未必回。卖家定价别预支涨幅；买家把月供舒适度和应急储备放在批准额度之前，谈判时也更有底气。",
+  "points": [
+    "GTA均价料持平，成交料增6%",
+    "York区均价料跌6.3%",
+    "仅18%买家愿借满批准额"
+  ],
+  "image": "/summaries/remax-2027-outlook-dec10-2026.jpg",
+  "url": "https://www.mpamag.com/ca/mortgage-industry/industry-trends/canadian-homebuyers-hold-back-on-mortgage-limits/600699"
+},
+{
+  "id": "bill-c42-foreign-buyer-senate-dec2026",
+  "date": "2026-12-11",
+  "time": "07:00",
+  "source": "Immigration.ca · 12月10日更新（C-42立法进度）",
+  "firstHand": false,
+  "heat": 84,
+  "tags": [
+    "海外买家禁令",
+    "C-42",
+    "住房政策"
+  ],
+  "title": "海外买家禁令延长案过参院三读：延至2029年只差御准，新房豁免仍未生效",
+  "summary": "延长海外买家禁令的C-42法案已于12月8日完成参议院三读，两院均已通过，现等待御准（royal assent）；生效后禁令到期日将由2027年1月1日延至2029年1月1日。法案本身不设新房豁免，预算提出的新住宅豁免仍待规管程序，现行禁令与豁免条件不变。",
+  "wendyNote": "海外客户别把「只差御准」当成已可签约，也别把拟议新房豁免当成已放开。出价前把身份、工签、物业类别交律师按现行法核实，并预留御准与规管文本公布后再复核。",
+  "points": [
+    "12月8日参院三读通过",
+    "延至2029年只差御准",
+    "新房豁免仍未生效"
+  ],
+  "image": "/summaries/bill-c42-foreign-buyer-senate-dec2026.jpg",
+  "url": "https://immigration.ca/canada-passes-legislation-to-extend-foreign-home-buyer-ban-until-2029/"
+},
+{
+  "id": "valery-gta-rental-nov2026-dec2026",
+  "date": "2026-12-11",
+  "time": "07:00",
+  "source": "Valery Research GTA租赁报告（11月数据，12月7日读取TRREB MLS）",
+  "firstHand": false,
+  "heat": 80,
+  "tags": [
+    "GTA租赁",
+    "Condo租金",
+    "成交租约"
+  ],
+  "title": "GTA Condo租赁11月：成交4,194套跌6.9%，平均租金$2,640涨2%、中位持平",
+  "summary": "Valery按TRREB MLS统计：11月GTA Condo公寓成交租约4,194套，同比跌6.9%，连续第五个月低于去年；新挂牌6,336套跌19.0%，月末在租6,429套、库存1.53个月。平均成交租金$2,640同比涨2.0%，中位$2,450持平；多伦多平均涨2.8%、Peel涨1.7%，York与Durham分别跌0.9%与1.5%。",
+  "wendyNote": "挂牌量跌得比成交快，房东议价环境没表面那么差，但中位租金没涨说明不能普遍提价。定价按同楼同户型成交租约和空置天数算，York、Durham的房源尤其要贴市。",
+  "points": [
+    "11月成交租约4,194套，跌6.9%",
+    "平均租金$2,640涨2%，中位持平",
+    "在租库存降至1.53个月"
+  ],
+  "image": "/summaries/valery-gta-rental-nov2026-dec2026.jpg",
+  "url": "http://valery.ca/research/gta-rental-market-report-december-2026/"
+},
+{
+  "id": "toronto-mtsa-zoning-dec10-2026",
+  "date": "2026-12-11",
+  "time": "07:00",
+  "source": "多伦多市议员 Shelley Carroll · 12月10日；市府站区规划页交叉核对",
+  "firstHand": false,
+  "heat": 78,
+  "tags": [
+    "站区规划",
+    "Toronto 416",
+    "住房供应"
+  ],
+  "title": "120个站区增密草案：容量估55万–65万套，1月21日上委员会、2月议会表决",
+  "summary": "市议员Shelley Carroll 12月10日说明120个交通站区拟议分区：住宅区可出现五plex、六plex及最高4层30套小公寓，距站200米内部分地块可达6层60套；市规划估新增容量55万–65万套，但不等于都会建成。最终建议1月21日交规划与住房委员会，预计2月3–4日上议会，1月11日另有线上说明会。",
+  "wendyNote": "站区附近地块的开发潜力要逐址查地图、退界与市政服务容量，容量数字不能直接折成售价溢价。手上有站区房源的卖家，现在就该把地址对应的草案图层查清，表决前别承诺买家一定能建。",
+  "points": [
+    "120站区容量估55万–65万套",
+    "近站可达6层60套（部分地块）",
+    "1月21日委员会，2月议会"
+  ],
+  "image": "/summaries/toronto-mtsa-zoning-dec10-2026.jpg",
+  "url": "https://www.shelleycarroll.ca/post/what-could-more-housing-near-transit-mean-for-our-neighbourhoods"
+},
+{
+  "id": "gta-buy-sell-first-dec10-2026",
+  "date": "2026-12-11",
+  "time": "07:00",
+  "source": "LocalToronto · 12月10日核实（TRREB 11月数据）",
+  "firstHand": false,
+  "heat": 74,
+  "tags": [
+    "换房决策",
+    "库存月数",
+    "过桥贷款"
+  ],
+  "title": "换房先买还是先卖：11月库存多伦多4.6个月、York 5.0个月，过桥成本随Prime升",
+  "summary": "LocalToronto 12月10日按TRREB 11月数据分析：GTA均价$991,853同比跌4.6%、在售22,396套，库存月数多伦多市4.6、Peel 4.8、York 5.0，Halton被形容为平衡市场。Prime升至4.95%后，若过桥贷款为Prime加2–3个百分点，年成本约6.95%–7.95%。",
+  "wendyNote": "需要卖房款才能买下一套的家庭，先卖的风险明显更低；先买就要把过桥利息、双持成本和卖价不确定性都算进预算。换房客户先让我按其社区与房型拉近期成交和在售竞争，再定顺序。",
+  "points": [
+    "库存：多伦多4.6个月，York 5.0",
+    "GTA在售22,396套，均价跌4.6%",
+    "过桥年成本约6.95%–7.95%"
+  ],
+  "image": "/summaries/gta-buy-sell-first-dec10-2026.jpg",
+  "url": "https://www.localtoronto.com/buy-first-or-sell-first-gta/"
+},
+{
   "id": "claude-explore-beta-dec9-2026",
   "date": "2026-12-10",
   "time": "08:20",
