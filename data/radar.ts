@@ -20,6 +20,144 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "crea-ontario-nov2026-dec2026",
+  "date": "2026-12-12",
+  "time": "07:00",
+  "source": "CREA / OREA 统计页 · 11月数据，12月12日读取",
+  "firstHand": true,
+  "heat": 88,
+  "tags": [
+    "CREA",
+    "安省成交",
+    "库存月数"
+  ],
+  "title": "CREA安省11月：成交11,194套跌7.7%，库存5.4个月远高于长期均值",
+  "summary": "CREA统计页显示，安省11月MLS成交11,194套，同比跌7.7%，较10年平均低25.2%；平均价$780,063跌4.5%，月末在售60,535套，库存5.4个月（去年5.2、长期均值3.2）。全国成交同比跌8.3%，综合基准价$728,400跌3.7%，公寓基准价跌6.6%为各房型最弱。",
+  "wendyNote": "安省库存明显高于常态，买家选择多、卖家不能靠稀缺定价；但GTA与安省口径不同，定价仍要落到社区与房型。公寓基准跌幅最大，Condo卖家尤其要贴近近期成交。",
+  "points": [
+    "安省成交11,194套，跌7.7%",
+    "库存5.4个月，长期均值3.2",
+    "全国公寓基准价跌6.6%"
+  ],
+  "image": "/summaries/crea-ontario-nov2026-dec2026.jpg",
+  "url": "https://stats.crea.ca/board/orea/"
+},
+{
+  "id": "boc-jan-pause-odds-dec2026",
+  "date": "2026-12-12",
+  "time": "07:00",
+  "source": "Canadian Press via Building.ca · 12月10日",
+  "firstHand": false,
+  "heat": 84,
+  "tags": [
+    "央行展望",
+    "1月议息",
+    "浮动利率"
+  ],
+  "title": "加息后市场押注1月暂停：LSEG数据显示按兵不动概率76%",
+  "summary": "央行12月9日连二加息至2.75%（中性区间中点）后，LSEG数据显示市场给1月27日按兵不动的概率为76%；CIBC、TD、Oxford经济学家多预期先暂停观察通胀传导，RBC则仍预估2027上半年再加50基点。预测分歧大，11月CPI将于12月14日公布。",
+  "wendyNote": "浮动借款人别把76%当承诺：预算仍要留再加25基点的余量。续贷在120天内的客户先锁息再比较，1月议息和CPI数据出来后再决定浮动还是固定。",
+  "points": [
+    "1月27日暂停概率76%（LSEG）",
+    "CIBC/TD料暂停，RBC料再加50基点",
+    "11月CPI 12月14日公布"
+  ],
+  "image": "/summaries/boc-jan-pause-odds-dec2026.jpg",
+  "url": "https://building.ca/bank-of-canada-expected-to-pause-in-2027-after-back-to-back-rate-hikes/"
+},
+{
+  "id": "suburban-condo-905-dec11-2026",
+  "date": "2026-12-12",
+  "time": "07:00",
+  "source": "Canadian Mortgage Professional · 12月11日（TRREB 11月数据）",
+  "firstHand": false,
+  "heat": 85,
+  "tags": [
+    "905 Condo",
+    "Peel",
+    "York"
+  ],
+  "title": "905 Condo跌得比市中心快：Peel基准跌9.5%、York跌9.4%，多伦多跌6.5%",
+  "summary": "CMP 12月11日按TRREB 11月数据分析：Condo公寓基准价Peel同比跌9.5%、York跌9.4%，均深于多伦多市的6.5%；905平均成交价$536,629跌8.2%，416为$650,092跌7.4%。11月GTA Condo成交1,163套跌9.8%，前11月累计14,858套、均价$624,029跌6.8%。",
+  "wendyNote": "郊区Condo的议价空间比市中心更大，买家可重点比同楼降价与在售天数；Peel、York卖家定价要按本区基准走，不能借416的跌幅自我安慰。投资客还要把租金与管理费一起算。",
+  "points": [
+    "Peel基准-9.5%，York-9.4%",
+    "905均价$536,629，跌8.2%",
+    "416均价$650,092，跌7.4%"
+  ],
+  "image": "/summaries/suburban-condo-905-dec11-2026.jpg",
+  "url": "https://www.mpamag.com/ca/mortgage-industry/market-updates/suburban-condos-lead-toronto-area-price-slide/600872"
+},
+{
+  "id": "valery-below-2022-median-dec2026",
+  "date": "2026-12-12",
+  "time": "07:00",
+  "source": "Valery Research · 12月11日（TRREB MLS，1–10月）",
+  "firstHand": false,
+  "heat": 82,
+  "tags": [
+    "2022峰值",
+    "Brampton",
+    "成交价"
+  ],
+  "title": "今年成交低于2022中位价比例：Brampton达94%居首，多伦多70%最低",
+  "summary": "Valery 12月11日研究（2026年1–10月对比各市2022年同房型中位价）：Brampton 93.95%成交低于2022中位，为19个GTA市镇最高，Milton 89.93%、Ajax 89.37%；多伦多69.85%最低。Brampton Condo公寓更达96.68%。这是与组别中位价的比较，不等于每个卖家的实际盈亏。",
+  "wendyNote": "2022年高位买入的郊区业主，账面压力真实存在，卖房前先算净 proceeds 与换房差价；买家则可用同房型2022中位作谈判参照，但仍以同街近期成交为准，别把比例当折扣。",
+  "points": [
+    "Brampton 93.95%低于2022中位",
+    "多伦多69.85%，19市镇最低",
+    "比例不等于卖家实际盈亏"
+  ],
+  "image": "/summaries/valery-below-2022-median-dec2026.jpg",
+  "url": "http://valery.ca/research/gta-homes-sold-below-2022-median/"
+},
+{
+  "id": "construction-slump-supply-dec2026",
+  "date": "2026-12-12",
+  "time": "07:00",
+  "source": "Financial Post · 12月10日（RESCON转载）",
+  "firstHand": false,
+  "heat": 80,
+  "tags": [
+    "建筑业",
+    "供应风险",
+    "楼花"
+  ],
+  "title": "建筑业寒冬：安省65%建筑商已裁员，Markham近完工楼盘进接管",
+  "summary": "Financial Post 12月10日报道：CHBA一季度调查中安省65%建筑商称自己或分包商已裁员且无意即时复聘；Markham 131套EverHome项目约86%完工仍于10月被接管，欠Meridian约$5,770万、建筑留置权逾$1,100万。CMHC估恢复疫前负担能力需年开工41.7万–46.9万套，约为当前预测231,000套的两倍。",
+  "wendyNote": "楼花买家要把开发商财务与完工风险放进决策：查Tarion登记、托管与延期条款，别只看折扣。长期看建筑产能流失会限制未来供应，但这不构成今天追价的理由。",
+  "points": [
+    "安省65%建筑商已裁员",
+    "EverHome 86%完工仍被接管",
+    "所需开工约为当前预测两倍"
+  ],
+  "image": "/summaries/construction-slump-supply-dec2026.jpg",
+  "url": "https://www.rescon.com/news/how-canada%E2%80%99s-housing-slump-could-make-homes-even-less-affordable-in-the-long-run"
+},
+{
+  "id": "statcan-permits-oct2026-dec2026",
+  "date": "2026-12-12",
+  "time": "07:00",
+  "source": "Statistics Canada 10月建筑许可 · 12月11日发布",
+  "firstHand": false,
+  "heat": 78,
+  "tags": [
+    "建筑许可",
+    "多户住宅",
+    "供应"
+  ],
+  "title": "10月建筑许可反弹：住宅许可值涨15.3%，多伦多CMA总额涨18.6%",
+  "summary": "统计局12月11日发布：10月全国建筑许可总值$136亿环比涨9.0%，住宅许可$86亿涨15.3%，其中多户涨22.5%至$59亿，安省多户增量$6.204亿居首；获批住宅25,839套环比涨14.5%但同比仍跌6.5%。多伦多CMA许可总额$26.6亿环比涨18.6%、同比涨22.5%。许可不等于开工或完工。",
+  "wendyNote": "多户许可回升对未来租赁与Condo供应是积极信号，但单月波动大、且获批套数同比仍在跌。评估新盘与出租投资时，看许可后是否真开工，别把许可值当成交供应。",
+  "points": [
+    "住宅许可值环比涨15.3%",
+    "多户涨22.5%，安省增量居首",
+    "获批套数同比仍跌6.5%"
+  ],
+  "image": "/summaries/statcan-permits-oct2026-dec2026.jpg",
+  "url": "https://koreanhomes.ca/en/articles/news-2026-12-11-october-building-permits/"
+},
+{
   "id": "gemini-chrome-skills-dec10-2026",
   "date": "2026-12-11",
   "time": "08:20",
