@@ -20,6 +20,52 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "vercel-2fa-jan20-dec11-2026",
+  "date": "2026-12-12",
+  "time": "08:20",
+  "firstHand": true,
+  "heat": 66,
+  "tags": [
+    "网站维护",
+    "账户要求",
+    "截止日期"
+  ],
+  "title": "Vercel公布双重验证要求：最迟2027年1月20日须启用验证器",
+  "source": "Vercel官方 · 12月11日；示意图：Hot Radar",
+  "summary": "Vercel 12月11日宣布，2027年1月20日起所有账户须启用2FA，期限前会分阶段实施并通过邮件和Dashboard通知。要求适用于账户时，须先配置验证器App才能继续使用Dashboard、CLI或API；已有验证器的账户已满足要求。官方同时提示核对发布脚本所用个人访问令牌所属账户。此公告不代表Wendy账户当前未合规。",
+  "wendyNote": "网站编辑、部署及获客页面维护可能受账户访问影响，不等于现有公开网站会在截止日自动下线。行动：请实际账户持有人核对官方通知及发布账户是否满足要求；本轮不修改凭证或访问设置。",
+  "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+  "points": [
+    "12月11日宣布：2FA将分阶段要求",
+    "最终日期：2027年1月20日",
+    "核对账户通知及发布依赖"
+  ],
+  "image": "/summaries/brief-dec12-auth.svg"
+},
+{
+  "id": "claude-dispatch-retired-dec11-2026",
+  "date": "2026-12-12",
+  "time": "08:20",
+  "firstHand": true,
+  "heat": 52,
+  "tags": [
+    "AI任务",
+    "功能退役",
+    "资料导出"
+  ],
+  "title": "Claude Dispatch正式退役：旧定时任务停止，资料不会自动迁移",
+  "source": "Anthropic官方 · 12月11日；示意图：Hot Radar",
+  "summary": "Anthropic 12月11日宣布Claude Cowork中的Dispatch已退役，不能再发送Dispatch消息，旧Dispatch定时任务不再在电脑运行。记忆和聊天不会自动迁移；按组织许可可下载资料与任务清单。官方称原使用电脑的Settings > Desktop app中保存选项，自退役通知出现后至少保留30天。云端Cowork及Projects等替代能力须核套餐资格；不代表其他平台任务受影响。",
+  "wendyNote": "若团队曾用Dispatch安排房源资料或营销整理，应检查任务是否停止及是否有资料需要保留；尚未确认Wendy使用此功能。行动：仅在确实使用过Dispatch时，由账户持有人核对旧任务清单、保存所需资料，再评估替代流程，避免漏做或重复执行。",
+  "url": "https://claude.com/changelog/dispatch-is-now-retired",
+  "points": [
+    "12月11日：Dispatch已退役",
+    "旧任务停止，资料不自动迁移",
+    "导出窗口至少自通知后30天"
+  ],
+  "image": "/summaries/brief-dec12-dispatch.svg"
+},
+{
   "id": "crea-ontario-nov2026-dec2026",
   "date": "2026-12-12",
   "time": "07:00",
@@ -46,47 +92,47 @@ export const radarItems: RadarItem[] = [
   "id": "boc-jan-pause-odds-dec2026",
   "date": "2026-12-12",
   "time": "07:00",
-  "source": "Canadian Press via Building.ca · 12月10日",
-  "firstHand": false,
+  "source": "Statistics Canada官方2026–2027发布日历 · 12月12日复核；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 84,
   "tags": [
     "央行展望",
     "1月议息",
     "浮动利率"
   ],
-  "title": "加息后市场押注1月暂停：LSEG数据显示按兵不动概率76%",
-  "summary": "央行12月9日连二加息至2.75%（中性区间中点）后，LSEG数据显示市场给1月27日按兵不动的概率为76%；CIBC、TD、Oxford经济学家多预期先暂停观察通胀传导，RBC则仍预估2027上半年再加50基点。预测分歧大，11月CPI将于12月14日公布。",
-  "wendyNote": "浮动借款人别把76%当承诺：预算仍要留再加25基点的余量。续贷在120天内的客户先锁息再比较，1月议息和CPI数据出来后再决定浮动还是固定。",
+  "title": "下周观察：11月CPI定于12月14日公布，利率预测不能当按揭承诺",
+  "summary": "统计局官方日历列明11月消费者物价指数于2026年12月14日发布；截至12月12日尚未公布。它是央行后续观察的经济数据之一，不是议息结果。原条目引用12月10日报道的76%暂停概率属于当时市场定价，未作本晨实时复核，本条不将其作为最新概率或央行承诺。政策利率、银行Prime和客户实际按揭合同利率不同。",
+  "wendyNote": "融资客户应按自身合同及有效报价做预算，不靠一次CPI或暂停加息预测保证月供。行动：核对当前锁息到期日和实际利率，再请贷款顾问按利率不变及上升情景比较负担能力；公布后以实际结果和书面报价更新。",
   "points": [
-    "1月27日暂停概率76%（LSEG）",
-    "CIBC/TD料暂停，RBC料再加50基点",
-    "11月CPI 12月14日公布"
+    "11月CPI：2026年12月14日发布",
+    "截至12月12日尚无该月结果",
+    "市场预测≠央行决定≠房贷报价"
   ],
-  "image": "/summaries/boc-jan-pause-odds-dec2026.jpg",
-  "url": "https://building.ca/bank-of-canada-expected-to-pause-in-2027-after-back-to-back-rate-hikes/"
+  "image": "/summaries/brief-dec12-cpi.svg",
+  "url": "https://www150.statcan.gc.ca/n1/en/release-diffusion/2026-eng.pdf"
 },
 {
   "id": "suburban-condo-905-dec11-2026",
   "date": "2026-12-12",
   "time": "07:00",
-  "source": "Canadian Mortgage Professional · 12月11日（TRREB 11月数据）",
-  "firstHand": false,
+  "source": "TRREB 11月Market Watch原PDF复核；CMP 12月11日分析；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 85,
   "tags": [
     "905 Condo",
     "Peel",
     "York"
   ],
-  "title": "905 Condo跌得比市中心快：Peel基准跌9.5%、York跌9.4%，多伦多跌6.5%",
-  "summary": "CMP 12月11日按TRREB 11月数据分析：Condo公寓基准价Peel同比跌9.5%、York跌9.4%，均深于多伦多市的6.5%；905平均成交价$536,629跌8.2%，416为$650,092跌7.4%。11月GTA Condo成交1,163套跌9.8%，前11月累计14,858套、均价$624,029跌6.8%。",
-  "wendyNote": "郊区Condo的议价空间比市中心更大，买家可重点比同楼降价与在售天数；Peel、York卖家定价要按本区基准走，不能借416的跌幅自我安慰。投资客还要把租金与管理费一起算。",
+  "title": "Condo区域分化：Peel与York基准跌幅大于多伦多市，不等于市中心比较",
+  "summary": "CMP 12月11日分析11月Condo市场；TRREB原表确认公寓基准同比Peel -9.48%、York -9.41%、多伦多市 -6.51%。905平均成交价$536,629、416为$650,092，分别同比跌8.2%、7.4%。City of Toronto指全多伦多市，不能称为Downtown；基准指数与当月平均成交价也属不同指标。这是既有11月数据的区域解读，并非新月报。",
+  "wendyNote": "区域跌幅可提示客户需要更细的比较，但不能据平均走势保证某套郊区Condo议价空间更大。行动：按同楼、面积、车位和租约情况拉近期成交及竞争房源，核现金流和管理费后再定报价或挂牌价。",
   "points": [
-    "Peel基准-9.5%，York-9.4%",
-    "905均价$536,629，跌8.2%",
-    "416均价$650,092，跌7.4%"
+    "Peel公寓基准同比-9.48%",
+    "York -9.41%，Toronto市-6.51%",
+    "城市≠市中心；基准价≠成交均价"
   ],
-  "image": "/summaries/suburban-condo-905-dec11-2026.jpg",
-  "url": "https://www.mpamag.com/ca/mortgage-industry/market-updates/suburban-condos-lead-toronto-area-price-slide/600872"
+  "image": "/summaries/brief-dec12-condo.svg",
+  "url": "https://trreb.ca/wp-content/files/market-stats/market-watch/mw2611.pdf"
 },
 {
   "id": "valery-below-2022-median-dec2026",
@@ -138,24 +184,24 @@ export const radarItems: RadarItem[] = [
   "id": "statcan-permits-oct2026-dec2026",
   "date": "2026-12-12",
   "time": "07:00",
-  "source": "Statistics Canada 10月建筑许可 · 12月11日发布",
-  "firstHand": false,
+  "source": "Statistics Canada · 12月11日原始发布；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 78,
   "tags": [
     "建筑许可",
     "多户住宅",
     "供应"
   ],
-  "title": "10月建筑许可反弹：住宅许可值涨15.3%，多伦多CMA总额涨18.6%",
-  "summary": "统计局12月11日发布：10月全国建筑许可总值$136亿环比涨9.0%，住宅许可$86亿涨15.3%，其中多户涨22.5%至$59亿，安省多户增量$6.204亿居首；获批住宅25,839套环比涨14.5%但同比仍跌6.5%。多伦多CMA许可总额$26.6亿环比涨18.6%、同比涨22.5%。许可不等于开工或完工。",
-  "wendyNote": "多户许可回升对未来租赁与Condo供应是积极信号，但单月波动大、且获批套数同比仍在跌。评估新盘与出租投资时，看许可后是否真开工，别把许可值当成交供应。",
+  "title": "统计局10月建筑许可回升：住宅金额增15.3%，安省领涨多户增量",
+  "summary": "统计局12月11日公布10月数据：全国建筑许可总值$136亿，环比增9.0%；住宅许可值$86亿、增15.3%，主要来自多户。安省多户许可值环比增量$6.204亿居首；全国获批住宅约25,800套、环比增14.5%。这些是季调许可与建设意向，不是已开工、完工或当前可出租供应；全国及安省金额不能直接代替Toronto某社区套数。",
+  "wendyNote": "潜在住宅供应回升值得跟踪，但单月许可金额会受大型项目和造价影响，不能由此断言租金将跌。行动：评估出租或Condo投资时，逐个核附近项目有没有真正开工及预计交付时间，再做未来租金和竞争情景。",
   "points": [
-    "住宅许可值环比涨15.3%",
-    "多户涨22.5%，安省增量居首",
-    "获批套数同比仍跌6.5%"
+    "住宅许可金额环比+15.3%",
+    "安省多户增量$6.204亿",
+    "许可意向不等于开工或可租供应"
   ],
-  "image": "/summaries/statcan-permits-oct2026-dec2026.jpg",
-  "url": "https://koreanhomes.ca/en/articles/news-2026-12-11-october-building-permits/"
+  "image": "/summaries/brief-dec12-permits.svg",
+  "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211b-eng.htm"
 },
 {
   "id": "gemini-chrome-skills-dec10-2026",
