@@ -20,96 +20,119 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "vercel-astra63-gateway-dec11-2026",
+  "date": "2026-12-13",
+  "time": "08:20",
+  "firstHand": true,
+  "heat": 55,
+  "tags": [
+    "AI网站工具",
+    "营销技术",
+    "近期更新"
+  ],
+  "title": "近期网站AI更新：Vercel AI Gateway加入GPT-6.3 Astra",
+  "source": "Vercel官方 · 12月11日发布；示意图：Hot Radar",
+  "summary": "Vercel 12月11日宣布AI Gateway加入GPT-6.3 Astra，支持结构化输出、工具调用及AI SDK等集成。厂商称其改进前端设计及长任务跟进能力；这是厂商能力说明，不是本站测试结论或自动升级通知，也不代表ChatGPT套餐包含此API用量。上线需另核模型价格、调用成本和适用数据处理条件。",
+  "wendyNote": "可作为地产网站FAQ、双语内容整理或移动端页面维护的候选工具，但不因新模型发布就更换现有流程。行动：用公开房源资料做小规模测试，比较事实准确性、来源链接、手机显示效果及实际成本，再决定是否值得采用；不改模型配置、凭证或收费设置。",
+  "points": [
+    "12月11日：AI Gateway新增模型",
+    "支持结构化输出及工具集成",
+    "先测公开资料、效果及实际成本"
+  ],
+  "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+  "image": "/summaries/brief-dec13-ai.svg"
+},
+{
   "id": "cpi-nov-preview-rbc-dec2026",
   "date": "2026-12-13",
   "time": "07:00",
-  "source": "RBC Economics / Canadian Mortgage Professional · 12月11日",
-  "firstHand": false,
+  "source": "RBC Economics 12月11日原文；Statistics Canada日程复核；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 86,
   "tags": [
     "CPI预览",
     "通胀",
     "1月议息"
   ],
-  "title": "11月CPI明日公布：RBC料通胀降至2.5%，核心却可能微升至2.1%",
-  "summary": "统计局将于12月14日公布11月CPI。RBC经济学家预计整体通胀由10月3.1%降至2.5%，主因汽油与取暖油价格环比跌10%–15%；剔除食品能源的核心通胀则料由1.8%微升至2.1%，多属基期效应。CIBC与市场共识为2.6%。这是预测，不是已公布结果。",
-  "wendyNote": "整体通胀降温若主要靠油价，未必能让央行就此停手，浮动借款人别提前放松预算。明早看核心与租金分项：租金要价已低于去年，若传导到实付租金，对1月议息才是更实在的利好。",
+  "title": "明日CPI观察的新预测：RBC料整体2.5%，剔除食能指标2.1%",
+  "summary": "RBC 12月11日对12月14日公布的11月CPI预测：整体同比由10月3.1%降至2.5%，剔除食品及能源指标由1.8%升至2.1%，后者主要受基期效应影响。该剔除指标不是央行CPI-trim或CPI-median，不能混称所有核心指标。RBC预计较弱挂牌租金向实际支付租金的传导存在时滞。均为机构预测，12月13日尚非官方结果；这是在既有日程观察上补充预测细节。",
+  "wendyNote": "整体通胀下降与剔除食能指标上升可同时出现，不能用单一预测保证央行暂停或房贷变便宜。行动：明日对照实际整体、trim/median及住房分项，再向融资客户解释差异；出价预算仍以实际书面贷款条件为准。",
   "points": [
-    "RBC料11月CPI降至2.5%",
-    "核心料升至2.1%，属基期效应",
-    "12月14日公布，非已出结果"
+    "RBC预测：整体CPI同比2.5%",
+    "剔除食能2.1%，非trim/median",
+    "12月14日才公布官方结果"
   ],
-  "image": "/summaries/cpi-nov-preview-rbc-dec2026.jpg",
-  "url": "https://www.mpamag.com/ca/mortgage-industry/industry-trends/canadas-inflation-seen-cooling-in-november-but-hikes-stay-in-play/600881"
+  "image": "/summaries/brief-dec13-cpi.svg",
+  "url": "https://www.rbc.com/en/economics/forward-guidance/canadian-inflation-to-ease-in-november-as-energy-prices-drop/"
 },
 {
   "id": "bond-yield-fall-fixed-dec2026",
   "date": "2026-12-13",
   "time": "07:00",
-  "source": "Humber Bay Mortgages / nesto · 12月11日（加拿大央行债息数据）",
-  "firstHand": false,
+  "source": "Bank of Canada官方基准债息页及Valet日序列 · 12月13日读取；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 84,
   "tags": [
     "5年债息",
     "固定利率",
     "房贷"
   ],
-  "title": "加息周债息反跌：5年期国债收益率由3.625%降至约3.27%",
-  "summary": "央行12月9日加息至2.75%的同一周，加拿大5年期国债收益率却连续回落：12月3日收3.625%，12月11日早约3.27%（nesto同日亦报3.27%）。固定房贷跟随债息而非政策利率，nesto 12月11日最低受保5年固定为4.44%，报价因资格与产品而异。",
-  "wendyNote": "浮动成本刚升、固定报价却有下行空间，固定与浮动的差距正在收窄。续贷或新买客户值得让贷款顾问按同一资格重报固定价并锁息比较，别用上周的固定报价做决定。",
+  "title": "近期债息回落：央行5年基准日值12月10日为3.33%，不等于房贷报价",
+  "summary": "本次读取的央行5年期加拿大国债基准日序列，12月3日为3.61%，12月10日为3.33%；所返回数据截至12月10日。原经纪文章的3.625%至12月11日早3.27%属于不同来源或时点，本条不将其混作同一官方收盘序列。债息、央行政策利率、银行Prime及客户实际按揭利率不是同一指标；固定报价受债息等融资成本影响，非机械同步。",
+  "wendyNote": "债息回落为重新比较固定报价提供背景，但不能保证贷款机构立即下调或所有客户拿到相同利率。行动：请贷款顾问按同一借款资格及物业用途提供当日固定与浮动书面方案，核锁息及提前还款条款，再做决定。",
   "points": [
-    "5年债息3.625%降至约3.27%",
-    "固定跟债息，不跟政策利率",
-    "最低受保5年固定4.44%（nesto）"
+    "官方5年基准：12月3日3.61%",
+    "12月10日3.33%，非今晨实时数",
+    "债息、政策利率及客户报价不同"
   ],
-  "image": "/summaries/bond-yield-fall-fixed-dec2026.jpg",
-  "url": "https://humberbaymortgages.ca/bank-of-canada-hikes-bond-yield-falls-toronto-2027-forecast/"
+  "image": "/summaries/brief-dec13-bonds.svg",
+  "url": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/"
 },
 {
   "id": "livrent-toronto-dec2026",
   "date": "2026-12-13",
   "time": "07:00",
-  "source": "liv.rent 12月安省租金报告 · 12月发布",
-  "firstHand": false,
+  "source": "liv.rent 12月报告 · 12月8日发布，12月13日读取原文；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 80,
   "tags": [
     "租金报告",
     "一房租金",
     "Downtown"
   ],
-  "title": "liv.rent 12月：多伦多无家具一房均价$1,944同比跌2.1%，Downtown逆势涨",
-  "summary": "liv.rent 12月报告显示，多伦多市无家具一房平均要价租金$1,944/月，环比跌1.60%、同比跌2.13%（少$42）；Downtown是市内唯一各户型齐涨的区域，一房涨1.75%至$2,056、两房涨5.78%至$2,878。Etobicoke一房环比跌3.84%最深。这是挂牌要价样本，不是已签租金。",
-  "wendyNote": "全市租金在降、Downtown在涨，定租不能用一个全市均价套所有单位。Downtown房东可守价但要看同楼在租量；其他区房东空置一个月损失远大于降$50–$100，早降早租更划算。",
+  "title": "近期租金报告：Toronto无家具一房要价$1,944，Downtown样本环比上升",
+  "summary": "liv.rent 12月8日报告：Toronto市无家具一房平均挂牌要价$1,944/月，环比跌1.60%、同比跌2.13%；其Downtown样本一房环比涨1.75%至$2,056、两房涨5.78%至$2,878。报告为平台挂牌要价样本，非TRREB实际签约、CMHC存量租金或法定涨租许可。Downtown分区样本与市均值不应当作同一套房的变化。",
+  "wendyNote": "区域分化提醒出租定价须看本地竞争，不能据样本上涨就一概守价，也不能认定所有降价都更划算。行动：用同楼同户型已签租约、现有竞争和空置成本比较挂牌方案，分别测算不同租金及出租时间的收益。",
   "points": [
     "一房均价$1,944，同比-2.13%",
     "Downtown一房$2,056，逆势涨",
     "挂牌要价，非已签租金"
   ],
-  "image": "/summaries/livrent-toronto-dec2026.jpg",
-  "url": "http://liv.rent/blog/rent-reports/december-2026-ontario-rent-report/"
+  "image": "/summaries/brief-dec13-rental.svg",
+  "url": "https://liv.rent/blog/rent-reports/december-2026-ontario-rent-report/"
 },
 {
   "id": "toronto-hotel-parking-levy-dec2026",
   "date": "2026-12-13",
   "time": "07:00",
-  "source": "Canadian Press / CP24 via ptax.ca · 12月10日表决",
-  "firstHand": false,
+  "source": "Toronto市议会2027.EX1.3 · 12月9–10日决议，12月13日复核；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 76,
   "tags": [
     "市政税费",
     "短租税",
     "停车征费"
   ],
-  "title": "多伦多市议会通过：短租/酒店税2027年3月升至8.5%，商业停车征费2029年开征",
-  "summary": "多伦多市议会12月10日以20比4通过市政住宿税由6%升至8.5%，2027年3月1日起适用于酒店与Airbnb等短租；以16比7通过商业停车征费，2029年1月1日起开征，年收入料最高$1.5亿。两项全额实施料年增约$2.1亿，仍远低于2027年约$11亿预算缺口。住宅地税未在这次表决中调整。",
-  "wendyNote": "做短租的房东要把8.5%住宿税计入2027年3月后的定价与收益测算，客人总价敏感的单位更要提前调整。商业物业买家则要把2029年停车征费写进长期持有成本，别只看今天的净收入。",
+  "title": "Toronto已批准未来住宿税上调；2029停车征费仍有实施条件",
+  "summary": "市议会12月9–10日通过经修订收入措施：住宿税由6%调至8.5%，生效日为2027年3月1日，不能当作今天已按新税率征收。商业停车征费获批拟于2029年1月1日实施，Zone A每年$12/平方米、Zone B $6/平方米，首450平方米豁免，并受服务商协议等条件影响；2028年另须研究部分减免与差别费率，符合议会所列政府收入安排条件时可暂停实施工作。",
+  "wendyNote": "短租及商业物业客户需要按未来生效日期评估成本，不能把商业停车征费直接套在所有住宅车位，也不代表住宅地税在本项决议中统一上调。行动：对相关物业核实适用范围、面积豁免及实施条件，把新税率和仍可能调整的征费分别列入收益情景。",
   "points": [
-    "短租/酒店税升至8.5%（2027-03）",
-    "商业停车征费2029年开征",
-    "两项年增约$2.1亿，缺口仍大"
+    "住宿税8.5%：2027年3月1日",
+    "停车征费目标2029年，首450㎡豁免",
+    "已批准未来安排，仍有实施条件"
   ],
-  "image": "/summaries/toronto-hotel-parking-levy-dec2026.jpg",
-  "url": "https://ptax.ca/news/toronto-council-approves-hotel-tax-hike-parking-levy/"
+  "image": "/summaries/brief-dec13-tax.svg",
+  "url": "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.3"
 },
 {
   "id": "gta-active-listings-dec12-2026",
