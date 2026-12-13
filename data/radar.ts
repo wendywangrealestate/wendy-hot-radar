@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "cpi-nov-preview-rbc-dec2026",
+  "date": "2026-12-13",
+  "time": "07:00",
+  "source": "RBC Economics / Canadian Mortgage Professional · 12月11日",
+  "firstHand": false,
+  "heat": 86,
+  "tags": [
+    "CPI预览",
+    "通胀",
+    "1月议息"
+  ],
+  "title": "11月CPI明日公布：RBC料通胀降至2.5%，核心却可能微升至2.1%",
+  "summary": "统计局将于12月14日公布11月CPI。RBC经济学家预计整体通胀由10月3.1%降至2.5%，主因汽油与取暖油价格环比跌10%–15%；剔除食品能源的核心通胀则料由1.8%微升至2.1%，多属基期效应。CIBC与市场共识为2.6%。这是预测，不是已公布结果。",
+  "wendyNote": "整体通胀降温若主要靠油价，未必能让央行就此停手，浮动借款人别提前放松预算。明早看核心与租金分项：租金要价已低于去年，若传导到实付租金，对1月议息才是更实在的利好。",
+  "points": [
+    "RBC料11月CPI降至2.5%",
+    "核心料升至2.1%，属基期效应",
+    "12月14日公布，非已出结果"
+  ],
+  "image": "/summaries/cpi-nov-preview-rbc-dec2026.jpg",
+  "url": "https://www.mpamag.com/ca/mortgage-industry/industry-trends/canadas-inflation-seen-cooling-in-november-but-hikes-stay-in-play/600881"
+},
+{
+  "id": "bond-yield-fall-fixed-dec2026",
+  "date": "2026-12-13",
+  "time": "07:00",
+  "source": "Humber Bay Mortgages / nesto · 12月11日（加拿大央行债息数据）",
+  "firstHand": false,
+  "heat": 84,
+  "tags": [
+    "5年债息",
+    "固定利率",
+    "房贷"
+  ],
+  "title": "加息周债息反跌：5年期国债收益率由3.625%降至约3.27%",
+  "summary": "央行12月9日加息至2.75%的同一周，加拿大5年期国债收益率却连续回落：12月3日收3.625%，12月11日早约3.27%（nesto同日亦报3.27%）。固定房贷跟随债息而非政策利率，nesto 12月11日最低受保5年固定为4.44%，报价因资格与产品而异。",
+  "wendyNote": "浮动成本刚升、固定报价却有下行空间，固定与浮动的差距正在收窄。续贷或新买客户值得让贷款顾问按同一资格重报固定价并锁息比较，别用上周的固定报价做决定。",
+  "points": [
+    "5年债息3.625%降至约3.27%",
+    "固定跟债息，不跟政策利率",
+    "最低受保5年固定4.44%（nesto）"
+  ],
+  "image": "/summaries/bond-yield-fall-fixed-dec2026.jpg",
+  "url": "https://humberbaymortgages.ca/bank-of-canada-hikes-bond-yield-falls-toronto-2027-forecast/"
+},
+{
+  "id": "livrent-toronto-dec2026",
+  "date": "2026-12-13",
+  "time": "07:00",
+  "source": "liv.rent 12月安省租金报告 · 12月发布",
+  "firstHand": false,
+  "heat": 80,
+  "tags": [
+    "租金报告",
+    "一房租金",
+    "Downtown"
+  ],
+  "title": "liv.rent 12月：多伦多无家具一房均价$1,944同比跌2.1%，Downtown逆势涨",
+  "summary": "liv.rent 12月报告显示，多伦多市无家具一房平均要价租金$1,944/月，环比跌1.60%、同比跌2.13%（少$42）；Downtown是市内唯一各户型齐涨的区域，一房涨1.75%至$2,056、两房涨5.78%至$2,878。Etobicoke一房环比跌3.84%最深。这是挂牌要价样本，不是已签租金。",
+  "wendyNote": "全市租金在降、Downtown在涨，定租不能用一个全市均价套所有单位。Downtown房东可守价但要看同楼在租量；其他区房东空置一个月损失远大于降$50–$100，早降早租更划算。",
+  "points": [
+    "一房均价$1,944，同比-2.13%",
+    "Downtown一房$2,056，逆势涨",
+    "挂牌要价，非已签租金"
+  ],
+  "image": "/summaries/livrent-toronto-dec2026.jpg",
+  "url": "http://liv.rent/blog/rent-reports/december-2026-ontario-rent-report/"
+},
+{
+  "id": "toronto-hotel-parking-levy-dec2026",
+  "date": "2026-12-13",
+  "time": "07:00",
+  "source": "Canadian Press / CP24 via ptax.ca · 12月10日表决",
+  "firstHand": false,
+  "heat": 76,
+  "tags": [
+    "市政税费",
+    "短租税",
+    "停车征费"
+  ],
+  "title": "多伦多市议会通过：短租/酒店税2027年3月升至8.5%，商业停车征费2029年开征",
+  "summary": "多伦多市议会12月10日以20比4通过市政住宿税由6%升至8.5%，2027年3月1日起适用于酒店与Airbnb等短租；以16比7通过商业停车征费，2029年1月1日起开征，年收入料最高$1.5亿。两项全额实施料年增约$2.1亿，仍远低于2027年约$11亿预算缺口。住宅地税未在这次表决中调整。",
+  "wendyNote": "做短租的房东要把8.5%住宿税计入2027年3月后的定价与收益测算，客人总价敏感的单位更要提前调整。商业物业买家则要把2029年停车征费写进长期持有成本，别只看今天的净收入。",
+  "points": [
+    "短租/酒店税升至8.5%（2027-03）",
+    "商业停车征费2029年开征",
+    "两项年增约$2.1亿，缺口仍大"
+  ],
+  "image": "/summaries/toronto-hotel-parking-levy-dec2026.jpg",
+  "url": "https://ptax.ca/news/toronto-council-approves-hotel-tax-hike-parking-levy/"
+},
+{
+  "id": "gta-active-listings-dec12-2026",
+  "date": "2026-12-13",
+  "time": "07:00",
+  "source": "Forouzan Realty 实时MLS计数 · 12月12日",
+  "firstHand": false,
+  "heat": 72,
+  "tags": [
+    "在售库存",
+    "挂牌价",
+    "GTA"
+  ],
+  "title": "12月12日GTA在售约20,412套，中位挂牌价$889,000，低于11月底22,396套",
+  "summary": "第三方实时MLS计数显示，12月12日GTA约20,412套在售，中位挂牌价$889,000，过去7天新增约1,469套；其中独立屋约8,535套、Condo约6,918套。TRREB官方11月底在售为22,396套、11月成交均价$991,853。实时计数口径与官方月末数不同，挂牌价也不等于成交价。",
+  "wendyNote": "进入12月中在售量季节性回落不等于市场转热，买家仍有大量选择、尤其Condo。卖家若冬季挂牌，竞争对手在减少，但定价仍须贴近近期成交，挂牌中位价不能当估值依据。",
+  "points": [
+    "在售约20,412套（12月12日）",
+    "中位挂牌价$889,000",
+    "实时计数，非TRREB官方月末数"
+  ],
+  "image": "/summaries/gta-active-listings-dec12-2026.jpg",
+  "url": "https://forouzanrealty.com/gta-homes-for-sale-december-12-2026"
+},
+{
   "id": "vercel-2fa-jan20-dec11-2026",
   "date": "2026-12-12",
   "time": "08:20",
