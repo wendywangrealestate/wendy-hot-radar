@@ -20,11 +20,34 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "gemini-business-plugins-dec10-2026",
+  "date": "2026-12-14",
+  "time": "08:15",
+  "source": "Google Workspace官方 · 12月10日；近期工具更新；示意图：Hot Radar",
+  "firstHand": true,
+  "heat": 55,
+  "tags": [
+    "AI工具",
+    "营销内容",
+    "工作流"
+  ],
+  "title": "近期AI更新：Gemini新增Business与Productivity插件，可辅助营销和客户会前准备",
+  "summary": "Google 12月10日宣布Gemini应用推出初始插件，Business用于价格和评价比较、结果回顾、客户会前准备及营销帖子；Productivity涵盖日程邮件摘要等。官方列适用于18岁及以上的合资格Workspace及个人Google用户；须用户启用。插件将技能与Connected Apps组合，不等于账户已经连接所有应用，也不保证输出或自动发布内容。",
+  "wendyNote": "可评估减少房源营销和会前资料整理的重复工作，效果须以实际账户和输出验证。行动：先用公开房源测试一篇双语营销草稿，核公司名Bay Street Group Inc.、价格、面积及来源日期，人工审核后使用；不连接客户资料或改现有任务。",
+  "points": [
+    "12月10日推出Gemini初始插件",
+    "Business辅助营销及客户会前准备",
+    "先试公开房源，核事实再使用"
+  ],
+  "image": "/summaries/brief-dec14-ai.svg",
+  "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+},
+{
   "id": "desjardins-fixed-relief-2027-dec2026",
   "date": "2026-12-14",
   "time": "07:00",
-  "source": "Desjardins 12月10日经济展望 / Canadian Mortgage Trends 12月11日、14日周报",
-  "firstHand": false,
+  "source": "Desjardins 12月10日原始经济展望及预测表；12月14日复核",
+  "firstHand": true,
   "heat": 88,
   "tags": [
     "Desjardins预测",
@@ -33,21 +56,21 @@ export const radarItems: RadarItem[] = [
   ],
   "title": "Desjardins料2027年政策利率不动、5年债息年中降至3.15%，固定或有下调空间",
   "summary": "Desjardins 12月10日展望预计央行2027年全年维持政策利率2.75%，5年期国债收益率由预计年底3.50%降35基点至2027年年中3.15%、年底回升至3.20%，或给贷款机构下调固定房贷的空间。其预计2027年通胀平均2.4%、经济增长2%。这是机构预测，不是央行承诺，债息下降也不等于固定报价等幅下降。",
-  "wendyNote": "2027年续贷或买房客户别把「固定会降」当预算保证，但可把锁息期与浮动转固定条款谈进方案。今明两天先看CPI与Macklem讲话：核心通胀若不降温，这条降息路径随时改写。",
+  "wendyNote": "这是机构情景，不是央行承诺或贷款机构报价。行动：客户可比较不同利率路径下的实际月供、锁息及转换条款，不以预计降息保证融资预算；CPI及后续数据公布后再复核。",
   "points": [
     "料2027年政策利率维持2.75%",
     "5年债息料年中降至3.15%",
     "预测非承诺，固定未必等幅降"
   ],
   "image": "/summaries/desjardins-fixed-relief-2027-dec2026.jpg",
-  "url": "https://www.canadianmortgagetrends.com/2026/12/fixed-mortgage-rates-could-ease-in-2027-desjardins/"
+  "url": "https://www.desjardins.com/en/savings-investment/economic-studies/economic-financial-outlook-december-2026.html"
 },
 {
   "id": "mortgage-repricing-dec12-2026",
   "date": "2026-12-14",
   "time": "07:00",
-  "source": "AdvaEqs 利率简报 · 12月13日（统计12月9–12日）",
-  "firstHand": false,
+  "source": "AdvaEqs原文 · 12月13日发布，统计12月9–12日；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 84,
   "tags": [
     "房贷报价",
@@ -55,22 +78,22 @@ export const radarItems: RadarItem[] = [
     "固定利率"
   ],
   "title": "加息后三天报价重定价：22家机构调房贷，65次上调对3次下调",
-  "summary": "AdvaEqs统计12月9–12日：22家机构调整房贷利率，共65次上调、仅3次下调。12月12日最佳5年常规固定为4.59%，较12月8日升10基点；最佳高比率（受保）5年固定4.49%亦升10基点，高比率浮动最佳维持3.75%。这是平台采集的最低报价，资格与产品条件各异，不等于人人可得。",
-  "wendyNote": "债息回落不代表报价立刻变便宜，机构先把加息传导进价目表。买家与续贷客户这周务必让贷款顾问按最新价目重出书面报价并确认锁息天数，别拿加息前的预批数字出价。",
+  "summary": "AdvaEqs 12月13日简报统计12月9–12日：22家机构调整房贷产品，共65次上调、3次下调。12月12日该平台最低5年常规固定4.59%、高比率固定4.49%、高比率浮动3.75%。是平台样本及历史日期快照，不是全市场或今早统一报价，机构地域、资格、物业用途和产品条件须另核。调价次数不是基点数；政策利率、Prime与实际贷款合同利率不同。",
+  "wendyNote": "债息回落与部分机构报价上调可以同时发生，不能认定所有固定贷款已降价或所有机构都只在传导央行加息。行动：请贷款顾问按Ontario客户的实际资格、用途、锁息与罚金条件重出书面比较，再更新出价预算。",
   "points": [
     "22家调价：65升对3降",
     "最佳常规5年固定4.59%",
     "受保浮动最佳维持3.75%"
   ],
-  "image": "/summaries/mortgage-repricing-dec12-2026.jpg",
+  "image": "/summaries/brief-dec14-rates.svg",
   "url": "https://www.advaeqs.com/articles/gic-savings-rate-briefing-event-2026-12-12"
 },
 {
   "id": "mortgage-borrowing-q3-dec2026",
   "date": "2026-12-14",
   "time": "07:00",
-  "source": "Statistics Canada Q3国家资产负债表 · 12月11日发布 / CMT报道",
-  "firstHand": false,
+  "source": "Statistics Canada · 12月11日官方发布；近期背景；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 82,
   "tags": [
     "房贷借款",
@@ -78,44 +101,44 @@ export const radarItems: RadarItem[] = [
     "统计局"
   ],
   "title": "Q3净房贷借款$209亿为2024年初以来最低，家庭债务收入比升至177.2%",
-  "summary": "统计局12月11日发布：2026年Q3季调净家庭房贷借款$209亿，较Q2少$16亿，为2024年Q1以来最低季；家庭总借款$308亿，连续第四季放缓。但信贷市场债务占可支配收入比由Q2的176.2%升至177.2%。统计局指Q3国债收益率上升推高长期固定利率，抑制借款。",
-  "wendyNote": "借款放缓说明买家在高利率下更克制，卖家定价不能指望信贷扩张托市；但债务比仍升，续贷客户的现金流缓冲要留足。换房家庭先算清新贷款月供与压力测试，再谈升级。",
+  "summary": "统计局12月11日公布全国Q3数据：季调净房贷借款$209亿，较Q2少$16亿，为2024年Q1以来最低；家庭信贷市场债务与可支配收入比由176.2%升至177.2%，偿债比率14.45%。净借款流量不是所有新批按揭或GTA成交量；177.2%是债务存量与收入比，不是每月月供占收入比例，也不是客户获贷门槛。",
+  "wendyNote": "全国借款放缓提供融资背景，但不能推断某位客户偿付能力或某社区即将跌价。行动：为换房及续贷客户逐项计算实际月供、其他债务、地税管理费及交割后储备，再确认舒适预算。",
   "points": [
     "Q3净房贷借款$209亿，逾两年低",
     "总借款连续四季放缓",
     "债务收入比升至177.2%"
   ],
-  "image": "/summaries/mortgage-borrowing-q3-dec2026.jpg",
-  "url": "https://www.canadianmortgagetrends.com/2026/12/household-mortgage-borrowing-falls-to-lowest-level-since-early-2024/"
+  "image": "/summaries/brief-dec14-debt.svg",
+  "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211a-eng.htm"
 },
 {
   "id": "toronto-mtsa-capacity-dec2026",
   "date": "2026-12-14",
   "time": "07:00",
-  "source": "PermitQuant 12月13日分析（市府12月3日草案）/ UrbanToronto、Stikeman交叉核对",
-  "firstHand": false,
+  "source": "Toronto市府Schedule A草案550.40.40.1(5)及官网 · 12月14日复核；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 78,
   "tags": [
     "站区规划",
     "六联排",
     "供应容量"
   ],
-  "title": "多伦多120站区草案细节：市府估新增容量55万–65万套，近站最高95米",
-  "summary": "12月13日分析市府12月3日草案：120个站区内低层住宅地可建五/六联排，200米内或临主街公寓最高60套、19米；混合用途地200米内最高95米、容积率8.0，200–500米最高65米。市府估数十年新增容量55万–65万套。80套以上项目须至少15%两房、10%三房。仍是草案，1月21日委员会审议，未生效。",
-  "wendyNote": "近站独立屋的土地价值叙事会升温，但容量不等于会建、更不等于马上建。卖家宣传开发潜力前先对地图核分区与限制；买家为「未来可改六联排」付溢价前，先算建筑与融资成本。",
+  "title": "站区草案细读：部分80套及以上项目的两房、三房比例不能重复计算",
+  "summary": "近期草案细读，并非今天新生效政策：市府拟议Chapter 550的MTSA Mixed Use Areas条款550.40.40.1(5)，适用于80套及以上的混合用途或公寓楼，要求至少15%单位为两房及以上、至少10%为三房及以上；用于满足后一项的三房单位不能重复计入前一项。不能简化为所有近站地块统一适用。分区草案仍待2027年1月21日委员会审议，须与对应地图及其他适用规定合读。",
+  "wendyNote": "户型组合会影响开发测算与家庭型住房规划，但草案不是单一地块的建房批准。行动：涉及近站改建或投资时，将实际地块、适用分区、户型配额与成本交规划专业人士核对，再讨论可行性和地价；不保证增建权。",
   "points": [
-    "新增容量估55万–65万套",
-    "近站混合用途最高95米",
-    "草案未生效，1月21日审议"
+    "草案：MTSA混合用途部分项目",
+    "80套及以上：15%两房＋10%三房",
+    "配额不重复；未生效、逐址核实"
   ],
-  "image": "/summaries/toronto-mtsa-capacity-dec2026.jpg",
-  "url": "https://permitquant.com/news/toronto-draft-zoning-120-transit-station-areas-sixplexes-30-storey-towers/"
+  "image": "/summaries/brief-dec14-zoning.svg",
+  "url": "https://www.toronto.ca/wp-content/uploads/2026/11/982c-zoning-for-major-transit-station-areas-schedule-a-569-2013-primary-bylaw.pdf"
 },
 {
   "id": "homicity-gta-asking-dec13-2026",
   "date": "2026-12-14",
   "time": "07:00",
-  "source": "Homicity 活跃挂牌计数 · 12月13日",
+  "source": "Homicity原始平台页面 · 12月13日更新；示意图：Hot Radar",
   "firstHand": false,
   "heat": 72,
   "tags": [
@@ -123,15 +146,15 @@ export const radarItems: RadarItem[] = [
     "中位要价",
     "租赁库存"
   ],
-  "title": "12月13日快照：GTA在售20,208套中位要价$855,000，多伦多Condo中位$565,000",
-  "summary": "Homicity 12月13日活跃挂牌计数：GTA在售20,208套、中位要价$855,000，其中Condo 6,199套中位$550,000；多伦多市在售8,507套、中位$780,000，Condo 4,536套中位$565,000。GTA在租13,726套中位要价$2,525/月，多伦多在租7,861套中位$2,500。这是平台挂牌要价样本，不是成交价或官方统计。",
-  "wendyNote": "要价中位数低于成交均价，反映在售组合偏向Condo与低价盘，不能拿来给独立屋估值。买家可用它看选择面，真正出价仍以同社区近期成交为准；房东定租也要分户型比。",
+  "title": "12月13日平台快照：GTA在售20,208套，在租13,726套，均为挂牌样本",
+  "summary": "Homicity 12月13日页面列GTA在售20,208套、中位要价$855,000；Condo & Apartments 6,199套，中位$550,000。在租13,726套，中位要价$2,525/月。属于平台活跃挂牌研究估计，非TRREB全市场成交或CMHC空置调查；中位要价有取整，不能与其他平台或官方成交均价直接比较后解释为价格涨跌。",
+  "wendyNote": "样本可帮助观察选择面，却不能证明独立屋估值、租赁成交价或房源结构变化的原因。行动：销售和出租分别筛选同社区、房型、面积与车位的可比房源，并用近期实际签约核定报价。",
   "points": [
-    "GTA在售20,208套，中位$855,000",
-    "多伦多Condo中位要价$565,000",
-    "挂牌要价样本，非成交价"
+    "平台在售20,208套，中位要价$855,000",
+    "在租13,726套，中位要价$2,525/月",
+    "要价样本，非成交价或空置率"
   ],
-  "image": "/summaries/homicity-gta-asking-dec13-2026.jpg",
+  "image": "/summaries/brief-dec14-market.svg",
   "url": "https://homicity.com/ca-on-greater-toronto-area/housing-market"
 },
 {
