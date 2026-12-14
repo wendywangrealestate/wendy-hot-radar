@@ -52,18 +52,18 @@ export const marketSections: MarketSection[] = [
   {
     id: "rates",
     title: "利率追踪",
-    asOf: "2026 年 12 月 10 日（央行/Prime/WOWA报价）",
+    asOf: "2026 年 12 月 14 日（央行/Prime/报价与债息）",
     source: "Bank of Canada / 市场报价",
     metrics: [
       { label: "政策利率", value: "2.75%", change: "12 月 9 日再 +25 基点，连续第二次加息", trend: "up" },
       { label: "最优惠利率 Prime", value: "4.95%", change: "六大行 12 月 10 日生效", trend: "up", note: "TD Mortgage Prime 预计约 5.10%" },
       { label: "5 年固定最低", value: "4.39%", change: "WOWA 12 月 10 日受保最低报价", trend: "up", note: "常规最低 4.44%；受保价 30 天升 13 基点，须核资格" },
       { label: "5 年浮动最低", value: "3.75%", change: "WOWA 12 月 10 日受保最低报价", trend: "up", note: "常规最低 3.90%，30 天升 25 基点；Prime 4.95%" },
-      { label: "5 年国债收益率", value: "3.52%", change: "12 月 2 日", trend: "flat" },
+      { label: "5 年国债收益率", value: "约 3.27%", change: "12 月 11 日早间（12月3日曾达3.625%）", trend: "down", note: "Desjardins料2027年年中降至3.15%（预测）" },
       { label: "下次议息", value: "2027 年 1 月 27 日", note: "同日发布货币政策报告" },
     ],
     wendyTake:
-      "12 月 9 日央行连续第二次加息至 2.75%，六大行 Prime 12 月 10 日升至 4.95%。浮动与 HELOC 持有者立即重算月供，买家预批按新 Prime 复核；WOWA 12 月 10 日快照：受保 5 年固定最低 4.39%、浮动最低 3.75%（常规浮动 3.90%），均为最低报价、须核资格。下次议息 2027 年 1 月 27 日。",
+      "12 月 9 日央行连续第二次加息至 2.75%，六大行 Prime 12 月 10 日升至 4.95%。浮动与 HELOC 持有者立即重算月供，买家预批按新 Prime 复核；WOWA 12 月 10 日快照：受保 5 年固定最低 4.39%、浮动最低 3.75%（常规浮动 3.90%），均为最低报价、须核资格。下次议息 2027 年 1 月 27 日。加息后三天22家机构调房贷价（65升对3降，最佳常规5年固定4.59%）；Desjardins预计2027年政策利率不动、5年债息年中降至3.15%，固定或有下调空间（预测非承诺）。",
   },
   {
     id: "condo-market",
@@ -95,4 +95,4 @@ export const marketSections: MarketSection[] = [
   },
 ];
 
-export const marketUpdatedAt = "2026-12-11";
+export const marketUpdatedAt = "2026-12-14";

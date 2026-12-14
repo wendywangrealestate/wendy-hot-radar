@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "desjardins-fixed-relief-2027-dec2026",
+  "date": "2026-12-14",
+  "time": "07:00",
+  "source": "Desjardins 12月10日经济展望 / Canadian Mortgage Trends 12月11日、14日周报",
+  "firstHand": false,
+  "heat": 88,
+  "tags": [
+    "Desjardins预测",
+    "固定利率",
+    "2027展望"
+  ],
+  "title": "Desjardins料2027年政策利率不动、5年债息年中降至3.15%，固定或有下调空间",
+  "summary": "Desjardins 12月10日展望预计央行2027年全年维持政策利率2.75%，5年期国债收益率由预计年底3.50%降35基点至2027年年中3.15%、年底回升至3.20%，或给贷款机构下调固定房贷的空间。其预计2027年通胀平均2.4%、经济增长2%。这是机构预测，不是央行承诺，债息下降也不等于固定报价等幅下降。",
+  "wendyNote": "2027年续贷或买房客户别把「固定会降」当预算保证，但可把锁息期与浮动转固定条款谈进方案。今明两天先看CPI与Macklem讲话：核心通胀若不降温，这条降息路径随时改写。",
+  "points": [
+    "料2027年政策利率维持2.75%",
+    "5年债息料年中降至3.15%",
+    "预测非承诺，固定未必等幅降"
+  ],
+  "image": "/summaries/desjardins-fixed-relief-2027-dec2026.jpg",
+  "url": "https://www.canadianmortgagetrends.com/2026/12/fixed-mortgage-rates-could-ease-in-2027-desjardins/"
+},
+{
+  "id": "mortgage-repricing-dec12-2026",
+  "date": "2026-12-14",
+  "time": "07:00",
+  "source": "AdvaEqs 利率简报 · 12月13日（统计12月9–12日）",
+  "firstHand": false,
+  "heat": 84,
+  "tags": [
+    "房贷报价",
+    "加息传导",
+    "固定利率"
+  ],
+  "title": "加息后三天报价重定价：22家机构调房贷，65次上调对3次下调",
+  "summary": "AdvaEqs统计12月9–12日：22家机构调整房贷利率，共65次上调、仅3次下调。12月12日最佳5年常规固定为4.59%，较12月8日升10基点；最佳高比率（受保）5年固定4.49%亦升10基点，高比率浮动最佳维持3.75%。这是平台采集的最低报价，资格与产品条件各异，不等于人人可得。",
+  "wendyNote": "债息回落不代表报价立刻变便宜，机构先把加息传导进价目表。买家与续贷客户这周务必让贷款顾问按最新价目重出书面报价并确认锁息天数，别拿加息前的预批数字出价。",
+  "points": [
+    "22家调价：65升对3降",
+    "最佳常规5年固定4.59%",
+    "受保浮动最佳维持3.75%"
+  ],
+  "image": "/summaries/mortgage-repricing-dec12-2026.jpg",
+  "url": "https://www.advaeqs.com/articles/gic-savings-rate-briefing-event-2026-12-12"
+},
+{
+  "id": "mortgage-borrowing-q3-dec2026",
+  "date": "2026-12-14",
+  "time": "07:00",
+  "source": "Statistics Canada Q3国家资产负债表 · 12月11日发布 / CMT报道",
+  "firstHand": false,
+  "heat": 82,
+  "tags": [
+    "房贷借款",
+    "家庭债务",
+    "统计局"
+  ],
+  "title": "Q3净房贷借款$209亿为2024年初以来最低，家庭债务收入比升至177.2%",
+  "summary": "统计局12月11日发布：2026年Q3季调净家庭房贷借款$209亿，较Q2少$16亿，为2024年Q1以来最低季；家庭总借款$308亿，连续第四季放缓。但信贷市场债务占可支配收入比由Q2的176.2%升至177.2%。统计局指Q3国债收益率上升推高长期固定利率，抑制借款。",
+  "wendyNote": "借款放缓说明买家在高利率下更克制，卖家定价不能指望信贷扩张托市；但债务比仍升，续贷客户的现金流缓冲要留足。换房家庭先算清新贷款月供与压力测试，再谈升级。",
+  "points": [
+    "Q3净房贷借款$209亿，逾两年低",
+    "总借款连续四季放缓",
+    "债务收入比升至177.2%"
+  ],
+  "image": "/summaries/mortgage-borrowing-q3-dec2026.jpg",
+  "url": "https://www.canadianmortgagetrends.com/2026/12/household-mortgage-borrowing-falls-to-lowest-level-since-early-2024/"
+},
+{
+  "id": "toronto-mtsa-capacity-dec2026",
+  "date": "2026-12-14",
+  "time": "07:00",
+  "source": "PermitQuant 12月13日分析（市府12月3日草案）/ UrbanToronto、Stikeman交叉核对",
+  "firstHand": false,
+  "heat": 78,
+  "tags": [
+    "站区规划",
+    "六联排",
+    "供应容量"
+  ],
+  "title": "多伦多120站区草案细节：市府估新增容量55万–65万套，近站最高95米",
+  "summary": "12月13日分析市府12月3日草案：120个站区内低层住宅地可建五/六联排，200米内或临主街公寓最高60套、19米；混合用途地200米内最高95米、容积率8.0，200–500米最高65米。市府估数十年新增容量55万–65万套。80套以上项目须至少15%两房、10%三房。仍是草案，1月21日委员会审议，未生效。",
+  "wendyNote": "近站独立屋的土地价值叙事会升温，但容量不等于会建、更不等于马上建。卖家宣传开发潜力前先对地图核分区与限制；买家为「未来可改六联排」付溢价前，先算建筑与融资成本。",
+  "points": [
+    "新增容量估55万–65万套",
+    "近站混合用途最高95米",
+    "草案未生效，1月21日审议"
+  ],
+  "image": "/summaries/toronto-mtsa-capacity-dec2026.jpg",
+  "url": "https://permitquant.com/news/toronto-draft-zoning-120-transit-station-areas-sixplexes-30-storey-towers/"
+},
+{
+  "id": "homicity-gta-asking-dec13-2026",
+  "date": "2026-12-14",
+  "time": "07:00",
+  "source": "Homicity 活跃挂牌计数 · 12月13日",
+  "firstHand": false,
+  "heat": 72,
+  "tags": [
+    "挂牌快照",
+    "中位要价",
+    "租赁库存"
+  ],
+  "title": "12月13日快照：GTA在售20,208套中位要价$855,000，多伦多Condo中位$565,000",
+  "summary": "Homicity 12月13日活跃挂牌计数：GTA在售20,208套、中位要价$855,000，其中Condo 6,199套中位$550,000；多伦多市在售8,507套、中位$780,000，Condo 4,536套中位$565,000。GTA在租13,726套中位要价$2,525/月，多伦多在租7,861套中位$2,500。这是平台挂牌要价样本，不是成交价或官方统计。",
+  "wendyNote": "要价中位数低于成交均价，反映在售组合偏向Condo与低价盘，不能拿来给独立屋估值。买家可用它看选择面，真正出价仍以同社区近期成交为准；房东定租也要分户型比。",
+  "points": [
+    "GTA在售20,208套，中位$855,000",
+    "多伦多Condo中位要价$565,000",
+    "挂牌要价样本，非成交价"
+  ],
+  "image": "/summaries/homicity-gta-asking-dec13-2026.jpg",
+  "url": "https://homicity.com/ca-on-greater-toronto-area/housing-market"
+},
+{
   "id": "vercel-astra63-gateway-dec11-2026",
   "date": "2026-12-13",
   "time": "08:20",
