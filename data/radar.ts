@@ -20,34 +20,57 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "claude-design-integrated-dec14-2026",
+  "date": "2026-12-15",
+  "time": "08:55",
+  "source": "Anthropic官方 · 12月14日更新；示意图：Hot Radar",
+  "firstHand": true,
+  "heat": 58,
+  "tags": [
+    "AI设计",
+    "网站营销",
+    "工作流迁移"
+  ],
+  "title": "Claude Design并入聊天与Artifacts：独立设计站12月14日关闭",
+  "summary": "Anthropic 12月14日宣布Claude Design已内置到Claude，可在聊天、Claude Code或Artifacts启动设计并在画布编辑；官方列Free及多种付费套餐可用。独立claude.ai/design站已关闭并跳转Claude。原站项目须依官方帮助迁移或下载，原聊天和评论不随项目迁移且已不可阅读；并不代表Wendy使用过原站，也不是网站已自动改版。",
+  "wendyNote": "可评估在同一对话制作社区页、Insights配图或营销页面草稿，减少设计往返。行动：先用公开社区资料做一页手机端草稿，核事实、品牌及咨询入口；如有旧Design项目，由账户持有人按官方帮助核对保留方式。不改本站布局或访问设置。",
+  "points": [
+    "12月14日：设计进入聊天及Artifacts",
+    "独立设计站关闭，旧项目须核迁移",
+    "先试社区页草稿，核事实与手机显示"
+  ],
+  "image": "/summaries/brief-dec15-ai.svg",
+  "url": "https://claude.com/changelog/claude-design-built-into-claude"
+},
+{
   "id": "cpi-nov2026-actual-dec2026",
   "date": "2026-12-15",
   "time": "07:00",
-  "source": "Statistics Canada 11月CPI · 12月14日发布 / RBC Economics同日解读",
-  "firstHand": false,
+  "source": "Statistics Canada · 12月14日官方CPI及核心指标表；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 92,
   "tags": [
     "CPI实际值",
     "核心通胀",
     "1月议息"
   ],
-  "title": "11月CPI实际2.4%低于预期，核心trim 1.7%、median 2.0%，住房分项1.4%",
-  "summary": "统计局12月14日公布：11月整体CPI同比2.4%，由10月3.1%大幅回落、低于市场预期2.6%，季调环比跌0.3%，主因汽油价格回落。央行关注的CPI-trim降至1.7%、CPI-median持平2.0%，均在2%目标附近或以下；住房分项同比1.4%，其中租金涨1.4%、房贷利息成本仅涨0.1%。这是加息五天后的首份通胀数据，不等于央行1月必暂停。",
-  "wendyNote": "核心通胀降温让1月27日议息暂停的可能性上升，但单月汽油驱动的回落不能当降息保证。买家与续贷客户可把「利率维持」作为基准情景测算月供，同时保留再加25基点的压力情景，别按最乐观报价顶格出价。",
+  "title": "11月CPI同比2.4%，由10月3.1%回落；核心trim 1.7%、median 2.0%",
+  "summary": "统计局12月14日公布11月实际CPI：整体同比2.4%，由10月3.1%回落；季调环比-0.3%，主要受汽油价格影响。核心表列trim同比1.7%、median 2.0%；住房分项同比1.4%。是全国价格指数，非Toronto新签租约或安省涨租许可。11月参考期早于12月9日加息，不能将本次回落当成该次加息已产生效果，也不能据此保证下次议息暂停或降息。",
+  "wendyNote": "较温和通胀有助讨论融资情景，但客户贷款利率仍受其合同、贷款机构报价等影响；政策利率、Prime和按揭利率不同。行动：请贷款顾问用客户实际报价复核预算，并保留不利利率情景，不按单月CPI承诺更低月供。",
   "points": [
-    "整体CPI 2.4%，低于预期2.6%",
+    "11月实际CPI同比2.4%",
     "trim 1.7%、median 2.0%",
-    "住房1.4%，租金涨幅放缓"
+    "参考期早于12月加息，非降息保证"
   ],
-  "image": "/summaries/cpi-nov2026-actual-dec2026.jpg",
-  "url": "https://www.rbc.com/en/economics/canadian-analysis/data-flashes/canadian-inflation-eased-in-november/"
+  "image": "/summaries/brief-dec15-cpi.svg",
+  "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
 },
 {
   "id": "fixed-variable-gap-dec14-2026",
   "date": "2026-12-15",
   "time": "07:00",
-  "source": "RateHunter 报价追踪 · 12月14日（61家机构）",
-  "firstHand": false,
+  "source": "RateHunter原始研究 · 12月14日，跨机构普通报价样本；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 86,
   "tags": [
     "固定浮动价差",
@@ -55,61 +78,61 @@ export const radarItems: RadarItem[] = [
     "房贷报价"
   ],
   "title": "固定溢价近乎腰斩：12月14日中位5年固定5.14%对浮动4.65%，价差0.49个百分点",
-  "summary": "RateHunter对比10月27日、12月8日与12月14日无保险5年封闭房贷最低普通报价：中位浮动由4.15%升至4.65%（跟足两次加息），中位固定仅由5.04%升至5.14%，选固定的中位溢价由0.94个百分点收窄至0.49个百分点。12月14日61家机构中9家固定甚至低于浮动。这是机构报价中位数，不是最低价或人人可得价。",
-  "wendyNote": "2027年续贷客户现在谈固定，保险费比两个月前便宜近半，值得认真比价；但固定提前还款罚金通常更重，未来几年可能卖房换房的别只看利率。让贷款顾问同表列月供、罚金算法与转浮动条款再选。",
+  "summary": "RateHunter比较10月27日至12月14日无保险5年封闭房贷的机构最低普通报价：12月14日固定中位5.14%、浮动中位4.65%；逐机构固定相对浮动溢价的中位数由0.94收窄至0.49个百分点。是样本统计，不是所有Ontario客户可获得的报价，也不是固定利率已下降。0.94是逐机构价差的中位数，不能用两组总体中位数相减后要求完全一致。",
+  "wendyNote": "固定利率的起始溢价较秋季小，值得比较，但不等于固定一定更便宜或所有固定罚金都更高。行动：请贷款顾问按同一资格列出实际月供、提前还款、转贷及计划持有期限，比较总成本和灵活性。",
   "points": [
-    "固定溢价0.94→0.49个百分点",
-    "中位固定5.14%、浮动4.65%",
-    "9家机构固定低于浮动"
+    "样本固定5.14%、浮动4.65%",
+    "逐机构价差中位0.94→0.49个百分点",
+    "非最低成交价，逐份核产品条件"
   ],
-  "image": "/summaries/fixed-variable-gap-dec14-2026.jpg",
+  "image": "/summaries/brief-dec15-rates.svg",
   "url": "https://ratehunter.ca/news/fixed-vs-variable-mortgage-gap-december-2026"
 },
 {
   "id": "toronto-asking-rent-nov2026-dec2026",
   "date": "2026-12-15",
   "time": "07:00",
-  "source": "Rentals.ca / Urbanation 12月报告Toronto细节 · 12月13日报道补充",
-  "firstHand": false,
+  "source": "Rentals.ca / Urbanation · 12月7日原始报告，12月15日复核",
+  "firstHand": true,
   "heat": 80,
   "tags": [
     "要价租金",
     "Toronto",
     "两房租金"
   ],
-  "title": "Toronto要价租金逆势连涨两月：11月公寓Condo平均$2,568同比涨2.4%，两房涨3.5%",
-  "summary": "Rentals.ca与Urbanation报告（12月7日发布，Toronto细节12月13日报道）：11月Toronto公寓与Condo平均要价租金$2,568/月，同比涨2.4%，为六大市场中唯一明显上涨者，全国平均则跌2.3%至$2,027。两房平均$2,930涨3.5%、三房$3,597涨2.8%，一房$2,231基本持平。要价是新挂牌样本，不是已签租金，Toronto租金仍较约两年前低约$500。",
-  "wendyNote": "大户型租金先回暖、一房仍被大量小户型供应压着，房东定价要分户型：两房三房可守价谈条件，一房仍须靠价格与家具抢租客。投资客算现金流别用全市平均套一房，用同楼已签租约。",
+  "title": "近期Toronto租金报告更正：专用租赁及Condo两房要价同比+2.6%",
+  "summary": "近期背景，非今日新月报：Rentals.ca/Urbanation的12月7日报告列11月Toronto专用租赁及Condo平均要价$2,568，同比+2.4%；同一口径两房$2,930，同比+2.6%，三房$3,597、+2.8%，一房$2,231。原3.5%取自另一城市汇总表，不能混用；该口径两年变化为-2.7%，不支持“较两年前低约$500”。挂牌要价不同于实际签约、存量租金和合法涨租幅度。",
+  "wendyNote": "不同房型样本不能支持一概守价或加家具就更易出租。行动：按同楼面积、停车和租期筛近期实际签约，再比较挂牌竞争和空置成本；不将样本同比作为涨租许可。",
   "points": [
-    "Toronto要价$2,568，同比+2.4%",
-    "两房$2,930涨3.5%，一房持平",
-    "要价样本，非已签租金"
+    "Toronto专用租赁/Condo要价$2,568",
+    "同口径两房同比+2.6%，非3.5%",
+    "要价不同于已签及法定涨租"
   ],
   "image": "/summaries/toronto-asking-rent-nov2026-dec2026.jpg",
-  "url": "https://homegram.ca/toronto-rents-rise-canada-rents-fall-november-2026/"
+  "url": "https://rentals.ca/national-rent-report"
 },
 {
   "id": "crea-cmhc-macklem-dec15-2026",
   "date": "2026-12-15",
-  "time": "07:00",
-  "source": "Canadian Mortgage Trends 周报 · 12月14日（本周日程）",
-  "firstHand": false,
-  "heat": 78,
+  "time": "08:15",
+  "source": "CREA 12月15日正式发布；CMHC 08:15 ET经CNW发布；示意图：Hot Radar",
+  "firstHand": true,
+  "heat": 90,
   "tags": [
-    "今日数据",
+    "今日实际数据",
     "CREA",
-    "Macklem讲话"
+    "CMHC开工"
   ],
-  "title": "今日三件事：CREA全国成交与CMHC新开工11月数据公布，Macklem下午讲话",
-  "summary": "CMT 12月14日周报列明：12月15日CREA公布11月全国成屋成交、CMHC公布11月新屋开工，此前多伦多11月成交同比跌9.9%、温哥华跌5.7%、蒙特利尔跌16.6%。央行行长Macklem同日下午2:35 ET向大温哥华商会谈AI时代金融稳定，会后答记者问可能谈及周一CPI与利率前景。讲话主题非议息，结果公布前不预判。",
-  "wendyNote": "今天下午数据与讲话可能影响债息与固定报价方向，正在谈价或等锁息的客户别在上午把预算钉死。等CREA/CMHC实际数字与Macklem原话出来，明早雷达再跟进解读，不用传闻定价。",
+  "title": "今早正式数据：全国成交环比-4.4%，开工年化+6%，Toronto开工趋势+1%",
+  "summary": "更新早间待公布条目：CREA今早11月报告显示全国成交环比-4.4%、同比-8.3%，HPI环比-0.5%、同比-2.9%。CMHC今日08:15 ET正式公布全国11月开工季调年率258,438套、环比+6%；六个月趋势246,550套，基本持平，Toronto CMA趋势环比+1%。年化速度不是11月实际开工套数；开工不是完工或可出租库存，全国转售与Toronto CMA供应也不能替代416社区数据。Macklem下午讲话尚未发生，非本条数据结果。",
+  "wendyNote": "转售转弱与开工回升可同时出现，不能直接推断Toronto短期房价或租金走向。行动：买卖客户以本社区同房型近期成交定价；出租投资另核项目实际交付时间，不把开工年率加进当前可租库存。",
   "points": [
-    "今日CREA成交、CMHC开工公布",
-    "Macklem 14:35 ET讲话并答问",
-    "公布前不预判利率方向"
+    "CREA全国成交环比-4.4%",
+    "CMHC全国开工年化258,438套",
+    "Toronto CMA六个月趋势环比+1%"
   ],
-  "image": "/summaries/crea-cmhc-macklem-dec15-2026.jpg",
-  "url": "https://www.canadianmortgagetrends.com/2026/12/mortgage-digest-last-weeks-rate-hike-and-what-to-watch-this-week/"
+  "image": "/summaries/brief-dec15-data.svg",
+  "url": "https://www.crea.ca/media-hub/news/canadian-home-sales-and-prices-soften-in-november/"
 },
 {
   "id": "gta-bungalow-asking-dec14-2026",
@@ -138,24 +161,24 @@ export const radarItems: RadarItem[] = [
   "id": "trca-flood-outlook-dec15-2026",
   "date": "2026-12-15",
   "time": "07:00",
-  "source": "TRCA 12月13日Flood Outlook / 12月14日报道",
-  "firstHand": false,
+  "source": "TRCA官方Flood Forecasting & Warning Centre · 12月13日发、14日更新；15日复核；示意图：Hot Radar",
+  "firstHand": true,
   "heat": 68,
   "tags": [
     "洪水展望",
     "地库风险",
     "看房提示"
   ],
-  "title": "TRCA洪水展望至今日17:00：流域降雨30–50毫米，近河物业今天看房查地库",
-  "summary": "多伦多及地区保育局12月13日16:00发布Watershed Conditions Statement – Flood Outlook，有效至12月15日17:00，引加拿大环境部预测全流域降雨30–50毫米，12月14日下午至傍晚雨势可能最强，河流水位或高于常态。这是早期提示（outlook），不是洪水警告，也不代表已发生洪水；多伦多市单点预报为周一10–20毫米、周一夜再10–20毫米。",
-  "wendyNote": "今天带看近河、低洼或带地库的房子，正好实地查渗水、集水泵与排水沟，别只在晴天看房。卖家若地库进水须如实披露；买家对洪泛区物业另查保险可得性与保费再出价。",
+  "title": "TRCA洪水展望有效至今天17:00：看房与交接前先核道路及安全",
+  "summary": "TRCA官方页本晨列Watershed Conditions Statement – Flood Outlook有效至12月15日17:00，原12月13日发布、14日更新；引用全流域30–50毫米降雨预报，并提示河流水位、流速与低洼积水风险。是潜在洪水的早期展望，不是已发生洪水或某套房受损证明；原预报雨量也不是实测累计，状态可能再更新。",
+  "wendyNote": "今天看房或交接前，先查官方最新状态及道路情况，不进入积水地库或靠近河岸。行动：在安全前提下核对物业排水、可见渗漏及既有维修资料，疑点交验房或相关专业人士评估；不由此断言每位卖家具体披露义务。",
   "points": [
     "展望有效至今日17:00，非警告",
-    "流域降雨30–50毫米",
-    "近河低洼房查地库渗水"
+    "30–50毫米为预报，非实测",
+    "看房交接前核道路及安全"
   ],
-  "image": "/summaries/trca-flood-outlook-dec15-2026.jpg",
-  "url": "https://www.6wire.ca/2026/12/trca-flood-outlook-toronto-rain.html"
+  "image": "/summaries/brief-dec15-flood.svg",
+  "url": "https://trca.ca/floodnotice/"
 },
 {
   "id": "gemini-business-plugins-dec10-2026",
