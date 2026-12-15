@@ -20,6 +20,144 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "cpi-nov2026-actual-dec2026",
+  "date": "2026-12-15",
+  "time": "07:00",
+  "source": "Statistics Canada 11月CPI · 12月14日发布 / RBC Economics同日解读",
+  "firstHand": false,
+  "heat": 92,
+  "tags": [
+    "CPI实际值",
+    "核心通胀",
+    "1月议息"
+  ],
+  "title": "11月CPI实际2.4%低于预期，核心trim 1.7%、median 2.0%，住房分项1.4%",
+  "summary": "统计局12月14日公布：11月整体CPI同比2.4%，由10月3.1%大幅回落、低于市场预期2.6%，季调环比跌0.3%，主因汽油价格回落。央行关注的CPI-trim降至1.7%、CPI-median持平2.0%，均在2%目标附近或以下；住房分项同比1.4%，其中租金涨1.4%、房贷利息成本仅涨0.1%。这是加息五天后的首份通胀数据，不等于央行1月必暂停。",
+  "wendyNote": "核心通胀降温让1月27日议息暂停的可能性上升，但单月汽油驱动的回落不能当降息保证。买家与续贷客户可把「利率维持」作为基准情景测算月供，同时保留再加25基点的压力情景，别按最乐观报价顶格出价。",
+  "points": [
+    "整体CPI 2.4%，低于预期2.6%",
+    "trim 1.7%、median 2.0%",
+    "住房1.4%，租金涨幅放缓"
+  ],
+  "image": "/summaries/cpi-nov2026-actual-dec2026.jpg",
+  "url": "https://www.rbc.com/en/economics/canadian-analysis/data-flashes/canadian-inflation-eased-in-november/"
+},
+{
+  "id": "fixed-variable-gap-dec14-2026",
+  "date": "2026-12-15",
+  "time": "07:00",
+  "source": "RateHunter 报价追踪 · 12月14日（61家机构）",
+  "firstHand": false,
+  "heat": 86,
+  "tags": [
+    "固定浮动价差",
+    "续贷",
+    "房贷报价"
+  ],
+  "title": "固定溢价近乎腰斩：12月14日中位5年固定5.14%对浮动4.65%，价差0.49个百分点",
+  "summary": "RateHunter对比10月27日、12月8日与12月14日无保险5年封闭房贷最低普通报价：中位浮动由4.15%升至4.65%（跟足两次加息），中位固定仅由5.04%升至5.14%，选固定的中位溢价由0.94个百分点收窄至0.49个百分点。12月14日61家机构中9家固定甚至低于浮动。这是机构报价中位数，不是最低价或人人可得价。",
+  "wendyNote": "2027年续贷客户现在谈固定，保险费比两个月前便宜近半，值得认真比价；但固定提前还款罚金通常更重，未来几年可能卖房换房的别只看利率。让贷款顾问同表列月供、罚金算法与转浮动条款再选。",
+  "points": [
+    "固定溢价0.94→0.49个百分点",
+    "中位固定5.14%、浮动4.65%",
+    "9家机构固定低于浮动"
+  ],
+  "image": "/summaries/fixed-variable-gap-dec14-2026.jpg",
+  "url": "https://ratehunter.ca/news/fixed-vs-variable-mortgage-gap-december-2026"
+},
+{
+  "id": "toronto-asking-rent-nov2026-dec2026",
+  "date": "2026-12-15",
+  "time": "07:00",
+  "source": "Rentals.ca / Urbanation 12月报告Toronto细节 · 12月13日报道补充",
+  "firstHand": false,
+  "heat": 80,
+  "tags": [
+    "要价租金",
+    "Toronto",
+    "两房租金"
+  ],
+  "title": "Toronto要价租金逆势连涨两月：11月公寓Condo平均$2,568同比涨2.4%，两房涨3.5%",
+  "summary": "Rentals.ca与Urbanation报告（12月7日发布，Toronto细节12月13日报道）：11月Toronto公寓与Condo平均要价租金$2,568/月，同比涨2.4%，为六大市场中唯一明显上涨者，全国平均则跌2.3%至$2,027。两房平均$2,930涨3.5%、三房$3,597涨2.8%，一房$2,231基本持平。要价是新挂牌样本，不是已签租金，Toronto租金仍较约两年前低约$500。",
+  "wendyNote": "大户型租金先回暖、一房仍被大量小户型供应压着，房东定价要分户型：两房三房可守价谈条件，一房仍须靠价格与家具抢租客。投资客算现金流别用全市平均套一房，用同楼已签租约。",
+  "points": [
+    "Toronto要价$2,568，同比+2.4%",
+    "两房$2,930涨3.5%，一房持平",
+    "要价样本，非已签租金"
+  ],
+  "image": "/summaries/toronto-asking-rent-nov2026-dec2026.jpg",
+  "url": "https://homegram.ca/toronto-rents-rise-canada-rents-fall-november-2026/"
+},
+{
+  "id": "crea-cmhc-macklem-dec15-2026",
+  "date": "2026-12-15",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends 周报 · 12月14日（本周日程）",
+  "firstHand": false,
+  "heat": 78,
+  "tags": [
+    "今日数据",
+    "CREA",
+    "Macklem讲话"
+  ],
+  "title": "今日三件事：CREA全国成交与CMHC新开工11月数据公布，Macklem下午讲话",
+  "summary": "CMT 12月14日周报列明：12月15日CREA公布11月全国成屋成交、CMHC公布11月新屋开工，此前多伦多11月成交同比跌9.9%、温哥华跌5.7%、蒙特利尔跌16.6%。央行行长Macklem同日下午2:35 ET向大温哥华商会谈AI时代金融稳定，会后答记者问可能谈及周一CPI与利率前景。讲话主题非议息，结果公布前不预判。",
+  "wendyNote": "今天下午数据与讲话可能影响债息与固定报价方向，正在谈价或等锁息的客户别在上午把预算钉死。等CREA/CMHC实际数字与Macklem原话出来，明早雷达再跟进解读，不用传闻定价。",
+  "points": [
+    "今日CREA成交、CMHC开工公布",
+    "Macklem 14:35 ET讲话并答问",
+    "公布前不预判利率方向"
+  ],
+  "image": "/summaries/crea-cmhc-macklem-dec15-2026.jpg",
+  "url": "https://www.canadianmortgagetrends.com/2026/12/mortgage-digest-last-weeks-rate-hike-and-what-to-watch-this-week/"
+},
+{
+  "id": "gta-bungalow-asking-dec14-2026",
+  "date": "2026-12-15",
+  "time": "07:00",
+  "source": "Dibz 活跃挂牌分析 · 12月14日（TRREB MLS经PropTx）",
+  "firstHand": false,
+  "heat": 70,
+  "tags": [
+    "Bungalow",
+    "挂牌要价",
+    "GTA快照"
+  ],
+  "title": "12月14日快照：GTA在售Bungalow 1,835套中位要价$1,099,000，比双层独立屋低约$40万",
+  "summary": "Dibz 12月14日分析活跃MLS挂牌：GTA独立Bungalow在售1,835套，中位要价$1,099,000，约为双层独立屋中位要价$1,499,000的四分之三；其中810套要价$100万或以下，该组中位$829,950。Bungalow约占GTA在售独立屋8,430套的五分之一。这是挂牌要价中位数，不是成交价，两类房地段与面积组合也不同。",
+  "wendyNote": "想住平层、为长辈或无障碍需求找房的买家，Bungalow是GTA相对低价的独立屋入口，但老房翻新与地库渗水成本要预留。卖家别拿双层屋要价给Bungalow定价，按同区同类成交对标。",
+  "points": [
+    "Bungalow在售1,835套，中位$1,099,000",
+    "双层独立屋中位要价$1,499,000",
+    "810套要价不超$100万"
+  ],
+  "image": "/summaries/gta-bungalow-asking-dec14-2026.jpg",
+  "url": "https://dibz.ca/blog/bungalows-for-sale-gta-prices-by-city/"
+},
+{
+  "id": "trca-flood-outlook-dec15-2026",
+  "date": "2026-12-15",
+  "time": "07:00",
+  "source": "TRCA 12月13日Flood Outlook / 12月14日报道",
+  "firstHand": false,
+  "heat": 68,
+  "tags": [
+    "洪水展望",
+    "地库风险",
+    "看房提示"
+  ],
+  "title": "TRCA洪水展望至今日17:00：流域降雨30–50毫米，近河物业今天看房查地库",
+  "summary": "多伦多及地区保育局12月13日16:00发布Watershed Conditions Statement – Flood Outlook，有效至12月15日17:00，引加拿大环境部预测全流域降雨30–50毫米，12月14日下午至傍晚雨势可能最强，河流水位或高于常态。这是早期提示（outlook），不是洪水警告，也不代表已发生洪水；多伦多市单点预报为周一10–20毫米、周一夜再10–20毫米。",
+  "wendyNote": "今天带看近河、低洼或带地库的房子，正好实地查渗水、集水泵与排水沟，别只在晴天看房。卖家若地库进水须如实披露；买家对洪泛区物业另查保险可得性与保费再出价。",
+  "points": [
+    "展望有效至今日17:00，非警告",
+    "流域降雨30–50毫米",
+    "近河低洼房查地库渗水"
+  ],
+  "image": "/summaries/trca-flood-outlook-dec15-2026.jpg",
+  "url": "https://www.6wire.ca/2026/12/trca-flood-outlook-toronto-rain.html"
+},
+{
   "id": "gemini-business-plugins-dec10-2026",
   "date": "2026-12-14",
   "time": "08:15",
