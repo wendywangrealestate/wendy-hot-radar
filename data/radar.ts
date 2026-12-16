@@ -20,6 +20,98 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "cmhc-toronto-starts-nov2026-dec2026",
+  "date": "2026-12-16",
+  "time": "07:00",
+  "source": "CMHC 11月新屋开工 · 12月15日原始发布及CMA表",
+  "firstHand": true,
+  "heat": 88,
+  "tags": [
+    "CMHC开工",
+    "Toronto供应",
+    "租赁开工"
+  ],
+  "title": "Toronto 11月开工3,339套同比跳升63%，但今年累计仍跌4%，近六成是租赁用途",
+  "summary": "CMHC 12月15日公布：Toronto CMA 11月实际开工3,339套，同比增63%（去年2,051套），其中多户2,921套增72%、独立屋418套增18%；按拟定用途租赁1,979套、Condo仅578套。六个月趋势仅升1%至22,461套，今年1–11月累计22,636套仍同比跌4%。全国开工年化258,438套环比升6%，六个月趋势持平246,550套。单月多户开工波动大，不能当供应拐点。",
+  "wendyNote": "开工回升主要靠租赁项目，不是可售Condo大批回潮，未来两三年租赁竞争会加剧、楼花供应仍薄。房东要预留空置与优惠预算；想买新Condo的别指望开发商大批降价清仓，先比竣工现房。",
+  "points": [
+    "Toronto开工3,339套，同比+63%",
+    "租赁用途1,979套，Condo 578套",
+    "今年累计仍跌4%，趋势仅+1%"
+  ],
+  "image": "/summaries/cmhc-toronto-starts-nov2026-dec2026.jpg",
+  "url": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/housing-starts-construction-data-november-2026"
+},
+{
+  "id": "wowa-rates-dec15-2026",
+  "date": "2026-12-16",
+  "time": "07:00",
+  "source": "WOWA 房贷报价 · 12月15日17:33 ET更新",
+  "firstHand": false,
+  "heat": 84,
+  "tags": [
+    "房贷报价",
+    "固定浮动",
+    "续贷"
+  ],
+  "title": "12月15日报价：受保5年固定最低4.39%、浮动3.84%，30天分别升13与24基点",
+  "summary": "WOWA 12月15日17:33 ET快照：受保5年固定最低4.39%（30天升13基点）、受保5年浮动最低3.84%（30天升24基点）；常规（conventional）5年固定最低4.44%、浮动最低3.90%，Prime为4.95%。固定与浮动最低价差约0.55个百分点。均为最低报价、须核资格，不是人人可得价，实际报价看首付、信用与物业类型。",
+  "wendyNote": "浮动跟足两次加息、固定涨得慢，选固定的保险费仍在历史低位，2027年续贷客户值得同表比月供与罚金。可能提前卖房的慎选固定，IRD罚金可能吃掉利率差；先锁息再谈价，别用最低价做预算上限。",
+  "points": [
+    "受保固定4.39%，30天+13基点",
+    "受保浮动3.84%，30天+24基点",
+    "最低报价须核资格，非人人可得"
+  ],
+  "image": "/summaries/wowa-rates-dec15-2026.jpg",
+  "url": "https://wowa.ca/mortgage-rates"
+},
+{
+  "id": "build-canada-homes-ontario-dec15-2026",
+  "date": "2026-12-16",
+  "time": "07:00",
+  "source": "Build Canada Homes 官方发布 · 12月15日",
+  "firstHand": true,
+  "heat": 82,
+  "tags": [
+    "租赁供应",
+    "Build Canada Homes",
+    "可负担住房"
+  ],
+  "title": "联邦近$1.7亿支持安省1,250多套租赁房：8个项目含Toronto，510套可负担99年",
+  "summary": "Build Canada Homes 12月15日在Toronto宣布与非营利机构Nesting Ground合作，推进Toronto、Ottawa与Guelph共8个项目、1,250多套专用租赁房，其中多达510套（约40%）为可负担单位、维持99年，联邦提供近$1.7亿财务支持。目前只是签署条款清单（term sheet），融资仍须尽职调查、资金与正式协议，项目地点、租金与竣工时间均未公布，不是已开工供应。",
+  "wendyNote": "这是中长期租赁供应信号，短期不会压低Toronto租金，也不能当某个社区的利空或利好定价。房东关注后续项目落点再评估同区竞争；租客别等这批房，先用当前空置率谈租约条件。",
+  "points": [
+    "1,250多套租赁，8个项目",
+    "510套可负担，维持99年",
+    "仅条款清单，地点时间未公布"
+  ],
+  "image": "/summaries/build-canada-homes-ontario-dec15-2026.jpg",
+  "url": "https://www.bch-mc.ca/news/build-canada-homes-and-nesting-ground-advance-partnership-deliver-more-1250-rental-homes-across"
+},
+{
+  "id": "macklem-ai-speech-dec15-2026",
+  "date": "2026-12-16",
+  "time": "07:00",
+  "source": "Morningstar / Dow Jones 12月15日报道 · 央行讲话",
+  "firstHand": false,
+  "heat": 68,
+  "tags": [
+    "Macklem讲话",
+    "利率前景",
+    "金融稳定"
+  ],
+  "title": "Macklem 12月15日讲话只谈AI金融稳定，未提货币政策与通胀，1月议息无新信号",
+  "summary": "央行行长Macklem 12月15日在温哥华向大温哥华商会谈AI时代金融稳定，警告机构部署AI不得快于风险管理能力，并谈及网络与融资风险。据Dow Jones报道，讲话稿未提货币政策，也未谈11月CPI由3.1%降至2.4%一事；政策利率维持12月9日加息后的2.75%，下次议息为2027年1月27日。无新信号不等于暗示暂停或再加息。",
+  "wendyNote": "昨天等讲话定方向的客户可以放下：没有新利率指引，决策仍回到CPI、就业与债息。浮动客户按Prime 4.95%做预算、保留再加25基点情景，1月27日前别把暂停当成已定局去顶格出价。",
+  "points": [
+    "讲话谈AI风险，未提货币政策",
+    "未谈11月CPI降至2.4%",
+    "下次议息2027年1月27日"
+  ],
+  "image": "/summaries/macklem-ai-speech-dec15-2026.jpg",
+  "url": "https://www.morningstar.com/news/dow-jones/202612156540/banks-need-tighter-oversight-on-ai-deployment-canadas-central-banker-says"
+},
+{
   "id": "claude-design-integrated-dec14-2026",
   "date": "2026-12-15",
   "time": "08:55",
