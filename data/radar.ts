@@ -20,50 +20,73 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "google-vids-25-ai-videos-dec16-2026",
+  "date": "2026-12-17",
+  "time": "08:23",
+  "source": "Google Workspace · 12月16日官方公告及配图",
+  "firstHand": true,
+  "heat": 69,
+  "tags": [
+    "AI视频",
+    "房源营销",
+    "限时工具更新"
+  ],
+  "title": "Google Vids限时开放最多25次免费AI视频生成，持续至1月31日",
+  "summary": "Google 12月16日宣布个人Google或Workspace账户至2027年1月31日可在Google Vids免费生成最多25次AI视频，平时为每月4次。可用来测试社交短片和营销素材。",
+  "wendyNote": "选一套已有使用授权的房源，用真实照片做15秒双语短片，核对字幕、房屋细节和咨询链接后再用于营销。",
+  "points": [
+    "12月16日宣布，至2027年1月31日",
+    "个人Google及Workspace账户适用",
+    "先用授权实拍图测试双语短片"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.width-1200.format-webp.webp",
+  "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
+},
+{
   "date": "2026-12-17",
   "firstHand": true,
   "heat": 92,
   "id": "bill-c42-royal-assent-dec16-2026",
-  "image": "/summaries/bill-c42-royal-assent-dec16-2026.jpg",
+  "image": "/summaries/brief-dec17-bill.png",
   "points": [
     "12月16日御准，C-42已成法",
     "现有房禁令延至2029年1月1日",
     "新房豁免待规例，未生效"
   ],
-  "source": "Department of Finance Canada · 12月16日御准发布",
-  "summary": "联邦财政部12月16日宣布，Bill C-42《Grocery and Housing Affordability Act》已获御准成法：非加拿大人购买现有住宅的禁令再延长两年，至2029年1月1日（原定2027年1月1日到期）。政府称正通过规例程序尽快豁免新建住宅，但豁免不在法案本身之内、尚未生效，定义与时间表未公布。",
+  "source": "加拿大财政部及国会 · 12月16日御准；Hot Radar示意图",
+  "summary": "联邦财政部12月16日宣布，C-42《Grocery and Housing Affordability Act》已获御准。适用的现有住宅购买限制延至2029年1月1日，具体交易仍须核对法定适用范围和豁免。财政部拟通过规例豁免新建住宅，该项豁免尚待规例出台。",
   "tags": [
     "海外买家禁令",
     "C-42成法",
     "新房豁免"
   ],
   "time": "07:00",
-  "title": "C-42已御准成法：海外买家禁令延至2029年1月1日，新房豁免仍待规例",
+  "title": "C-42获御准，非加拿大人购买现有住宅的联邦限制延至2029年1月1日",
   "url": "https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html",
-  "wendyNote": "海外客户别再等2027年禁令自动到期买现有房，这条路已关到2029年；想走新房豁免的也别凭开发商宣传签约，等规例文本定义何谓新房、是否涵盖楼花转让后再由律师确认身份与物业类别。"
+  "wendyNote": "有非加拿大买家参与时，在拟定报价前请安省地产律师按买家身份、物业类别及现有豁免确认适用规则。"
 },
 {
   "date": "2026-12-17",
   "firstHand": true,
   "heat": 88,
   "id": "rbc-gta-resales-nov2026-dec2026",
-  "image": "/summaries/rbc-gta-resales-nov2026-dec2026.jpg",
+  "image": "/summaries/brief-dec17-sales.png",
   "points": [
-    "GTA转售环比跌9.2%",
-    "全国库存5.3个月，2020年来高",
-    "RBC料2027上半年再加息"
+    "GTA转售季调环比−9.2%",
+    "RBC预测2027年上半年进一步加息",
+    "央行目标2.75%，下次议息1月27日"
   ],
-  "source": "RBC Economics · 12月15日发布、16日更新",
-  "summary": "RBC Economics 12月15日分析11月数据：全国转售季调环比跌4.3%，售挂比降至44.9%接近买方区，库存升至5.3个月为2020年5月以来最高，MLS HPI同比跌2.9%；大Toronto转售环比跌9.2%，安省由10月领涨转成最大拖累。RBC预计央行2027年上半年还会加息（至Q2），与Desjardins料全年按兵不动的预测明显分歧，均为机构预测、非央行承诺。",
+  "source": "RBC Economics · 12月15日分析；Hot Radar示意图",
+  "summary": "RBC Economics 12月15日分析指出，大多伦多11月转售季调环比下降9.2%。RBC预计央行在2027年上半年进一步加息，属于机构预测。12月9日央行议息设定的隔夜目标为2.75%，下次议息日期为2027年1月27日。固定及浮动贷款按机构产品独立报价。",
   "tags": [
     "RBC展望",
     "GTA成交",
     "2027加息"
   ],
   "time": "07:00",
-  "title": "RBC：GTA 11月转售环比跌9.2%，料2027上半年再加息压制冬季成交",
+  "title": "RBC：GTA 11月转售季调环比跌9.2%，预计2027上半年再加息",
   "url": "https://www.rbc.com/en/economics/canadian-analysis/canadian-housing/monthly-housing-market-update/canadas-housing-market-hits-a-november-chill-as-rate-hikes-bite/",
-  "wendyNote": "两家大机构对2027年利率方向看法相反，客户预算不能押单边：浮动与续贷客户保留再加25–50基点情景，买家先锁息。卖家冬季挂牌别指望春季自动回暖救价，按当前成交与库存定价。"
+  "wendyNote": "用贷款机构的书面报价为买家复算出价上限，并对照较高利率情景。卖家可按同社区同房型的近期成交和目前在售竞争房源调整挂牌策略。"
 },
 {
   "date": "2026-12-17",
@@ -77,7 +100,7 @@ export const radarItems: RadarItem[] = [
     "Toronto降价比例18.9%"
   ],
   "source": "Dibz 活跃挂牌分析 · 12月16日（TRREB MLS经PropTx）",
-  "summary": "Dibz 12月16日快照：GTA五区在售18,372套，3,538套（19.3%）要价低于首次挂牌价，中位降幅5.1%（$48,500），过去30天有1,753套降价；Toronto市在售7,470套、18.9%已降价，中位降5.2%（$40,000）。在售量较11月8日22,736套少19%，但降价比例由18.6%微升至19.3%。这是挂牌要价对比、非成交价，重新挂牌会重置原价，实际降价房源只多不少。",
+  "summary": "Dibz 12月16日快照：GTA五区在售18,372套，3,538套（19.3%）要价低于首次挂牌价，中位降幅5.1%（$48,500），过去30天有1,753套降价；Toronto市在售7,470套、18.9%已降价，中位降5.2%（$40,000）。在售量较11月8日22,736套少19%，但降价比例由18.6%微升至19.3%。这是挂牌要价对比、非成交价，重新挂牌会重置原价，同一物业的完整要价历史须另核。",
   "tags": [
     "GTA降价",
     "挂牌要价",
@@ -86,21 +109,21 @@ export const radarItems: RadarItem[] = [
   "time": "07:00",
   "title": "12月16日GTA在售18,372套，19%已降价，中位降5.1%即$48,500",
   "url": "https://dibz.ca/blog/gta-price-cuts-report-december-2026/",
-  "wendyNote": "冬季在售量在缩，但卖家让价意愿没退，买家议价窗口仍在：盯降价房源时拿同街近期成交核新价，降过价不等于便宜。卖家与其小步多次降价，不如一次定到成交区间抢看房量。"
+  "wendyNote": "把降价房源列入买家复查清单，再以同街同类成交和房况判断新要价。比较两个挂牌快照时，留意季节、房源组合和重新挂牌影响。"
 },
 {
   "date": "2026-12-17",
   "firstHand": true,
   "heat": 84,
   "id": "statcan-rent-q3-2026-dec2026",
-  "image": "/summaries/statcan-rent-q3-2026-dec2026.jpg",
+  "image": "/summaries/brief-dec17-rent.png",
   "points": [
     "Toronto两房要价$2,680",
     "实付$2,160，差距$520",
     "全国要价同比跌4.1%"
   ],
-  "source": "Statistics Canada · 12月16日Q3季度租金统计（与CMHC合作）",
-  "summary": "统计局12月16日公布2026年Q3季度租金统计：Toronto CMA两房平均要价租金$2,680/月，为全国第二高（仅次于温哥华$3,050），现有租客平均实付$2,160，两者差$520；据其数据表计算，要价同比约跌1.5%、实付约涨1.9%。全国所有CMA两房要价平均$2,130同比跌4.1%，实付$1,710涨5.6%。要价来自租赁平台挂牌、实付来自劳动力调查且不含社会住房，数据为实验性、可能修订。",
+  "source": "Statistics Canada · 12月16日季度租金统计；Hot Radar示意图",
+  "summary": "统计局12月16日公布Q3实验性季度租金数据。Toronto CMA两房公寓平均挂牌租金为每月$2,680，现有租客平均实付$2,160。两组样本相差$520，涵盖的是不同单位，单位位置、楼龄及租金包含项目可能不同。全国CMA合计两房平均挂牌租金$2,130，同比降4.1%，平均实付$1,710，同比增5.6%。",
   "tags": [
     "季度租金",
     "要价与实付",
@@ -109,7 +132,7 @@ export const radarItems: RadarItem[] = [
   "time": "07:00",
   "title": "统计局Q3：Toronto两房要价租金$2,680、实付$2,160，差距$520",
   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216c-eng.htm",
-  "wendyNote": "新签要价在回落、存量实付还在涨，房东续租与新招租要用两套价：空置重招按当前要价竞争定价，别拿老租客的涨幅预期套新租约；租客搬家则仍要付明显溢价，续租谈判有筹码。"
+  "wendyNote": "同一套房的招租、续租和搬家比较需要分开算。招租定价时，可拉取同楼或同街近期已签的两房租约，并核对停车、水电及优惠。"
 },
 {
   "date": "2026-12-17",
@@ -155,30 +178,30 @@ export const radarItems: RadarItem[] = [
   "time": "07:00",
   "title": "人口Q3仅增0.1%：非永久居民连跌四季，安省减少3.4%",
   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216a-eng.htm",
-  "wendyNote": "工签与学签客群收缩直接压学校与就业区周边租赁需求，房东招租要放宽租客画像、预留更长空置；但永久移民仍在高位，家庭型住房需求没消失，别把人口放缓一刀切看空所有社区。"
+  "wendyNote": "省级人口数据可用于观察需求背景。出租决策先核同区实际问询、空置时长和已签租金，并对申请人统一适用一致的审核标准。"
 },
 {
   "date": "2026-12-17",
   "firstHand": true,
   "heat": 74,
   "id": "quadreal-gta-rental-dec16-2026",
-  "image": "/summaries/quadreal-gta-rental-dec16-2026.jpg",
+  "image": "https://quadreal.com/wp-content/uploads/2026/12/Resi-Development-web-1920-px-scaled.webp",
   "points": [
     "GTA在建租赁合计2,036套",
     "Bayview Village 471套",
     "Bayview计划2028年入市"
   ],
-  "source": "QuadReal Property Group · 12月16日公司发布",
-  "summary": "QuadReal 12月16日公布其在Metro Vancouver与GTA共有4,262套租赁、Condo及土地租赁住房在建；其中GTA专用租赁四项目合计2,036套：Bayview Village（North York）471套、4800 Yonge 511套、55 Brownlow（Midtown）732套、30 Merton 322套。Bayview Village三栋塔楼已封顶，计划2028年入市；其余项目租金与交付时间未公布，在建不等于当前可租供应。",
+  "source": "QuadReal Property Group · 12月15日公司公告及配图",
+  "summary": "QuadReal 12月15日公告列出四个Toronto专用租赁项目。Bayview Village (471套)、4800 Yonge (511套)、55 Brownlow (732套)及30 Merton (322套)，合计2,036套。Bayview Village三栋住宅楼已封顶，公司预计471套于2028年入市。其余三个项目的交付时间须各自查证。",
   "tags": [
     "专用租赁",
     "North York",
     "在建供应"
   ],
   "time": "07:00",
-  "title": "QuadReal GTA在建租赁2,036套：North York与Midtown四项目",
-  "url": "https://quadrealresidential.com/news/quadreal-advances-more-than-4000-new-homes-in-b-c-and-ontario/",
-  "wendyNote": "North York与Midtown的房东要把这批2028年前后入市的专业租赁算进中长期竞争，届时同区新楼会用设施与优惠抢租客；现在签长租、做翻新决策时，先看租约到期是否撞上新供应集中交付。"
+  "title": "QuadReal在North York和Midtown有2,036套专用租赁房在建",
+  "url": "https://quadreal.com/quadreal-advances-more-than-4000-new-homes-in-b-c-and-ontario/",
+  "wendyNote": "做North York及Midtown出租投资测算时，将附近项目和预计交付日期列入供应清单，依据当期的已签租约和挂牌库存定租。"
 },
 {
   "id": "google-search-console-ai-api-dec2026",
