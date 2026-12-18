@@ -20,6 +20,167 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "cbre-jan-pause-odds-dec17-2026",
+  "date": "2026-12-18",
+  "time": "07:00",
+  "source": "CBRE Canada · 12月17日月度评论",
+  "firstHand": true,
+  "heat": 90,
+  "tags": [
+    "1月议息",
+    "利率预期",
+    "债息"
+  ],
+  "points": [
+    "1月暂停为当前预期",
+    "三连加息概率低于20%",
+    "10年债息降至3.56%"
+  ],
+  "image": "/summaries/cbre-jan-pause-odds-dec17-2026.jpg",
+  "title": "CBRE：市场料央行1月27日暂停，三连加息概率已降至20%以下",
+  "summary": "CBRE Canada 12月17日评论：政策利率2.75%已处央行估计中性区间中部，11月通胀降温后，市场隐含的1月27日第三次连续加息概率降至20%以下，普遍预期暂停；但交易员仍料2027年年中前后再加息一次。加拿大10年期国债收益率12月至今至14日跌14基点至3.56%。这是市场定价与机构评论，不是央行承诺。",
+  "wendyNote": "1月大概率暂停不等于2027年利率见顶，浮动与续贷客户仍要保留年中再加息情景。买家趁债息回落重新询固定报价并锁息，别等议息日才发现报价已变。",
+  "url": "https://www.cbre.ca/insights/briefs/canada-monthly-market-commentary-december-2026"
+},
+{
+  "id": "teranet-toronto-nov2026-dec2026",
+  "date": "2026-12-18",
+  "time": "07:00",
+  "source": "Teranet–National Bank · 12月发布11月指数",
+  "firstHand": true,
+  "heat": 86,
+  "tags": [
+    "Teranet指数",
+    "Toronto房价",
+    "买方市场"
+  ],
+  "points": [
+    "Toronto指数环比跌0.5%",
+    "综合指数环比跌0.1%",
+    "安省仍属买方市场"
+  ],
+  "image": "/summaries/teranet-toronto-nov2026-dec2026.jpg",
+  "title": "Teranet 11月：Toronto房价指数环比跌0.5%，综合指数三月来首跌",
+  "summary": "Teranet–National Bank 12月公布11月指数：综合指数环比跌0.1%，为三个月来首次下跌；Toronto跌0.5%、Hamilton跌0.7%、Ottawa-Gatineau跌0.4%。报告称房价自5月以来大体企稳，此前自2025年12月起收缩；并指安省与卑诗仍为买方市场，短期转售料持续低迷、价格续呈下行。重复销售指数不等于TRREB当月平均成交价。",
+  "wendyNote": "指数与TRREB数据方向一致：冬季不是抄底抢房季，买家可慢慢挑、逐套核成交。卖家若等春季，须接受价格指数仍在阴跌的现实，定价别锚定去年同月。",
+  "url": "https://housepriceindex.ca/2026/12/home-prices-show-new-signs-of-weakness/"
+},
+{
+  "id": "zoocasa-ontario-2026-review-dec2026",
+  "date": "2026-12-18",
+  "time": "07:00",
+  "source": "Zoocasa · 12月14日发布、17日更新（CREA基准价）",
+  "firstHand": true,
+  "heat": 84,
+  "tags": [
+    "2026回顾",
+    "安省房价",
+    "Oakville-Milton"
+  ],
+  "points": [
+    "安省28市26个下跌",
+    "Oakville-Milton跌$72,200",
+    "Mississauga较去年底跌7.5%"
+  ],
+  "image": "/summaries/zoocasa-ontario-2026-review-dec2026.jpg",
+  "title": "Zoocasa 2026回顾：安省28个市场26个下跌，贵价区跌幅最大",
+  "summary": "Zoocasa追踪44个市场（2026年数据至10月，与2025全年比较，CREA综合基准价月均值）：31个市场较2025年便宜，中位市场跌3.1%；安省28个市场中26个下跌。Oakville-Milton平均基准价跌$72,200为全国最大金额跌幅；Mississauga由2025年12月$973,300降至$900,500、跌7.5%。基准价均值不等于单套房实际节省。",
+  "wendyNote": "等了一年的买家在贵价区确实等到了折让，但基准价跌不等于每套都便宜，仍要逐套对成交。郊区卖家尤其别拿2025年初价格挂牌，市场已用一年证明买家不接。",
+  "url": "https://www.zoocasa.com/blog/canadian-housing-market-trends-2026/"
+},
+{
+  "id": "ltb-forms-cutoff-dec17-2026",
+  "date": "2026-12-18",
+  "time": "07:00",
+  "source": "Real Estate Magazine · 12月17日（LTB表格更新）",
+  "firstHand": false,
+  "heat": 82,
+  "tags": [
+    "LTB表格",
+    "房东实务",
+    "N12"
+  ],
+  "points": [
+    "10份旧表11月30日起拒收",
+    "N4通知期由14天缩至7天",
+    "N12给120天可免补偿"
+  ],
+  "image": "/summaries/ltb-forms-cutoff-dec17-2026.jpg",
+  "title": "房东实务：LTB 10份旧表格已停收，N4缩至7天、N12新规须分清",
+  "summary": "Real Estate Magazine 12月17日提醒：安省9月21日修法后，N5、N6、N8、N12、N13及L1、L2、L9、L10、T5共10份表格旧版自11月30日起不再接受。N4不在该10份清单内，但9月21日后发出的欠租通知终止日最短7天（原14天）；房东自用N12若给至少120天通知可免一个月补偿，入住者通常须在终止日后60天内入住。具体个案须向持牌法律专业人士确认。",
+  "wendyNote": "手上有出租房或买带租客物业的客户，先删掉电脑里的旧表格模板，每次从Tribunals Ontario下最新版。涉及N12交割时间的交易，别向买家承诺空置日期，先核通知与补偿路径。",
+  "url": "https://realestatemagazine.ca/ten-ltb-forms-changed-is-your-client-using-the-right-one/"
+},
+{
+  "id": "galleria-rental-loan-dec17-2026",
+  "date": "2026-12-18",
+  "time": "07:00",
+  "source": "ApartmentBuildings.com · 12月17日（Almadev披露）",
+  "firstHand": false,
+  "heat": 76,
+  "tags": [
+    "专用租赁",
+    "Galleria",
+    "CMHC融资"
+  ],
+  "points": [
+    "拟议CMHC贷款$2.64亿",
+    "50层588套租赁塔",
+    "预计2030年中完工"
+  ],
+  "image": "/summaries/galleria-rental-loan-dec17-2026.jpg",
+  "title": "Galleria第四栋租赁塔拟获$2.64亿CMHC贷款：50层588套，2030年中完工",
+  "summary": "12月17日报道：Almadev披露已就多伦多Galleria重建第四栋住宅塔达成$2.64亿建筑贷款条款，拟由CMHC提供，融资50层、588套专用租赁；CMHC信贷委员会已批条款，具约束力承诺预计2027年Q1，开发商预计2030年中完工。项目位于1245 Dupont St.，整个社区最终逾3,000套住房。贷款尚未落定，不是当前可租供应。",
+  "wendyNote": "Dupont走廊中长期会多一栋专业租赁，附近Condo房东签约与翻新决策要把2030年前后的新竞争算进去；短期则无影响，别拿远期供应压今天的租金定价。",
+  "url": "https://www.apartmentbuildings.com/news/torontos-galleria-lands-anchor-tenant-lines-up-264m-loan/"
+},
+{
+  "id": "wilson-dufferin-492-dec2026",
+  "date": "2026-12-18",
+  "time": "07:00",
+  "source": "Toronto Ledger 12月17日报道；市府申请资料",
+  "firstHand": false,
+  "heat": 72,
+  "tags": [
+    "Wilson站区",
+    "开发申请",
+    "Downsview"
+  ],
+  "points": [
+    "32层492套住宅申请",
+    "位于Wilson站区范围",
+    "Condo或租赁尚未定"
+  ],
+  "image": "/summaries/wilson-dufferin-492-dec2026.jpg",
+  "title": "Wilson站旁拟建32层492套：3687–3695 Dufferin申请审理中，tenure未定",
+  "summary": "12月17日报道：Di Santo Holdings就3695 Dufferin St.（申请涵盖3687及3693–3695 Dufferin）提交分区修订申请，拟建32层混合用途楼、492套一至三房单位，204个车位、311个单车位，总建筑面积35,245平方米。地块位于Wilson主要交通站区；单位属Condo还是租赁尚未决定，申请11月24日提交、尚无决定，不是已批或在售项目。",
+  "wendyNote": "Downsview与Wilson一带未来供应管线很厚，附近业主卖房别只讲机场重建故事，要同时交代竞品管线。想买站区房的客户先看现有成交，申请中的项目不构成价格支撑。",
+  "url": "https://nearbybuilds.com/toronto/roundup/2026-11"
+},
+{
+  "id": "willow-place-seniors-dec17-2026",
+  "date": "2026-12-18",
+  "time": "07:00",
+  "source": "City of Toronto · 12月17日官方发布",
+  "firstHand": true,
+  "heat": 68,
+  "tags": [
+    "长者住房",
+    "North York",
+    "支持性住房"
+  ],
+  "points": [
+    "185 Cummer 59套开幕",
+    "15套无障碍单位",
+    "租金不超收入30%"
+  ],
+  "image": "/summaries/willow-place-seniors-dec17-2026.jpg",
+  "title": "North York Willow Place开幕：59套长者支持性住房，租金按收入封顶30%",
+  "summary": "多伦多市12月17日宣布，185 Cummer Ave.的Willow Place正式开幕，提供59套永久住房（含15套无障碍单位）予脱离无家可归的长者，由WoodGreen营运，租金按收入计算、不超过收入30%，并设24/7现场支持。市府投入逾$1,700万资金与激励，联邦投入$2,470万；市府另每年贡献$230万租金补贴与支持服务。属支持性住房，不是市场租赁供应。",
+  "wendyNote": "这批单位不进入市场招租，不会直接压Willowdale租金；但它显示市府在北约克持续用市有土地做支持性住房，附近买卖时把社区配套与未来同类项目一并向客户交代清楚。",
+  "url": "https://www.toronto.ca/news/city-of-toronto-government-of-canada-woodgreen-community-services-open-59-new-homes-for-seniors-in-north-york/"
+},
+{
   "id": "google-vids-25-ai-videos-dec16-2026",
   "date": "2026-12-17",
   "time": "08:23",
