@@ -20,10 +20,33 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "openai-marketing-plugin-dec18-2026",
+  "date": "2026-12-19",
+  "time": "08:14",
+  "source": "OpenAI · 12月18日产品公告及官方配图",
+  "firstHand": true,
+  "heat": 75,
+  "tags": [
+    "AI营销",
+    "网站内容",
+    "房源推广"
+  ],
+  "title": "OpenAI推出ChatGPT Marketing插件，可用品牌资料起草推广内容",
+  "summary": "OpenAI 12月18日发布Marketing插件。按账户权限连接品牌指南、过往活动及研究资料后，可协助拟推广计划、网页文案、广告及社交素材。可用性受方案、地区与工作区设置影响。",
+  "wendyNote": "选一套已获授权的房源，用准确资料和同一份品牌简报制作双语落地页及社交短稿，人工核对房源事实后再发布。",
+  "points": [
+    "12月18日发布",
+    "可按品牌资料拟推广内容",
+    "账户可用性按地区、方案和工作区而异"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png",
+  "url": "https://openai.com/index/market-beyond-your-means/"
+},
+{
   "id": "big-bank-fixed-rates-dec18-2026",
   "date": "2026-12-19",
   "time": "07:00",
-  "source": "Canadian Mortgage Trends · 12月18日大行挂牌利率追踪",
+  "source": "Canadian Mortgage Trends · 12月18日报价追踪；编辑示意图",
   "firstHand": false,
   "heat": 88,
   "tags": [
@@ -36,17 +59,17 @@ export const radarItems: RadarItem[] = [
     "Scotia eHome升至5.08%",
     "TD五年固定降至5.24%"
   ],
-  "image": "/summaries/big-bank-fixed-rates-dec18-2026.jpg",
-  "title": "大行固定利率分化：RBC、Scotia上调5基点，TD下调5基点",
-  "summary": "Canadian Mortgage Trends 12月18日追踪截至当周的大行挂牌利率：RBC五年固定上调5基点至5.19%（高比率4.89%），Scotia eHome上调5基点至5.08%（高比率4.93%），TD则下调5基点至5.24%。五年期加拿大国债收益率周五下午报3.40%，较上周五收盘3.31%高约9.5基点。挂牌价不是客户最终获批利率。",
-  "wendyNote": "续贷和新买家别只看一家银行挂牌价：同一资格下向多家机构及经纪渠道拿书面报价，比较月供、锁息期、提前还款罚金和转换条款。债息一周内回升，固定报价仍可能再变，预批要留缓冲。",
+  "image": "/summaries/brief-dec19-rates.png",
+  "title": "五年固定按揭挂牌价分化：RBC、Scotia eHome上调5基点，TD下调5基点",
+  "summary": "Canadian Mortgage Trends 12月18日追踪：常规五年固定挂牌报价RBC升至5.19%、Scotia eHome升至5.08%，TD降至5.24%。三家调整幅度均为5个基点。产品、首付及资格可影响实际获批利率。加拿大央行隔夜政策目标为2.75%，由央行另行决定。",
+  "wendyNote": "跟进临近出价或续贷的客户时，按同一首付比例、贷款金额和摊还期索取同日书面报价，核对锁息期限与提前还款条件。",
   "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/18/rbc-and-scotia-raise-fixed-mortgage-rates-td-trims-5-year-offer/"
 },
 {
   "id": "statcan-building-investment-oct2026-dec2026",
   "date": "2026-12-19",
   "time": "07:00",
-  "source": "Statistics Canada · 12月18日官方发布",
+  "source": "Statistics Canada · 12月18日发布；编辑示意图",
   "firstHand": true,
   "heat": 84,
   "tags": [
@@ -59,10 +82,10 @@ export const radarItems: RadarItem[] = [
     "单户与多户同步回落",
     "安省单户投资降$1.218亿"
   ],
-  "image": "/summaries/statcan-building-investment-oct2026-dec2026.jpg",
+  "image": "/summaries/brief-dec19-building.png",
   "title": "10月住宅建筑投资跌2.2%至$155亿，安省单户建设降幅居前",
   "summary": "统计局12月18日公布，10月建筑投资总额环比跌1.4%至$230亿，其中住宅投资跌2.2%（减少$3.442亿）至$155亿；单户住宅投资跌2.4%至$71亿、多户跌2.0%至$85亿。安省单户投资减少$1.218亿为各省最大，但安省多户投资增加$4,390万。数字为季调现价、可能修订，且早于12月9日加息。",
-  "wendyNote": "建筑投资是支出额、不是开工或竣工套数，不能直接推断短期供应。买新房或楼花时，仍要逐项目核施工进度、开发商融资与交房条款；卖二手房则以同区成交定价，不必等供应消息。",
+  "wendyNote": "用建筑投资确认项目供给背景。为416卖家定价时，再用TRREB同区同类型近期成交和当前挂牌判断竞争。",
   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218b-eng.htm"
 },
 {
@@ -84,15 +107,15 @@ export const radarItems: RadarItem[] = [
   ],
   "image": "/summaries/toronto-council-settlements-dec2026.jpg",
   "title": "多伦多市议会12月支持五项开发和解，推进2,918套住房",
-  "summary": "UrbanToronto汇总多伦多市议会12月会议：五个上诉至安省土地审裁处的项目获市议会以和解方式支持，合计推进2,918套住房，其中2,037套在North York、Glencairn站附近三栋塔占1,237套；构成包括1,816套Condo、302套租赁及800套用途未定。和解仍须走审裁处程序，不等于已获最终批准或已开工。",
-  "wendyNote": "Yonge走廊和Glencairn一带未来供应清单要更新，但和解到开工、竣工还有多年。附近卖家定价看当前竞争房源；买家比较新盘与二手时，把交付时间和开发风险算进价格。",
+  "summary": "12月18日的行业汇总称，多伦多市议会12月会议支持五项涉及安省土地审裁处的开发和解，项目合计约2,918套。项目的确切单位组合和审批进度按各案文件与审裁处决定核对。",
+  "wendyNote": "给Glencairn及North York客户梳理未来供应时，按地址区分市议会立场、审裁处决定和施工状态。",
   "url": "https://urbantoronto.ca/news/2026/12/settlements-over-2900-homes-december-2026-city-council.62433"
 },
 {
   "id": "federal-housing-2026-review-dec18-2026",
   "date": "2026-12-19",
   "time": "07:00",
-  "source": "Housing, Infrastructure and Communities Canada · 12月18日官方发布",
+  "source": "Housing, Infrastructure and Communities Canada · 12月18日年终报告；编辑示意图",
   "firstHand": true,
   "heat": 78,
   "tags": [
@@ -101,14 +124,14 @@ export const radarItems: RadarItem[] = [
     "供应政策"
   ],
   "points": [
-    "称2026年支持逾27.8万套",
-    "安省19市获逾$37亿",
-    "开发费拟降30%至100%"
+    "联邦报告列19个安省市镇",
+    "各市镇承诺下调30%至100%，至少三年",
+    "项目适用性及生效时间须查市镇正式规定"
   ],
-  "image": "/summaries/federal-housing-2026-review-dec18-2026.jpg",
-  "title": "联邦住房年终报告：称2026年支持逾27.8万套，安省19市开发费拟下调",
-  "summary": "联邦住房部12月18日年终报告称，2026年经Build Canada Homes、加拿大住房基础设施基金和加拿大基础设施银行的投资，促成或支持逾278,000套住房——这是「促成或支持」口径，不是已完工套数。报告另称向安省19个市镇提供逾$37亿，相关市镇承诺至少三年把开发费下调30%至100%；住房加速基金社区已发逾334,000张住宅建筑许可。",
-  "wendyNote": "开发费下调若落地，可能改善新项目测算，但各市镇名单、生效时间和适用项目要逐一核对，不能假设某楼盘售价会自动下调。买楼花时向开发商书面确认税费与开发费上限条款。",
+  "image": "/summaries/brief-dec19-policy.png",
+  "title": "联邦年终报告：安省19市镇承诺降低开发费",
+  "summary": "联邦住房部12月18日年终报告指出，为19个承诺把开发费下调30%至100%、至少维持三年的安省市镇宣布逾37亿加元资金。具体适用项目和生效时间以各市镇的规定为准。报告称2026年投资促成或支持逾278,000套住房，这个口径统计获支持的住宅。",
+  "wendyNote": "做楼花成本或交割预算时，核对项目所在地的开发费附例、生效日期和购买协议的调整条款。",
   "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/more-homes-lower-costs-and-stronger-communities-canadas-government-delivers-on-housing-in-2026.html"
 },
 {
@@ -138,7 +161,7 @@ export const radarItems: RadarItem[] = [
   "id": "isabella-843-rental-notice-dec18-2026",
   "date": "2026-12-19",
   "time": "07:00",
-  "source": "City of Toronto规划申请通知 · 12月18日发出",
+  "source": "City of Toronto · 12月18日正式申请通知；编辑示意图",
   "firstHand": true,
   "heat": 68,
   "tags": [
@@ -147,15 +170,15 @@ export const radarItems: RadarItem[] = [
     "规划申请"
   ],
   "points": [
-    "拟建75层843套",
-    "含83套租赁替代单位",
-    "申请审理中，未批准"
+    "12月18日正式申请通知",
+    "843套住宅含83套替代租赁",
+    "案号26 271234 STE 13 OZ，待审"
   ],
-  "image": "/summaries/isabella-843-rental-notice-dec18-2026.jpg",
-  "title": "55 Isabella拟建75层843套租赁塔：市府12月18日发申请通知，仍在审理",
-  "summary": "多伦多市府12月18日就55 Isabella St.发出规划申请通知（案号26 271234 STE 13 OZ）：拟建75层混合用途楼（250.5米），含843套住宅（包括替代现有83套租赁单位）、92平方米零售和1,064平方米办公。申请处于审理阶段，最终高度与套数以市府决定为准，不是已批准或已开工项目。",
-  "wendyNote": "Church-Wellesley和Yonge走廊房东可把该项目记入长期租赁供应观察，但短期租金仍看同楼竞争与空置。涉及现有租客替代安排的物业，交易前请律师核对租客保护义务。",
-  "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8137"
+  "image": "/summaries/brief-dec19-isabella.png",
+  "title": "55 Isabella：多伦多公布75层、843套住宅的规划申请通知",
+  "summary": "多伦多市12月18日发布55 Isabella St.规划申请通知，案号26 271234 STE 13 OZ。申请拟建75层混合用途楼，共843套住宅，包括替代83套现有租赁单位，另设零售及办公空间。通知所列为申请内容，后续由市府审理。",
+  "wendyNote": "把项目列入Bloor–Yonge未来供应观察表，标注申请状态及替代租赁套数。给附近客户定租时，用现时同类已签租约。",
+  "url": "https://secure.toronto.ca/nm/api/individual/notice/8126.do"
 },
 {
   "id": "openai-real-estate-agent-workflows-dec2026",
