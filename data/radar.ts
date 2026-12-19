@@ -20,6 +20,144 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "big-bank-fixed-rates-dec18-2026",
+  "date": "2026-12-19",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends · 12月18日大行挂牌利率追踪",
+  "firstHand": false,
+  "heat": 88,
+  "tags": [
+    "固定利率",
+    "大行报价",
+    "续贷"
+  ],
+  "points": [
+    "RBC五年固定升至5.19%",
+    "Scotia eHome升至5.08%",
+    "TD五年固定降至5.24%"
+  ],
+  "image": "/summaries/big-bank-fixed-rates-dec18-2026.jpg",
+  "title": "大行固定利率分化：RBC、Scotia上调5基点，TD下调5基点",
+  "summary": "Canadian Mortgage Trends 12月18日追踪截至当周的大行挂牌利率：RBC五年固定上调5基点至5.19%（高比率4.89%），Scotia eHome上调5基点至5.08%（高比率4.93%），TD则下调5基点至5.24%。五年期加拿大国债收益率周五下午报3.40%，较上周五收盘3.31%高约9.5基点。挂牌价不是客户最终获批利率。",
+  "wendyNote": "续贷和新买家别只看一家银行挂牌价：同一资格下向多家机构及经纪渠道拿书面报价，比较月供、锁息期、提前还款罚金和转换条款。债息一周内回升，固定报价仍可能再变，预批要留缓冲。",
+  "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/18/rbc-and-scotia-raise-fixed-mortgage-rates-td-trims-5-year-offer/"
+},
+{
+  "id": "statcan-building-investment-oct2026-dec2026",
+  "date": "2026-12-19",
+  "time": "07:00",
+  "source": "Statistics Canada · 12月18日官方发布",
+  "firstHand": true,
+  "heat": 84,
+  "tags": [
+    "建筑投资",
+    "住宅建设",
+    "安省"
+  ],
+  "points": [
+    "住宅投资环比跌2.2%",
+    "单户与多户同步回落",
+    "安省单户投资降$1.218亿"
+  ],
+  "image": "/summaries/statcan-building-investment-oct2026-dec2026.jpg",
+  "title": "10月住宅建筑投资跌2.2%至$155亿，安省单户建设降幅居前",
+  "summary": "统计局12月18日公布，10月建筑投资总额环比跌1.4%至$230亿，其中住宅投资跌2.2%（减少$3.442亿）至$155亿；单户住宅投资跌2.4%至$71亿、多户跌2.0%至$85亿。安省单户投资减少$1.218亿为各省最大，但安省多户投资增加$4,390万。数字为季调现价、可能修订，且早于12月9日加息。",
+  "wendyNote": "建筑投资是支出额、不是开工或竣工套数，不能直接推断短期供应。买新房或楼花时，仍要逐项目核施工进度、开发商融资与交房条款；卖二手房则以同区成交定价，不必等供应消息。",
+  "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218b-eng.htm"
+},
+{
+  "id": "toronto-council-settlements-dec2026",
+  "date": "2026-12-19",
+  "time": "07:00",
+  "source": "UrbanToronto · 12月市议会和解汇总（12月18日报道）",
+  "firstHand": false,
+  "heat": 80,
+  "tags": [
+    "市议会",
+    "开发和解",
+    "North York"
+  ],
+  "points": [
+    "五个项目共2,918套",
+    "North York占2,037套",
+    "含1,816套Condo、302套租赁"
+  ],
+  "image": "/summaries/toronto-council-settlements-dec2026.jpg",
+  "title": "多伦多市议会12月支持五项开发和解，推进2,918套住房",
+  "summary": "UrbanToronto汇总多伦多市议会12月会议：五个上诉至安省土地审裁处的项目获市议会以和解方式支持，合计推进2,918套住房，其中2,037套在North York、Glencairn站附近三栋塔占1,237套；构成包括1,816套Condo、302套租赁及800套用途未定。和解仍须走审裁处程序，不等于已获最终批准或已开工。",
+  "wendyNote": "Yonge走廊和Glencairn一带未来供应清单要更新，但和解到开工、竣工还有多年。附近卖家定价看当前竞争房源；买家比较新盘与二手时，把交付时间和开发风险算进价格。",
+  "url": "https://urbantoronto.ca/news/2026/12/settlements-over-2900-homes-december-2026-city-council.62433"
+},
+{
+  "id": "federal-housing-2026-review-dec18-2026",
+  "date": "2026-12-19",
+  "time": "07:00",
+  "source": "Housing, Infrastructure and Communities Canada · 12月18日官方发布",
+  "firstHand": true,
+  "heat": 78,
+  "tags": [
+    "联邦住房",
+    "开发费",
+    "供应政策"
+  ],
+  "points": [
+    "称2026年支持逾27.8万套",
+    "安省19市获逾$37亿",
+    "开发费拟降30%至100%"
+  ],
+  "image": "/summaries/federal-housing-2026-review-dec18-2026.jpg",
+  "title": "联邦住房年终报告：称2026年支持逾27.8万套，安省19市开发费拟下调",
+  "summary": "联邦住房部12月18日年终报告称，2026年经Build Canada Homes、加拿大住房基础设施基金和加拿大基础设施银行的投资，促成或支持逾278,000套住房——这是「促成或支持」口径，不是已完工套数。报告另称向安省19个市镇提供逾$37亿，相关市镇承诺至少三年把开发费下调30%至100%；住房加速基金社区已发逾334,000张住宅建筑许可。",
+  "wendyNote": "开发费下调若落地，可能改善新项目测算，但各市镇名单、生效时间和适用项目要逐一核对，不能假设某楼盘售价会自动下调。买楼花时向开发商书面确认税费与开发费上限条款。",
+  "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/more-homes-lower-costs-and-stronger-communities-canadas-government-delivers-on-housing-in-2026.html"
+},
+{
+  "id": "midhurst-rental-financing-dec17-2026",
+  "date": "2026-12-19",
+  "time": "07:00",
+  "source": "安省政府经Springwater镇转发 · 12月17日发布",
+  "firstHand": true,
+  "heat": 70,
+  "tags": [
+    "租赁供应",
+    "Building Ontario Fund",
+    "家庭型租赁"
+  ],
+  "points": [
+    "最高$1.79亿建筑融资",
+    "330套家庭型租赁",
+    "租金封顶35年"
+  ],
+  "image": "/summaries/midhurst-rental-financing-dec17-2026.jpg",
+  "title": "安省为Midhurst 330套家庭型租赁提供最高$1.79亿融资，2027年底首批入住",
+  "summary": "安省12月17日宣布，经Building Ontario Fund提供最高$1.79亿融资，在Barrie以北Midhurst与The Rose Corporation建330套家庭型可负担租赁房，约93套两房、237套三房；租金35年内封顶于地区家庭收入中位数的30%。项目10月已开工，预计2027年底首批入住，省府称将使Springwater镇租赁供应增加约42%。",
+  "wendyNote": "这是GTA以外但值得看的模式：省府循环建筑贷款支持大户型租赁。考虑Barrie方向投资或自住的客户，可把2027年底交付记入供应清单；当前出租定价仍按当地已签租约。",
+  "url": "https://www.springwater.ca/news/posts/media-release-ontario-investing-179-million-to-build-affordable-family-sized-rental-homes-in-midhurst/"
+},
+{
+  "id": "isabella-843-rental-notice-dec18-2026",
+  "date": "2026-12-19",
+  "time": "07:00",
+  "source": "City of Toronto规划申请通知 · 12月18日发出",
+  "firstHand": true,
+  "heat": 68,
+  "tags": [
+    "Church-Wellesley",
+    "专用租赁",
+    "规划申请"
+  ],
+  "points": [
+    "拟建75层843套",
+    "含83套租赁替代单位",
+    "申请审理中，未批准"
+  ],
+  "image": "/summaries/isabella-843-rental-notice-dec18-2026.jpg",
+  "title": "55 Isabella拟建75层843套租赁塔：市府12月18日发申请通知，仍在审理",
+  "summary": "多伦多市府12月18日就55 Isabella St.发出规划申请通知（案号26 271234 STE 13 OZ）：拟建75层混合用途楼（250.5米），含843套住宅（包括替代现有83套租赁单位）、92平方米零售和1,064平方米办公。申请处于审理阶段，最终高度与套数以市府决定为准，不是已批准或已开工项目。",
+  "wendyNote": "Church-Wellesley和Yonge走廊房东可把该项目记入长期租赁供应观察，但短期租金仍看同楼竞争与空置。涉及现有租客替代安排的物业，交易前请律师核对租客保护义务。",
+  "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8137"
+},
+{
   "id": "openai-real-estate-agent-workflows-dec2026",
   "date": "2026-12-18",
   "time": "08:42",
