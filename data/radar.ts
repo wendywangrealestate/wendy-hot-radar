@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "scotiabank-three-hikes-2027-dec2026",
+  "date": "2026-12-20",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends · 12月18日报道Scotiabank Economics 12月17日研究",
+  "firstHand": false,
+  "heat": 88,
+  "tags": [
+    "Scotiabank预测",
+    "2027加息",
+    "浮动利率"
+  ],
+  "points": [
+    "料再加息三次至3.5%",
+    "股市跌15%也难扭转路径",
+    "最严重情景约回落至3%"
+  ],
+  "image": "/summaries/scotiabank-three-hikes-2027-dec2026.jpg",
+  "title": "Scotiabank料2027上半年再加息三次至3.5%，股市大跌也难令央行降息",
+  "summary": "Canadian Mortgage Trends 12月18日报道Scotiabank Economics 12月17日研究：其基准预测为2027年上半年再加息三次、隔夜利率升至3.5%，属大行中较鹰派一端。模型显示北美股市持续跌15%，12个月后政策利率也只比基准低约51基点、约在3%附近，不必然低于现时2.75%；若油价同时跌15%，才可能放弃加息甚至减息25基点。这是机构预测与情景模型，不是央行承诺。",
+  "wendyNote": "浮动利率和2027年续贷客户别把预算押在降息上：按现时Prime 4.95%及再升0.75个百分点的情景各算一遍月供。与Desjardins料全年不动、CBRE指市场料1月暂停对照，分歧本身就是要留缓冲的理由。",
+  "url": "https://www.canadianmortgagetrends.com/2026/12/what-would-it-take-for-the-bank-of-canada-to-cut-rates-again/"
+},
+{
+  "id": "ontario-condo-act-dec31-2026",
+  "date": "2026-12-20",
+  "time": "07:00",
+  "source": "Condominium Authority of Ontario · 12月官方公告",
+  "firstHand": true,
+  "heat": 86,
+  "tags": [
+    "Condo Act",
+    "Status Certificate",
+    "楼花披露"
+  ],
+  "points": [
+    "12月31日新规生效",
+    "Status Certificate披露加码",
+    "楼花文件须电子交付"
+  ],
+  "image": "/summaries/ontario-condo-act-dec31-2026.jpg",
+  "title": "安省Condo Act新规12月31日生效：Status Certificate须披露诉讼、电梯停运与预算修订",
+  "summary": "安省Condo管理局（CAO）公布，Condo Act新一轮修订将于2026年12月31日生效：Status Certificate须加入诉讼与判决的财务影响、电梯停运信息及预算修订副本；开发商交接文件须电子交付；新Condo法团首年性能审计时限放宽至12个月且范围扩至法团拥有的不动产。楼花披露文件须电子交付并列明宠物与短租限制、清楚标识重大变更；管理费涨幅低于10%或因税项上涨不再算重大变更。CAO将于2027年1月14日17:00办说明会。",
+  "wendyNote": "年底交割的Condo交易，律师审Status Certificate时可按新口径追问诉讼保险覆盖与电梯停运记录；买楼花的客户留意披露文件电子版与宠物/短租限制，10天冷静期不变。管理费小涨不再触发重大变更权利，签约前把费用表看细。",
+  "url": "https://www.condoauthorityontario.ca/news/additional-condo-act-changes-are-coming-dec-31-join-our-webinar-to-learn-more/"
+},
+{
+  "id": "ontario-hst-rebate-no-extension-dec2026",
+  "date": "2026-12-20",
+  "time": "07:00",
+  "source": "InsidePreCon 12月18日周报，汇总Global News 12月14日访问",
+  "firstHand": false,
+  "heat": 84,
+  "tags": [
+    "HST退税",
+    "新房",
+    "签约期限"
+  ],
+  "points": [
+    "厅长称暂不延期",
+    "最高退税$130,000",
+    "须2027年3月31日前签约"
+  ],
+  "image": "/summaries/ontario-hst-rebate-no-extension-dec2026.jpg",
+  "title": "安省住房厅长：新房HST增强退税暂不延期，2027年3月31日签约期限不变",
+  "summary": "InsidePreCon 12月18日周报汇总：建筑商与工会要求把新房HST增强退税延长至2027年3月31日之后，安省住房厅长Rob Flack 12月14日向Global News表示「现在答案是绝对不」，并称4月以来约16,000套新房已在该计划下售出。退税最高$130,000，适用于2027年3月31日前与开发商签约的合资格自住新房；首次买家另有适用至2031年前签约的独立退税。政府立场日后仍可能改变，现阶段按期限不变规划。",
+  "wendyNote": "考虑新盘的客户把2027年3月31日当硬期限排时间表：先算退税后净价、定金节奏与交割日期，再决定是否赶签约。别为退税买错房——资格、assignment与开工条件逐项请律师核对，二手房不受此期限影响。",
+  "url": "https://insideprecon.ca/gta-pre-construction-news-2026-12-18"
+},
+{
+  "id": "bestrates-mortgage-snapshot-dec19-2026",
+  "date": "2026-12-20",
+  "time": "07:00",
+  "source": "Best Rates · 12月19日报价表",
+  "firstHand": false,
+  "heat": 78,
+  "tags": [
+    "房贷报价",
+    "固定浮动",
+    "周末快照"
+  ],
+  "points": [
+    "受保五年固定4.39%",
+    "受保五年浮动3.85%",
+    "Prime维持4.95%"
+  ],
+  "image": "/summaries/bestrates-mortgage-snapshot-dec19-2026.jpg",
+  "title": "12月19日报价快照：受保五年固定最低4.39%、浮动3.85%，价差0.54个百分点",
+  "summary": "Best Rates 12月19日更新的报价表：受保（首付低于20%）五年固定最低4.39%、三年固定4.44%、五年浮动3.85%，Prime 4.95%；可保类别五年固定4.49%，不可保（150万以上、再融资等）4.74%。以50万贷款25年摊还计，受保固定月供约$2,737、浮动约$2,598，浮动起步每月低$139，但Prime每升25基点月供约多$69。最低报价须核资格，不是人人可得的获批利率。",
+  "wendyNote": "周末看房出价前，先确认自己属受保、可保还是不可保类别，再用对应利率算月供，别拿4.39%套所有客户。固定与浮动只差0.54个百分点，比较时把罚金、锁息期和持有年限一起算。",
+  "url": "https://bestrates.ca/current-rates"
+},
+{
+  "id": "toronto-vacant-home-tax-deadlines-dec2026",
+  "date": "2026-12-20",
+  "time": "07:00",
+  "source": "Dibz 12月18日指南，依据City of Toronto空置税页面",
+  "firstHand": false,
+  "heat": 76,
+  "tags": [
+    "空置税",
+    "多伦多",
+    "申报期限"
+  ],
+  "points": [
+    "2025年税单争议截止12月31日",
+    "2026年申报截止明年4月30日",
+    "空置税率3%评估值"
+  ],
+  "image": "/summaries/toronto-vacant-home-tax-deadlines-dec2026.jpg",
+  "title": "多伦多空置税两个期限：2025年税单争议12月31日截止，2026年申报明年4月30日到期",
+  "summary": "Dibz 12月18日按市府页面整理：多伦多住宅业主每年须申报占用状态，自住也要报；2026年申报截止2027年4月30日，未申报会被视为空置，按评估值3%征税。2025年空置税单的争议（Notice of Complaint）截止2026年12月31日。今年买入的业主注意：卖家未申报留下的欠费由新业主承担，2026年内成交的物业可申请产权转移豁免，买卖双方均有责任确保已申报。",
+  "wendyNote": "今年在多伦多买了房的客户，本周就向卖家索取过往申报副本并请律师查税务账户；若收到2025年税单，12月31日前处理争议。所有416业主把明年4月30日申报加入日历，自住不报同样会被征税。",
+  "url": "https://dibz.ca/blog/toronto-vacant-home-tax-new-owners/"
+},
+{
   "id": "openai-marketing-plugin-dec18-2026",
   "date": "2026-12-19",
   "time": "08:14",
