@@ -20,11 +20,57 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "valery-toronto-leasing-snapshot-dec21-2026",
+  "date": "2026-12-21",
+  "time": "08:20",
+  "source": "Valery · 12月21日MLS汇总；编辑示意图",
+  "firstHand": false,
+  "heat": 84,
+  "tags": [
+    "416租赁",
+    "MLS挂牌快照",
+    "已签租约"
+  ],
+  "title": "Toronto租赁快照：约8,000套挂牌，11月已签租金中位数$2,500",
+  "summary": "Valery 12月21日页面汇总Toronto约8,000套在租房源，在租挂牌时间中位数27天；其11月已签样本成交中位租金为每月$2,500、挂牌时间中位数16天。现行挂牌和已签为不同样本，覆盖多种住宅类型。",
+  "wendyNote": "用同楼或同街近期已签租约核对价格，再与目前在租单位比较面积、车位及优惠。买卖端仍以TRREB同社区近期成交为依据。",
+  "points": [
+    "12月21日平台快照约8,000套",
+    "11月已签中位$2,500/月",
+    "已签16天与在租27天属于不同样本"
+  ],
+  "image": "/summaries/brief-dec21-lease.png",
+  "url": "https://valery.ca/market/toronto/rentals/"
+},
+{
+  "id": "google-december-core-complete-dec18-2026",
+  "date": "2026-12-21",
+  "time": "08:20",
+  "source": "Google Search Status Dashboard · 12月18日状态；Search Central指引；编辑示意图",
+  "firstHand": true,
+  "heat": 72,
+  "tags": [
+    "SEO",
+    "社区网页",
+    "AI辅助分析"
+  ],
+  "title": "Google 12月核心更新已结束，完整一周后查社区页搜索表现",
+  "summary": "Google确认12月核心更新于12月2日开始、12月18日完成。这是此前预告后的实质进展。Search Central建议完成后至少等待一整周，再用Search Console比较更新前后的表现。",
+  "wendyNote": "等完整一周数据入库后，比较416社区页的点击和展示。可用AI将导出的公开搜索词按社区归类，之后回到Search Console核对结果，结合假期流量解释差异。",
+  "points": [
+    "12月2日开始，12月18日完成",
+    "至少等待完整一周数据",
+    "按社区页查看点击与展示"
+  ],
+  "image": "/summaries/brief-dec21-seo.png",
+  "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
+},
+{
   "id": "stress-test-radar-dec2026",
   "date": "2026-12-21",
   "time": "07:00",
-  "source": "Canadian Mortgage Trends 12月20日周报，汇总Bloomberg 12月15日访问",
-  "firstHand": false,
+  "source": "OSFI现行规则；Bloomberg 12月15日采访及CMT 12月20日周报；编辑示意图",
+  "firstHand": true,
   "heat": 86,
   "tags": [
     "压力测试",
@@ -32,22 +78,22 @@ export const radarItems: RadarItem[] = [
     "联邦政策"
   ],
   "points": [
-    "住房部长称已在雷达上",
-    "现行规则尚未改变",
-    "仍按合约利率加2%审核"
+    "政策仍处讨论阶段",
+    "未受保资格按合同利率+2个百分点或5.25%取高",
+    "合资格直接转贷另有安排"
   ],
-  "image": "/summaries/stress-test-radar-dec2026.jpg",
-  "title": "联邦称房贷压力测试「已在雷达上」，但现行资格规则尚未改变",
-  "summary": "Canadian Mortgage Trends 12月20日周报汇总：住房部长Gregor Robertson 12月15日向Bloomberg表示，联邦正考虑改变房贷资格的决定方式，包括压力测试，并已与财政部长商讨；五大银行与开发商此前呼吁放宽。财政部长办公室称目前没有新措施公布。现行规则不变：借款人仍须按合约利率加2个百分点或5.25%、取较高者通过审核。",
-  "wendyNote": "正在预批或出价的客户继续按现行压力测试算最高可贷额，不要把讨论中的放宽当成已获批额度。若日后改为分级缓冲，首次买家与新房买家可能先受惠，届时再请贷款经纪重算。",
-  "url": "https://www.canadianmortgagetrends.com/2026/12/mortgage-stress-test-on-governments-radar-as-banks-builders-seek-easing/"
+  "image": "/summaries/brief-dec21-stress.png",
+  "title": "联邦考虑房贷资格规则，现行未受保按揭压力测试保持不变",
+  "summary": "住房部长12月15日接受Bloomberg采访表示正在考虑房贷资格规则；CMT 12月20日周报重提此事。截至12月21日，OSFI列出的联邦监管机构未受保贷款最低审查利率仍为合同利率加2个百分点与5.25%取较高者。符合条件的未受保续约直接转贷适用独立安排，按OSFI条件核对。",
+  "wendyNote": "安排出价前，请贷款顾问以现行规则书面核准额度；续约转贷则单独确认是否满足直接转贷条件。",
+  "url": "https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages"
 },
 {
   "id": "week-ahead-nhpi-boc-deliberations-dec2026",
   "date": "2026-12-21",
   "time": "07:00",
-  "source": "Canadian Mortgage Trends · 12月20日Mortgage Digest",
-  "firstHand": false,
+  "source": "Statistics Canada发布日历和Bank of Canada 12月23日公告；编辑示意图",
+  "firstHand": true,
   "heat": 80,
   "tags": [
     "本周数据",
@@ -55,21 +101,21 @@ export const radarItems: RadarItem[] = [
     "央行纪要"
   ],
   "points": [
-    "周二公布11月新房价格指数",
-    "周三公布央行议息纪要",
-    "同日还有加拿大GDP"
+    "12月22日：11月新房价格指数",
+    "12月23日：10月GDP",
+    "12月23日13:30：央行12月9日决定纪要"
   ],
-  "image": "/summaries/week-ahead-nhpi-boc-deliberations-dec2026.jpg",
-  "title": "本周看点：周二新房价格指数、周三央行12月9日加息纪要与GDP",
-  "summary": "Canadian Mortgage Trends 12月20日周报列出圣诞周日程：12月22日周二，统计局公布11月新房价格指数（NHPI），看新房价格在二手市场转弱下是否守住；12月23日周三，加拿大央行公布12月9日加息25基点至2.75%的议息纪要，同日还有加拿大GDP数据。两项都会影响2027年利率预期，央行下一次议息为2027年1月27日。",
-  "wendyNote": "本周谈价的客户可把周三纪要当分水岭：若纪要偏鹰，浮动与续贷预算再留缓冲；若强调通胀回落至2.4%，固定报价可能企稳。新房买家周二看NHPI，再与开发商报价和HST退税后净价对照。",
-  "url": "https://www.canadianmortgagetrends.com/2026/12/mortgage-digest-home-sales-stumble-fixed-rates-edge-higher/"
+  "image": "/summaries/brief-dec21-week.png",
+  "title": "本周观察：12月22日新房价格指数，23日GDP和央行纪要",
+  "summary": "统计局排定12月22日公布11月新房价格指数，23日公布10月按行业GDP。加拿大央行将于23日多伦多时间13:30发布12月9日决策的审议摘要。12月9日决定的隔夜政策目标为2.75%，下一次议息定于2027年1月27日。",
+  "wendyNote": "有近期交割或续贷时，先记录贷款机构书面报价与有效期，数据发布后只按实际报价重新计算月供。",
+  "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/"
 },
 {
   "id": "sheppard-500-rental-conversion-dec2026",
   "date": "2026-12-21",
   "time": "07:00",
-  "source": "UrbanToronto · 12月16日报道，市府申请记录",
+  "source": "UrbanToronto · 12月16日；Valery项目资料；编辑示意图",
   "firstHand": false,
   "heat": 78,
   "tags": [
@@ -78,21 +124,21 @@ export const radarItems: RadarItem[] = [
     "Bayview站"
   ],
   "points": [
-    "1,072套Condo改1,031套租赁",
-    "两塔升至38与45层",
-    "一期511套已交Site Plan"
+    "500 Sheppard Ave. E.，Bayview站旁",
+    "修订方案拟提供1,031套租赁住宅",
+    "一期场地规划仍在审理"
   ],
-  "image": "/summaries/sheppard-500-rental-conversion-dec2026.jpg",
-  "title": "Bayview站旁500 Sheppard E改方案：1,072套Condo转为1,031套专用租赁",
-  "summary": "UrbanToronto 12月16日报道：North York Bayview站旁500 Sheppard Avenue East长年规划的双塔由Condo改为专用租赁，楼高由37与41层增至38与45层，总套数由1,072套微降至1,031套（511+520），户型含134套Studio、608套一房、206套两房与83套三房。Goldberg Group已代开发商向市府提交一期Site Plan申请，二期随后。这是申请阶段，尚未开工。",
-  "wendyNote": "Willowdale一带未来租赁供应再添千套，投资Condo出租的客户要把同区新租赁楼的竞争算进空置与租金假设；自住买家则少了一个地铁站旁新盘选择，二手Condo议价仍看具体楼盘库存。",
+  "image": "/summaries/brief-dec21-bayview.png",
+  "title": "Bayview站旁500 Sheppard E修订方案拟提供1,031套专用租赁住宅",
+  "summary": "UrbanToronto于12月16日报道，500 Sheppard Avenue East修订方案由前版1,072套Condo改为两栋38层和45层楼、共1,031套专用租赁住宅。一期场地规划申请仍在审理，二期另有后续。拟议数量用于观察远期供应。",
+  "wendyNote": "服务Willowdale或Bayview投资客户时，把它列入周边规划观察表，并用同楼近期已签租约确定当前租金。",
   "url": "https://urbantoronto.ca/news/2026/12/proposed-towers-bayview-station-add-height-go-rental.62413"
 },
 {
   "id": "statcan-mortgage-debt-oct2026-dec2026",
   "date": "2026-12-21",
   "time": "07:00",
-  "source": "Statistics Canada 12月18日发布，Mortgage Directory 12月20日整理",
+  "source": "Statistics Canada · 12月18日信贷发布；Mortgage Directory 12月20日整理",
   "firstHand": false,
   "heat": 74,
   "tags": [
@@ -107,8 +153,8 @@ export const radarItems: RadarItem[] = [
   ],
   "image": "/summaries/statcan-mortgage-debt-oct2026-dec2026.jpg",
   "title": "统计局：10月住宅房贷余额升至$2.484万亿，单月增$99亿为一年来最大",
-  "summary": "统计局12月18日公布10月月度信贷数据：加拿大家庭住宅房贷余额约$2.484万亿，单月增加$99亿（+0.4%）、同比增3.8%，为一年来最大单月增幅；房屋净值信贷额度（HELOC）余额约$1,854亿。数据为季调后存量，今次同时修订2020年1月至2026年9月序列，11月数据将于2027年1月19日公布。",
-  "wendyNote": "房价回落但房贷存量仍在涨，续贷客户的本金下降速度可能慢于预期。做换房或再融资测算时，把HELOC余额与房贷合并看总杠杆，再谈新房预算，别只看房贷一笔。",
+  "summary": "统计局12月18日发布10月月度信贷数据并修订2020年1月至2026年9月序列。Mortgage Directory按其季调数据表计算，10月底加拿大家庭住宅按揭余额约2.484万亿加元，较9月增加约99亿加元、同比增3.8%。统计局排定2027年1月19日发布11月数据。",
+  "wendyNote": "全国按揭余额用来观察信贷背景。为具体客户估算购买力时，按实际融资和收入审核。",
   "url": "https://mortgagedirectory.ca/industry-news/household-credit-mortgage-debt-october-2026/"
 },
 {
@@ -124,14 +170,14 @@ export const radarItems: RadarItem[] = [
     "预批"
   ],
   "points": [
-    "暂停大部分房贷业务",
-    "称会履行现有承诺",
-    "经纪可把档案转其他机构"
+    "12月18日报道暂停大部分业务",
+    "CEO表示仍有Alt-A业务",
+    "已有承诺请逐笔书面确认"
   ],
   "image": "/summaries/highclere-lending-suspension-dec2026.jpg",
-  "title": "Alt-A贷款机构Highclere暂停大部分业务，称会履行现有承诺、档案可转走",
-  "summary": "Canadian Mortgage Trends 12月18日援引Mortgage Logic News：单线贷款机构Highclere Capital因流动性挑战暂停大部分房贷业务，正探讨被收购或增资，部分员工被裁并保留召回权。公司称仍在做Alt-A房贷、预期履行现有承诺，经纪也可选择把档案转到其他贷款机构；该机构今年已放贷约$7亿、经纪网络约7,200人。",
-  "wendyNote": "用Alt-A或非传统收入证明的客户，本周请贷款经纪确认预批机构与档案状态，交割前留好备用贷款方案。卖家审offer时，对这类融资条件的买家可要求更明确的贷款确认文件。",
+  "title": "Highclere据报暂停大部分放贷，已有档案宜书面核实",
+  "summary": "Canadian Mortgage Trends于12月18日援引Mortgage Logic News称，贷款机构Highclere Capital暂停大部分业务，并探讨增资或收购。公司CEO表示仍有Alt-A业务，预计履行现有承诺；报告亦称经纪可选择转走档案。每份承诺的资金落实情况须向贷款经纪或机构核对。",
+  "wendyNote": "若客户有Highclere档案，本周请贷款经纪书面确认资金和交割日期，并评估可行备选。",
   "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/18/highclere-capital-suspends-most-lending-operations/"
 },
 {
