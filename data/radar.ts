@@ -20,6 +20,75 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "valery-gta-leasing-dec22-2026",
+  "date": "2026-12-22",
+  "time": "08:35",
+  "source": "Valery · 12月22日GTA租赁快照与多伦多公寓MLS汇总；编辑示意图",
+  "firstHand": false,
+  "tags": [
+    "416 Condo",
+    "GTA租赁",
+    "MLS快照"
+  ],
+  "heat": 82,
+  "points": [
+    "GTA约14,900套在租，约两成曾降要价",
+    "11月GTA已签租约数同比约少3%",
+    "416在售Condo要价中位约$565,000"
+  ],
+  "image": "/summaries/brief-dec22-market.png",
+  "title": "GTA约14,900套在租，约两成挂牌曾降要价",
+  "summary": "Valery的12月22日MLS快照显示GTA约14,900套住宅挂牌出租，约两成当前要价低于初次挂牌价；平台统计11月已签租约数较去年同期约少3%。同日其416公寓在售样本的要价中位约$565,000。各指标来自不同样本，汇总数字会随挂牌刷新。",
+  "wendyNote": "给兼顾出租和出售的Condo业主各做一组同楼近期已签租约和已售成交，用当前竞争挂牌决定测试价格。",
+  "url": "https://valery.ca/market/gta/rentals/"
+},
+{
+  "id": "statcan-nhpi-nov2026-release-dec22",
+  "date": "2026-12-22",
+  "time": "08:35",
+  "source": "Statistics Canada · 12月22日《The Daily》；安省2026秋季经济报告；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "新房价格指数",
+    "HST",
+    "安省新房"
+  ],
+  "heat": 77,
+  "points": [
+    "统计局确认发布11月新房价格指数",
+    "指数剔除销售税，覆盖独立屋、半独立屋和联排",
+    "现行安省临时优惠通常适用至2027年3月31日签约"
+  ],
+  "image": "/summaries/brief-dec22-housing.png",
+  "title": "统计局发布11月新房价格指数，安省买家仍须单独核算HST优惠",
+  "summary": "加拿大统计局12月22日《The Daily》确认发布11月新房价格指数，覆盖独立屋、半独立屋和联排，价格口径剔除销售税。安省现行临时HST优惠一般适用于2026年4月1日至2027年3月31日与建商签署合资格购房协议，须另外核对资格。",
+  "wendyNote": "比较同片区新低层项目时，请建商把含税价、各项可用退税和预计交割净价分开列在报价中。",
+  "url": "https://www.statcan.gc.ca/en/bcp/pdf/daily.pdf#page=16"
+},
+{
+  "id": "google-ask-advisor-trends-dec21-2026",
+  "date": "2026-12-22",
+  "time": "08:35",
+  "source": "Google · 12月21日产品公告与Analytics帮助中心；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "GA4",
+    "Google Trends",
+    "AI"
+  ],
+  "heat": 73,
+  "points": [
+    "Ask Advisor加入Google Trends搜索兴趣",
+    "英文Analytics媒体资源Beta",
+    "可对照站内流量与市场关注度"
+  ],
+  "image": "/summaries/brief-dec22-analytics.png",
+  "title": "Google Analytics 的 AI 助手加入 Google Trends",
+  "summary": "Google于12月21日宣布，Analytics的Ask Advisor可在对话中加入Google Trends搜索兴趣，帮助比较站内流量和市场搜索热度。功能面向英文媒体资源的Beta测试；单靠同期变化无法确定流量增减原因。",
+  "wendyNote": "从一个416社区页开始，对照过去30天自然流量与多伦多相关关键词的搜索趋势，再到Search Console核对页面点击与展示。",
+  "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/"
+},
+{
   "id": "bild-newhome-nov2026-dec22-2026",
   "date": "2026-12-22",
   "time": "07:00",
