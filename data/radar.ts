@@ -20,6 +20,98 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "bild-newhome-nov2026-dec22-2026",
+  "date": "2026-12-22",
+  "time": "07:00",
+  "source": "BILD · 12月22日官方发布（Altus Group数据）",
+  "firstHand": true,
+  "heat": 90,
+  "tags": [
+    "GTA新房",
+    "BILD",
+    "HST退税"
+  ],
+  "points": [
+    "11月新房售1,313套，低于十年均值48%",
+    "低层1,104套，高于十年均值50%",
+    "高层仅209套，库存约43个月"
+  ],
+  "image": "/summaries/bild-newhome-nov2026-dec22-2026.jpg",
+  "title": "BILD：11月GTA新房售1,313套，低层靠HST退税撑场、高层仅209套",
+  "summary": "BILD 12月22日公布Altus Group数据：11月GTA新房共售1,313套，较去年11月大增，但仍比十年均值2,535套低48%。低层售1,104套、高于十年均值50%；高层（含叠拼）仅209套、同比约持平、低于十年均值88%。剩余库存19,652套，低层约11个月、高层约43个月；高层基准价$1,052,206同比升2.9%，低层$1,229,472同比跌13%，均为未扣HST退税价。",
+  "wendyNote": "买新低层要把退税资格、签约期限和净价一起算，退税撑起的销量不等于价格见底。高层库存43个月，楼花买家议价空间仍大，优先看竣工未售和开发商让利。",
+  "url": "https://www.globenewswire.com/news-release/2026/12/22/3425807/0/en/hst-rebate-continues-to-support-low-rise-sales-in-gta-adjustments-required-to-extend-similar-benefits-to-high-rise.html"
+},
+{
+  "id": "gta-power-of-sale-surge-nov2026-dec22-2026",
+  "date": "2026-12-22",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends · 12月21日，引Edge Realty Analytics",
+  "firstHand": false,
+  "heat": 86,
+  "tags": [
+    "法拍挂牌",
+    "GTA",
+    "融资压力"
+  ],
+  "points": [
+    "11月在售法拍挂牌同比升72.2%",
+    "同期整体库存同比跌逾7%",
+    "含HELOC负资产按揭近26.7万宗"
+  ],
+  "image": "/summaries/gta-power-of-sale-surge-nov2026-dec22-2026.jpg",
+  "title": "GTA及周边11月在售法拍挂牌同比升72.2%，整体库存却跌逾7%",
+  "summary": "Canadian Mortgage Trends 12月21日引Edge Realty Analytics：11月GTA及安省周边多个市场的在售power-of-sale挂牌同比升72.2%，同期整体库存跌逾7%。Edge创办人Ben Rabidoux预计强制出售增加会为2027年价格带来额外下行压力。报道另引Equifax数据，计入HELOC后加拿大近26.7万宗按揭处于负资产。",
+  "wendyNote": "法拍挂牌增速快但基数未公布，不能直接读成抛售潮。看中个别法拍房源，先让律师核附表、产权和交割条件，再核贷款与维修预算后报价。",
+  "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/21/distressed-listings-surge-more-than-70-in-toronto-and-vancouver/"
+},
+{
+  "id": "td-securities-no-more-hikes-2027-dec22-2026",
+  "date": "2026-12-22",
+  "time": "07:00",
+  "source": "TD Securities · 12月21日研究（FXStreet刊载）",
+  "firstHand": true,
+  "heat": 85,
+  "tags": [
+    "TD预测",
+    "2027利率",
+    "浮动利率"
+  ],
+  "points": [
+    "TD称2027年再加息理据不足",
+    "2.75%为中性区间中点",
+    "风险仍偏向再加息，非降息"
+  ],
+  "image": "/summaries/td-securities-no-more-hikes-2027-dec22-2026.jpg",
+  "title": "TD Securities：2027年再加息理据不足，与Scotiabank三次加息预测分歧",
+  "summary": "TD Securities经济师Robert Both与Emma Lawrence 12月21日表示，通胀压力缓和、经济过剩产能持续，看不到加拿大央行2027年继续紧缩的充分理据；12月加息后2.75%已回到中性区间中点。即使2027年GDP平均增长1.8%，过剩产能料延续至2028年。TD同时提醒风险仍偏向再加息，尤其4月中性利率或上调。这与Scotiabank 12月17日以2027年约3.5%为基准情景明显分歧。",
+  "wendyNote": "两家大行预测相反，浮动借款人别按任何一家下注：按现行Prime 4.95%算月供，再压力测试多加25至75基点。固定与浮动的取舍看合同条款和提前还款计划。",
+  "url": "https://www.fxstreet.com/news/canadian-dollar-excess-supply-limits-boc-hike-prospects-td-securities-202612210830"
+},
+{
+  "id": "toronto-condo-snapshot-dec21-2026",
+  "date": "2026-12-22",
+  "time": "07:00",
+  "source": "Alloway Property Group · 12月21日TRREB IDX挂牌分析",
+  "firstHand": false,
+  "heat": 80,
+  "tags": [
+    "Toronto Condo",
+    "挂牌快照",
+    "中位要价"
+  ],
+  "points": [
+    "在售Condo 2,589套，中位要价$566,000",
+    "一房中位要价$499,000，两房$669,000",
+    "全市22%在售房源曾改价"
+  ],
+  "image": "/summaries/toronto-condo-snapshot-dec21-2026.jpg",
+  "title": "多伦多Condo周快照：2,589套在售中位要价$566,000，一房$499,000",
+  "summary": "Alloway Property Group 12月21日分析TRREB IDX在售挂牌：多伦多市2,589套Condo公寓中位要价$566,000，略低于一周前2,585套的$569,000；studio及一房1,155套中位要价$499,000，两房1,174套为$669,000。过去7天全市各房型仅394套新挂牌，约为近期周均的78%，5,582套在售中有1,245套（22%）曾改价。要价不等于成交价，TRREB 11月市内Condo成交中位数为$538,000。",
+  "wendyNote": "预算按房型和社区中位数定，别用全市平均价。假期新挂牌少、改价房源多，买家可重点谈挂牌久又改过价的单位；卖家定价贴近同楼成交。",
+  "url": "https://allowayproperty.com/average-toronto-condo-price/"
+},
+{
   "id": "valery-toronto-leasing-snapshot-dec21-2026",
   "date": "2026-12-21",
   "time": "08:20",
