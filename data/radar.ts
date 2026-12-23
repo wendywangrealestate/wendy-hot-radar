@@ -20,6 +20,144 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "statcan-nhpi-nov2026-toronto-dec23-2026",
+  "date": "2026-12-23",
+  "time": "07:00",
+  "source": "Statistics Canada · 12月22日《The Daily》11月新房价格指数",
+  "firstHand": true,
+  "heat": 88,
+  "tags": [
+    "新房价格",
+    "NHPI",
+    "Toronto"
+  ],
+  "points": [
+    "Toronto指数103.9月跌0.8%",
+    "同比跌5.0%房屋部分100.2",
+    "全国连跌9个月至119.7"
+  ],
+  "image": "/summaries/statcan-nhpi-nov2026-toronto-dec23-2026.jpg",
+  "title": "统计局：Toronto新房价格11月跌0.8%，同比跌5.0%近2016年水平",
+  "summary": "统计局12月22日公布11月新房价格指数（NHPI）：Toronto指数跌0.8%至103.9（2016年12月=100），同比跌5.0%；房屋部分100.2、同比跌5.8%，几乎回到2016年底水平，土地部分111.1、同比跌3.6%。安省跌0.4%至116.3、同比跌3.2%为各省最深；全国跌0.2%至119.7，连跌9个月、同比跌2.0%。指数只覆盖新建独立屋、半独立与排屋的合同价，不含HST与Condo公寓。",
+  "wendyNote": "买新低层可把指数当谈判背景，再与HST退税资格叠加算净价，别只看标价。二手卖家不要把新房指数直接套到自己房子，仍以同社区成交为准。",
+  "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261222/dq261222d-eng.htm"
+},
+{
+  "id": "cibc-boc-weak-data-dec22-2026",
+  "date": "2026-12-23",
+  "time": "07:00",
+  "source": "Canadian Mortgage Professional · 12月22日，引CIBC Capital Markets",
+  "firstHand": false,
+  "heat": 84,
+  "tags": [
+    "CIBC",
+    "央行利率",
+    "房贷"
+  ],
+  "points": [
+    "CIBC：加息前数据为2003年来最弱档",
+    "五年固定4.39%浮动3.90%",
+    "2027续约月供最高或升19.2%"
+  ],
+  "image": "/summaries/cibc-boc-weak-data-dec22-2026.jpg",
+  "title": "CIBC：央行在2003年来最弱数据背景下加息，1月27日看数据定方向",
+  "summary": "CMP 12月22日引CIBC Capital Markets《Three Weeks Ahead》：按Citi数据意外指数排名，12月9日加息至2.75%之前的数据相对预期之弱，为2003年以来历次加息前最弱一档，CIBC主张1月27日决定应由新数据而非预设叙事主导。Prime为4.95%，Ratehub最低五年固定4.39%、浮动3.90%；12月加息令$629,658样本房贷月供约多$84，部分2027年续约固定借款人月供或升最高19.2%。CIBC与TD料按兵不动，RBC料2027上半年再加50基点。",
+  "wendyNote": "浮动借款人别按任何一家预测下注，按现行Prime算月供再压力测试多加25至75基点。2027年续约的现在就向多家询价，别等到期才发现月供跳升。",
+  "url": "https://www.mpamag.com/ca/news/general/cibc-note-says-bank-of-canada-hiked-into-weak-data/601810"
+},
+{
+  "id": "toronto-condo-moi-nov2026-dec23-2026",
+  "date": "2026-12-23",
+  "time": "07:00",
+  "source": "Michael Ouzas团队 · 12月22日晚，TRREB 11月数据及MLS成交拆分",
+  "firstHand": false,
+  "heat": 80,
+  "tags": [
+    "Toronto Condo",
+    "库存月数",
+    "车位"
+  ],
+  "points": [
+    "库存6.2个月10月5.5个月",
+    "两房带车位均价约$747,000",
+    "无车位两房库存10.1个月"
+  ],
+  "image": "/summaries/toronto-condo-moi-nov2026-dec23-2026.jpg",
+  "title": "Toronto Condo库存升至6.2个月，两房带车位与无车位均价差约$174,000",
+  "summary": "Michael Ouzas团队12月22日晚拆分TRREB 11月数据：多伦多市Condo成交780套同比跌11.0%，均价$650,092跌7.4%、中位数$538,000跌7.2%，在售4,829套跌9.6%，平均38天、以要价96%成交；库存由10月5.5个月升至6.2个月。两房带车位207套均价约$747,000、库存6.0个月，无车位21套均价约$573,000、库存10.1个月，差约$174,000（非同户型对照）。Yonge以西市中心库存5.8个月、均价$741,963较10月回升，以东7.7个月。",
+  "wendyNote": "无车位大户型和一房选择最多、议价空间大；带车位好户型别指望等出大折扣。卖家按同楼带车位与无车位成交分别定价，别用全市均价。",
+  "url": "https://michaelouzas.com/toronto-condo-market-november-2026/"
+},
+{
+  "id": "zumper-toronto-rent-dec23-2026",
+  "date": "2026-12-23",
+  "time": "07:00",
+  "source": "Zumper · 12月23日更新的30天滚动挂牌样本",
+  "firstHand": false,
+  "heat": 72,
+  "tags": [
+    "Toronto租金",
+    "Zumper",
+    "要价样本"
+  ],
+  "points": [
+    "中位租金$2,355同比跌1.7%",
+    "一房$2,057，两房$2,700",
+    "平台在租挂牌2,094套"
+  ],
+  "image": "/summaries/zumper-toronto-rent-dec23-2026.jpg",
+  "title": "Zumper滚动样本：Toronto中位要价租金$2,355/月，同比跌1.7%",
+  "summary": "Zumper 12月23日更新的30天滚动样本：Toronto中位要价租金$2,355/月，同比跌1.7%（少$40）、环比持平，接近2026年4月低位$2,329；一房中位$2,057、两房$2,700、三房$3,500，平台在租挂牌2,094套，全国中位$1,900。这是平台要价样本、非已签租约，与Rentals.ca 11月公寓及Condo平均要价$2,568口径不同，不能混用。",
+  "wendyNote": "租客按房型和社区用要价样本谈判，房东定价对照同楼已签租约。假期挂牌样本波动大，单日数字只作方向参考。",
+  "url": "https://www.zumper.com/rent-research/toronto-on"
+},
+{
+  "id": "brownlow-58-rental-switch-dec2026",
+  "date": "2026-12-23",
+  "time": "07:00",
+  "source": "UrbanToronto · 12月21日报道",
+  "firstHand": false,
+  "heat": 76,
+  "tags": [
+    "Midtown",
+    "转租赁",
+    "开发项目"
+  ],
+  "points": [
+    "60层Condo改37层租赁",
+    "单位718套减至224套",
+    "两三房占市场租金单位75%"
+  ],
+  "image": "/summaries/brownlow-58-rental-switch-dec2026.jpg",
+  "title": "Midtown 58 Brownlow由60层Condo改37层租赁，单位718套减至224套",
+  "summary": "UrbanToronto报道：Eglinton Ave. E.与Mount Pleasant Rd.附近58 Brownlow Ave.（Benvenuto Group）已提交修订的场地规划申请，把原获批60层Condo塔改为37层专用租赁楼，单位由718套减至224套且明显放大户型——studio由56套减至3套、一房由438套减至53套，两房及三房占市场租金单位75%。住宅总建筑面积由47,750平方米降至25,067平方米。申请尚待市府审理，未获批、未开工。",
+  "wendyNote": "楼花供应继续转租赁是明确信号，未来大户型租赁竞争加剧。周边二手小户型卖家别指望新盘托价，定价贴同楼成交。",
+  "url": "https://urbantoronto.ca/news/2026/12/58-brownlow-loses-23-storeys-plan-switch-rentals.62440"
+},
+{
+  "id": "bathurst-1677-14storey-dec2026",
+  "date": "2026-12-23",
+  "time": "07:00",
+  "source": "UrbanToronto · 12月22日报道",
+  "firstHand": false,
+  "heat": 74,
+  "tags": [
+    "Forest Hill",
+    "Avenues政策",
+    "规划申请"
+  ],
+  "points": [
+    "4层旧方案改14层182套",
+    "169套市场加13套租赁置换",
+    "容积率2.20升至6.65"
+  ],
+  "image": "/summaries/bathurst-1677-14storey-dec2026.jpg",
+  "title": "Forest Hill Bathurst街4层旧方案改14层182套，借Avenues政策放大",
+  "summary": "UrbanToronto 12月22日报道：1677-1679 Bathurst St.（Trez Capital，Forest Hill站以南）新团队提交官方规划及分区修订申请，以14层182套取代十年前获批的4层方案，其中169套为产权类型未定的市场单位、13套租赁置换单位；容积率由2.20升至6.65。申请援引2025年3月生效的修订版Avenues政策，允许在高阶公交站500至800米内的Avenue地块考虑超出中层指引的高度。申请审理中，未获批。",
+  "wendyNote": "公交站周边Avenue地块价值正在重估，但申请未批、未建。买周边物业别为规划溢价付全价，先核申请状态与同街成交。",
+  "url": "https://urbantoronto.ca/news/2026/12/four-storey-plan-grows-14-storeys-bathurst-forest-hill.62448"
+},
+{
   "id": "valery-gta-leasing-dec22-2026",
   "date": "2026-12-22",
   "time": "08:35",
