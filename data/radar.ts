@@ -20,6 +20,52 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "statcan-gdp-oct2026-dec23-2026",
+  "date": "2026-12-23",
+  "time": "08:35",
+  "source": "Statistics Canada · 12月23日GDP发布；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "GDP",
+    "央行观察",
+    "贷款预算"
+  ],
+  "heat": 91,
+  "points": [
+    "10月实际GDP环比增长0.2%",
+    "11月初值下降0.1%，可能修订",
+    "住宅建筑10月下降1.3%"
+  ],
+  "image": "/summaries/brief-dec23-gdp.png",
+  "title": "加拿大10月GDP增长0.2%，11月初值下降0.1%",
+  "summary": "统计局12月23日08:30公布，10月实际GDP环比增长0.2%，商品生产增长1.2%，服务业下降0.2%；住宅建筑下降1.3%。11月初值为下降0.1%，受节前较短编制时间影响，可能出现较大修订，正式数据定于2027年1月29日发布。",
+  "wendyNote": "续贷或近期交割客户仍按贷款机构有效书面报价算月供。今天13:30央行将发布12月9日决定的审议摘要，可作为下一次议息的观察材料。",
+  "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm"
+},
+{
+  "id": "ai-meeting-followups-referrals-dec23-2026",
+  "date": "2026-12-23",
+  "time": "08:35",
+  "source": "OpenAI · 12月22日发布说明；REM 12月23日Proptech Collective原创访谈；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "AI工作流",
+    "会议跟进",
+    "网站归因"
+  ],
+  "heat": 73,
+  "points": [
+    "OpenAI为合资格Business和Enterprise推出会议转录",
+    "所有参会人同意后使用，笔记存到Space",
+    "REM访谈强调AI节省运营时间、网站访问可来自转介绍"
+  ],
+  "image": "/summaries/brief-dec23-ai.png",
+  "title": "AI会议跟进工具更新，地产团队把重点放在行动清单和客户关系",
+  "summary": "OpenAI 12月22日宣布，合资格Business和Enterprise用户的macOS桌面端逐步获得经全体参会人同意后转录会议、生成笔记与行动清单的功能，Enterprise还需管理员启用。REM 12月23日刊载的行业访谈则强调运营节省时间及信任关系，Ownright受访者指出部分搜索获客实际来自经纪推荐。",
+  "wendyNote": "先用已有AI工具整理一份会议后的负责人和期限清单，再逐项核对；网站线索同时记录客户如何得知你，帮助判断搜索与转介绍的贡献。Plus账户需另核对新会议功能资格。",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+},
+{
   "id": "statcan-nhpi-nov2026-toronto-dec23-2026",
   "date": "2026-12-23",
   "time": "07:00",
@@ -86,13 +132,13 @@ export const radarItems: RadarItem[] = [
   "title": "Toronto Condo库存升至6.2个月，两房带车位与无车位均价差约$174,000",
   "summary": "Michael Ouzas团队12月22日晚拆分TRREB 11月数据：多伦多市Condo成交780套同比跌11.0%，均价$650,092跌7.4%、中位数$538,000跌7.2%，在售4,829套跌9.6%，平均38天、以要价96%成交；库存由10月5.5个月升至6.2个月。两房带车位207套均价约$747,000、库存6.0个月，无车位21套均价约$573,000、库存10.1个月，差约$174,000（非同户型对照）。Yonge以西市中心库存5.8个月、均价$741,963较10月回升，以东7.7个月。",
   "wendyNote": "无车位大户型和一房选择最多、议价空间大；带车位好户型别指望等出大折扣。卖家按同楼带车位与无车位成交分别定价，别用全市均价。",
-  "url": "https://michaelouzas.com/toronto-condo-market-november-2026/"
+  "url": "https://michaelouzas.com/toronto-condo-stats/"
 },
 {
   "id": "zumper-toronto-rent-dec23-2026",
   "date": "2026-12-23",
   "time": "07:00",
-  "source": "Zumper · 12月23日更新的30天滚动挂牌样本",
+  "source": "Zumper · 12月22日页面更新时间；30天滚动挂牌样本",
   "firstHand": false,
   "heat": 72,
   "tags": [
@@ -107,7 +153,7 @@ export const radarItems: RadarItem[] = [
   ],
   "image": "/summaries/zumper-toronto-rent-dec23-2026.jpg",
   "title": "Zumper滚动样本：Toronto中位要价租金$2,355/月，同比跌1.7%",
-  "summary": "Zumper 12月23日更新的30天滚动样本：Toronto中位要价租金$2,355/月，同比跌1.7%（少$40）、环比持平，接近2026年4月低位$2,329；一房中位$2,057、两房$2,700、三房$3,500，平台在租挂牌2,094套，全国中位$1,900。这是平台要价样本、非已签租约，与Rentals.ca 11月公寓及Condo平均要价$2,568口径不同，不能混用。",
+  "summary": "Zumper页面标注12月22日更新的30天滚动样本：Toronto中位要价租金$2,355/月，同比跌1.7%（少$40）、环比持平，接近2026年4月低位$2,329；一房中位$2,057、两房$2,700、三房$3,500，平台在租挂牌2,094套，全国中位$1,900。这是平台要价样本、非已签租约，与Rentals.ca 11月公寓及Condo平均要价$2,568口径不同，不能混用。",
   "wendyNote": "租客按房型和社区用要价样本谈判，房东定价对照同楼已签租约。假期挂牌样本波动大，单日数字只作方向参考。",
   "url": "https://www.zumper.com/rent-research/toronto-on"
 },
