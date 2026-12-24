@@ -20,6 +20,142 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "boc-deliberations-dec9-dec23-2026",
+  "date": "2026-12-24",
+  "time": "07:00",
+  "source": "Bank of Canada · 12月23日审议摘要（官方）",
+  "firstHand": true,
+  "heat": 90,
+  "tags": [
+    "央行纪要",
+    "政策利率",
+    "房贷"
+  ],
+  "points": [
+    "明确共识加息至2.75%",
+    "2.75%为中性区间中点",
+    "住房活动仍低迷有局部压力"
+  ],
+  "image": "/summaries/boc-deliberations-dec9-dec23-2026.jpg",
+  "title": "央行纪要：12月加息是明确共识，2.75%定位中性、后续看数据",
+  "summary": "加拿大央行12月23日发布12月9日决定审议摘要：管委会曾讨论维持2.5%等两份CPI等数据，最终明确共识加息至2.75%，称其为中性区间中点。理由是前三季平均增长2.4%高于潜在水平、闲置产能大部被吸收，且生产者与进口成本压力仍高；纪要同时指整体住房活动仍低迷、部分市场有局部压力。央行称后续路径由新数据决定，下次议息2027年1月27日。",
+  "wendyNote": "纪要不支持把1月暂停当承诺。浮动和续约客户按Prime 4.95%算现月供，再测算再加25基点的版本，锁息期限写进报价。",
+  "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/"
+},
+{
+  "id": "gdp-oct2026-boc-hold-case-dec23-2026",
+  "date": "2026-12-24",
+  "time": "07:00",
+  "source": "Canadian Mortgage Professional · 12月23日，引统计局GDP及RBC/CIBC/TD",
+  "firstHand": false,
+  "heat": 86,
+  "tags": [
+    "GDP",
+    "1月议息",
+    "利率预期"
+  ],
+  "points": [
+    "10月GDP增0.2%",
+    "11月初估跌0.1%",
+    "RBC/CIBC/TD料1月按兵不动"
+  ],
+  "image": "/summaries/gdp-oct2026-boc-hold-case-dec23-2026.jpg",
+  "title": "10月GDP增0.2%、11月初估跌0.1%，三家银行料央行1月按兵不动",
+  "summary": "统计局12月23日公布10月实际GDP环比增0.2%（9月跌0.3%），商品生产行业增1.2%、服务业跌0.2%，11月初估跌0.1%。CMP同日引RBC、CIBC与TD经济师：四季度增长低于央行与银行预测，强化1月27日维持2.75%的理据；CIBC更料2027年全年不动（无油价新冲击前提）。均为机构预测，不是央行承诺。",
+  "wendyNote": "数据偏软对浮动借款人是缓冲，但Scotiabank此前料2027年加至3.5%，分歧未消。出价和续约仍按两种利率情景测算，别只押暂停。",
+  "url": "https://www.mpamag.com/ca/mortgage-industry/market-updates/case-for-a-prolonged-boc-hold-strengthens-after-latest-gdp-data/601907"
+},
+{
+  "id": "rbc-affordability-q3-toronto-dec23-2026",
+  "date": "2026-12-24",
+  "time": "07:00",
+  "source": "Canadian Mortgage Professional · 12月23日，引RBC Economics 12月21日报告",
+  "firstHand": false,
+  "heat": 84,
+  "tags": [
+    "负担能力",
+    "RBC",
+    "Toronto"
+  ],
+  "points": [
+    "Toronto负担指数63.4%",
+    "全国52.7%升0.7个百分点",
+    "Q3数据未含秋季两次加息"
+  ],
+  "image": "/summaries/rbc-affordability-q3-toronto-dec23-2026.jpg",
+  "title": "RBC：Toronto Q3负担指数63.4%，近三年改善在加息前已停滞",
+  "summary": "RBC Economics 12月21日报告（CMP 12月23日报道）：2026年Q3全国负担能力指数升0.7个百分点至52.7%，为2025年秋季以来最高，近三年改善结束；Toronto升至63.4%，仍近五年低位，独立屋负担仅改善0.1个百分点。指数假设20%首付、25年摊还、五年固定，且Q3在10月与12月两次加息之前，固定利率上升已先推高成本。",
+  "wendyNote": "63.4%是中位收入家庭的模型值，不是客户个人资格。买家按实际首付、房贷报价、税费和管理费重算，别用指数代替预批。",
+  "url": "https://www.mpamag.com/ca/news/general/national-housing-affordability-gains-are-slowing-says-rbc/601884"
+},
+{
+  "id": "toronto-benchmark-28pct-peak-dec23-2026",
+  "date": "2026-12-24",
+  "time": "07:00",
+  "source": "Canadian Mortgage Professional · 12月23日年终市场回顾",
+  "firstHand": false,
+  "heat": 82,
+  "tags": [
+    "Toronto房价",
+    "基准价",
+    "2027展望"
+  ],
+  "points": [
+    "11月MLS HPI同比跌4.4%",
+    "基准价较2022年高点低约28%",
+    "CREA：本轮加息料温和短暂"
+  ],
+  "image": "/summaries/toronto-benchmark-28pct-peak-dec23-2026.jpg",
+  "title": "年终回顾：Toronto基准价较2022年高点低约28%，11月同比跌4.4%",
+  "summary": "CMP 12月23日年终回顾：Toronto销售二季度曾回升、秋季再转弱，11月MLS房价指数同比跌4.4%，基准价较2022年高点低约28%；Condo受新供应冲击、首置买家对小户型兴趣有限。CREA高级经济师Shaun Cathcart称11月放缓部分源于10月底重启加息，但预计本轮加息温和且短暂，不同于上一紧缩周期。",
+  "wendyNote": "28%是全市基准价距高点，不是每套房的折扣。买家用同楼同户型成交谈价，卖家别用2022年高点锚定要价。",
+  "url": "https://www.mpamag.com/ca/mortgage-industry/market-updates/canadas-hottest-and-coldest-housing-markets-heading-into-2027/601846"
+},
+{
+  "id": "strata-toronto-condo-leases-dec2026",
+  "date": "2026-12-24",
+  "time": "07:00",
+  "source": "Strata.ca · 12月1–24日Toronto Condo已签租约样本",
+  "firstHand": false,
+  "heat": 78,
+  "tags": [
+    "Toronto Condo租金",
+    "已签租约",
+    "Strata"
+  ],
+  "points": [
+    "12月至今均租$2,649/月",
+    "每呎$3.95同比升3.1%",
+    "平均23天、以要价低0.7%签约"
+  ],
+  "image": "/summaries/strata-toronto-condo-leases-dec2026.jpg",
+  "title": "Strata：Toronto Condo 12月至今均租$2,649，23天签约、低于要价0.7%",
+  "summary": "Strata.ca按12月1–24日2,100份已签租约统计：Toronto Condo平均租金$2,649/月，与去年同期$2,626相近；每平方呎$3.95、同比升3.1%，平均23天出租、成交租金比要价低0.7%。一房均租$2,249、两房$3,065、三房$3,744。平台样本非全市普查，与要价样本口径不同。",
+  "wendyNote": "房东定价对照同楼已签租约和每呎租金，假期别只看要价。租客可谈的空间平均不到1%，好户型仍要快。",
+  "url": "https://strata.ca/toronto/condos-for-rent"
+},
+{
+  "id": "homicity-gta-asking-dec23-2026",
+  "date": "2026-12-24",
+  "time": "07:00",
+  "source": "Homicity · 12月23日GTA活跃挂牌要价快照",
+  "firstHand": false,
+  "heat": 72,
+  "tags": [
+    "GTA要价",
+    "挂牌快照",
+    "租金要价"
+  ],
+  "points": [
+    "在售15,755套中位要价$870,000",
+    "Condo 5,558套中位$550,000",
+    "在租12,669套中位$2,525/月"
+  ],
+  "image": "/summaries/homicity-gta-asking-dec23-2026.jpg",
+  "title": "Homicity快照：GTA在售15,755套中位要价$870,000，Condo中位$550,000",
+  "summary": "Homicity 12月23日活跃挂牌快照：GTA在售15,755套、中位要价$870,000（取整至$5,000），其中房屋7,577套中位$1,250,000、Condo及公寓5,558套中位$550,000、排屋2,227套中位$760,000；在租12,669套、中位要价租金$2,525/月。全部为平台要价、非成交价，假期挂牌量波动大。",
+  "wendyNote": "要价中位数只作假期市场温度参考，不能当成交价。买卖定价仍以TRREB同社区近期成交为准，租赁对照已签租约。",
+  "url": "https://homicity.com/ca-on-greater-toronto-area/housing-market"
   "id": "statcan-gdp-oct2026-dec23-2026",
   "date": "2026-12-23",
   "time": "08:35",
