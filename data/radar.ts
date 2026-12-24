@@ -20,6 +20,52 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "tarion-2027-forms-cooling-2028-watch",
+  "date": "2026-12-24",
+  "time": "08:40",
+  "source": "Tarion现行官方更新；O. Reg. 343/26于11月3日备案；年初签约观察；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "安省新房",
+    "Tarion",
+    "政策观察"
+  ],
+  "heat": 79,
+  "points": [
+    "新freehold冷静期与新版附件要求延至2028-01-01",
+    "2027-01-01起签约继续用现行Tarion附件",
+    "11月已备案调整，年初签约前核对"
+  ],
+  "image": "/summaries/brief-dec24-tarion.png",
+  "title": "年初签约观察：新freehold冷静期及新版附件要求延至2028年",
+  "summary": "Tarion现行官方更新确认，新freehold购房冷静期、新房信息表及附录要求的实施日期延至2028年1月1日。2027年1月1日起签署新房购房协议，卖方仍须附现行2020年10月7日版本的附录，以及适用的2022年4月20日Condo信息表。相关O. Reg. 343/26于2026年11月3日备案，本条为年初签约观察。",
+  "wendyNote": "准备2027年初新房交易时，先让律师核对当前适用附件和合同解除权，并核对Tarion登记要求。",
+  "url": "https://www.tarion.com/homeowners/important-updates"
+},
+{
+  "id": "adobe-ps281-ai-controls-dec2026",
+  "date": "2026-12-24",
+  "time": "08:40",
+  "source": "Adobe Photoshop 28.1官方发布说明（12月22日更新）；近期工具；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "AI修图",
+    "房源图片",
+    "网站营销"
+  ],
+  "heat": 71,
+  "points": [
+    "Photoshop 28.1增加生成式AI开关",
+    "Preferences中的Generative AI设置",
+    "第三方插件需另外管理"
+  ],
+  "image": "/summaries/brief-dec24-adobe.png",
+  "title": "近期工具：Photoshop 28.1加入生成式AI总开关",
+  "summary": "Adobe在12月22日更新的官方发布说明中列出，Photoshop 28.1可在Preferences的Generative AI设置里启用或关闭生成式AI。官方指引说明，该开关不会同步关闭已安装第三方插件提供的生成式AI功能。Lightroom Classic也提供独立开关，原有生成式编辑仍会保留并随照片导出。",
+  "wendyNote": "为房源原图保留一份副本，按项目设置修图工具，发布到网站前逐张对照原图核验窗景、空间边界与固定设施。",
+  "url": "https://helpx.adobe.com/photoshop/desktop/whats-new/whats-new-in-adobe-photoshop-on-desktop.html"
+},
+{
   "id": "boc-deliberations-dec9-dec23-2026",
   "date": "2026-12-24",
   "time": "07:00",
