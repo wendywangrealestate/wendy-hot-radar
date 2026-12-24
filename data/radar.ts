@@ -156,6 +156,8 @@ export const radarItems: RadarItem[] = [
   "summary": "Homicity 12月23日活跃挂牌快照：GTA在售15,755套、中位要价$870,000（取整至$5,000），其中房屋7,577套中位$1,250,000、Condo及公寓5,558套中位$550,000、排屋2,227套中位$760,000；在租12,669套、中位要价租金$2,525/月。全部为平台要价、非成交价，假期挂牌量波动大。",
   "wendyNote": "要价中位数只作假期市场温度参考，不能当成交价。买卖定价仍以TRREB同社区近期成交为准，租赁对照已签租约。",
   "url": "https://homicity.com/ca-on-greater-toronto-area/housing-market"
+},
+{
   "id": "statcan-gdp-oct2026-dec23-2026",
   "date": "2026-12-23",
   "time": "08:35",
