@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "jan2027-jobs-cpi-rate-watch-dec25",
+  "date": "2026-12-25",
+  "time": "08:15",
+  "source": "Statistics Canada 2027发布日历；Bank of Canada议息日历；观察项；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "1月数据",
+    "房贷预算",
+    "央行观察"
+  ],
+  "heat": 83,
+  "points": [
+    "1月8日：12月就业调查",
+    "1月18日：12月CPI",
+    "1月27日：央行利率决定"
+  ],
+  "image": "/summaries/brief-dec25-calendar.png",
+  "title": "一月房贷观察：8日就业、18日通胀、27日央行决定",
+  "summary": "统计局排定2027年1月8日公布12月劳动力调查、18日公布12月CPI；加拿大央行下一次利率决定为1月27日。目前政策目标仍为2.75%。这些是已排定的发布观察项，贷款机构的实际固定与浮动报价按具体合同另行核对。",
+  "wendyNote": "为一月交割与续贷客户记录书面报价和锁息到期日，数据发布后再按新报价更新预算。",
+  "url": "https://www150.statcan.gc.ca/n1/release-diffusion/2027-eng.pdf"
+},
+{
+  "id": "toronto-rental-condo-starts-dec21-2026-analysis",
+  "date": "2026-12-25",
+  "time": "08:15",
+  "source": "Open Data Canada · 12月21日分析CMHC/Statistics Canada表34-10-0148-01；近期分析；编辑示意图",
+  "firstHand": false,
+  "tags": [
+    "Toronto CMA",
+    "租赁供应",
+    "Condo开工"
+  ],
+  "heat": 80,
+  "points": [
+    "截至11月的12个月租赁公寓开工12,280套",
+    "同期Condo公寓开工6,757套",
+    "统计范围为Toronto CMA；开工有待后续交付"
+  ],
+  "image": "/summaries/brief-dec25-starts.png",
+  "title": "近期供应分析：Toronto CMA租赁公寓开工超过Condo",
+  "summary": "Open Data Canada于12月21日汇总CMHC经统计局发布的数据：截至2026年11月的12个月，Toronto CMA公寓及类似建筑中租赁用途开工12,280套，Condo公寓开工6,757套。统计按预期用途划分，涵盖Toronto CMA，排除独立屋等其他住宅类型；建设进度与后续交付仍须逐项目核对。",
+  "wendyNote": "评估416出租Condo或楼花投资时，把周边专用租赁项目的预计交付列入现金流情景，当前租金仍查同楼实际已签租约。",
+  "url": "https://opendatacanada.ca/articles/toronto-rental-starts-2026"
+},
+{
+  "id": "toronto-rental-demolition-2027-form-watch",
+  "date": "2026-12-25",
+  "time": "08:15",
+  "source": "City of Toronto · 2027 Rental Housing Demolition & Conversion申请文件；1月1日生效观察；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "Toronto租赁",
+    "拆迁转换",
+    "政策观察"
+  ],
+  "heat": 76,
+  "points": [
+    "2027申请文件标注1月1日生效",
+    "文件列明租赁分类、现有单位和租客资料",
+    "申请费用按涉及单位及申请种类核算"
+  ],
+  "image": "/summaries/brief-dec25-policy.png",
+  "title": "年初政策观察：Toronto租赁拆迁及转换申请文件1月1日启用",
+  "summary": "多伦多市已公布2027 Rental Housing Demolition & Conversion申请文件，标明2027年1月1日生效，并列出申请费、租金分类及现有单位和租客信息要求。涉及租赁物业的重建或转换时，应先核对相关市府审批要求及适用范围。",
+  "wendyNote": "为带租客的多单元物业买家做尽调时，把市府许可、租赁置换要求与预算交律师及规划顾问核实。",
+  "url": "https://www.toronto.ca/wp-content/uploads/2026/10/909f-planning-and-development-rental-housing-demolition-and-conversion-2027.pdf"
+},
+{
+  "id": "google-ads-language-jan2027-watch",
+  "date": "2026-12-25",
+  "time": "08:15",
+  "source": "Google Ads API官方文档 · 12月18日更新；2027年1月变更观察；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "Google Ads",
+    "中英双语",
+    "网站营销"
+  ],
+  "heat": 75,
+  "points": [
+    "官方文档列明2027年1月语言定位变化",
+    "Search广告按创意、落地页及用户语言偏好匹配",
+    "API新建或修改Search语言条件将报错"
+  ],
+  "image": "/summaries/brief-dec25-ads.png",
+  "title": "一月营销观察：Google Search广告语言定位将调整",
+  "summary": "Google Ads API官方变更表及配套说明列明，2027年1月起Search、AI Max for Search及Search渠道上的Performance Max广告不再使用手动语言定位，转为参考广告创意、落地页及用户语言偏好。API新建或修改Search语言条件将失败，其他广告渠道适用范围另核。",
+  "wendyNote": "如使用Google投放，让服务商核查语言设置和API工作流，并检查中文、英文广告分别指向内容相符的落地页。",
+  "url": "https://developers.google.com/google-ads/api/docs/deprecations"
+},
+{
+  "id": "microsoft-ai-attack-cost-dec23-2026",
+  "date": "2026-12-25",
+  "time": "08:15",
+  "source": "Microsoft Security · 12月23日原始研究，12月24日媒体跟进；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "AI",
+    "网站安全",
+    "交易资料"
+  ],
+  "heat": 74,
+  "points": [
+    "研究记录AI自动化攻击的成本降低",
+    "一个案例模型推理成本估计约30美元",
+    "业务侧核查访问权限及付款信息"
+  ],
+  "image": "/summaries/brief-dec25-security.png",
+  "title": "Microsoft研究：AI降低自动化攻击成本，地产团队应核查访问权限",
+  "summary": "Microsoft于12月23日发布研究，记录攻击者利用AI代理协调任务的情况；一个针对金融机构域名、持续约五天的案例，模型推理费用估计约30美元。该数额只描述模型调用成本，不能用来推断全部攻击成本或每个目标的入侵结果。",
+  "wendyNote": "核查邮箱和网站后台的多因素认证及协作者权限。任何临时更换收款账户或汇款指示，先用已核实的号码回拨确认。",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+},
+{
   "id": "tarion-2027-forms-cooling-2028-watch",
   "date": "2026-12-24",
   "time": "08:40",
