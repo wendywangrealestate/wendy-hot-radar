@@ -20,6 +20,52 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "date": "2026-12-26",
+  "time": "08:45",
+  "firstHand": true,
+  "id": "condo-performance-audit-dec31-watch-dec26",
+  "source": "Condominium Authority of Ontario · 12月31日生效观察；编辑示意图",
+  "tags": [
+    "Condo政策",
+    "新楼尽调",
+    "审计"
+  ],
+  "heat": 77,
+  "points": [
+    "12月31日起的新Condo规则观察",
+    "首年performance audit完成期最长12个月",
+    "范围扩至法团拥有的不动产"
+  ],
+  "image": "/summaries/brief-dec26-audit.svg",
+  "title": "12月31日政策观察：新Condo首年performance audit期限及范围调整",
+  "summary": "CAO说明12月31日起的新Condo规则包括：新公寓法团完成首年performance audit的期限最长12个月，审计范围除公共部分外，还包括法团拥有的不动产。这是即将生效的规则观察，今天没有新修法；与此前已报道的Status Certificate资料披露不同，本条关注新楼工程缺陷审查。",
+  "wendyNote": "购买刚交接的新Condo时，向物业管理索取审计安排及已出具的报告，并让律师核对缺陷、保修跟进与潜在费用；不要只看当期管理费。",
+  "url": "https://www.condoauthorityontario.ca/news/additional-condo-act-changes-are-coming-dec-31-join-our-webinar-to-learn-more/"
+},
+{
+  "date": "2026-12-26",
+  "time": "08:45",
+  "firstHand": true,
+  "id": "google-canvas-calculator-dec21-roundup-dec26",
+  "source": "Google官方 · 12月21日工具回顾；编辑示意图",
+  "tags": [
+    "AI工具",
+    "网站互动",
+    "Gemini Canvas"
+  ],
+  "heat": 72,
+  "points": [
+    "官方12月21日回顾Canvas应用",
+    "表格可转为计算器与跟踪工具",
+    "原型须复核公式再嵌入网站"
+  ],
+  "image": "/summaries/brief-dec26-canvas.svg",
+  "title": "近期工具：Gemini Canvas可把表格变成计算器和互动网页原型",
+  "summary": "Google于12月21日发布年度实用技巧回顾，列出用Gemini Canvas把表格转为价格计算器、跟踪工具，以及将手绘草图变成互动网页原型的方法。这是近期使用指南，非12月26日推出新功能；具体可用性按账户与产品界面核查。",
+  "wendyNote": "可先用虚构数字做Condo持有成本计算器原型，把房贷、管理费、地税和保险列清，人工核对公式和手机显示，再考虑放入Insights；本次没有改动主站。",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+},
+{
   "id": "cp-2027-outlook-rbc-325-dec24-2026",
   "date": "2026-12-26",
   "time": "07:00",
