@@ -20,6 +20,98 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "cp-2027-outlook-rbc-325-dec24-2026",
+  "date": "2026-12-26",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends · 12月24日转Canadian Press年终展望",
+  "firstHand": false,
+  "heat": 88,
+  "tags": [
+    "2027展望",
+    "RBC",
+    "政策利率"
+  ],
+  "points": [
+    "RBC料2027年累计加息50基点",
+    "政策利率或由2.75%升至3.25%",
+    "Royal LePage料Q4房价升2%"
+  ],
+  "image": "/summaries/cp-2027-outlook-rbc-325-dec24-2026.jpg",
+  "title": "2027年终展望：RBC料央行再加息50基点至3.25%，经纪行料量价温和",
+  "summary": "Canadian Press 12月24日年终展望：RBC经济师Rachel Battaglia料央行2027年累计加息50基点、政策利率由2.75%升至3.25%，称2023年底以来的负担能力改善已结束，冬季转售或偏静。Royal LePage料2027年Q4全国综合房价同比升2%、Condo大致停滞；RE/MAX料全国销量升1%、均价升1.1%。Desjardins则料多数地区大致平衡、Toronto仍偏买方。均为机构预测，非承诺。",
+  "wendyNote": "2027预算别只押降息。浮动与续约客户按政策利率3.25%的情景再测一次月供；买家议价空间仍在，但要用同社区成交、不是全国预测定价。",
+  "url": "https://www.canadianmortgagetrends.com/2026/12/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027/"
+},
+{
+  "id": "wowa-corra-forecast-dec24-2026",
+  "date": "2026-12-26",
+  "time": "07:00",
+  "source": "WOWA · 12月24日更新，CORRA远期定价（Chatham Financial）",
+  "firstHand": false,
+  "heat": 84,
+  "tags": [
+    "利率预期",
+    "CORRA",
+    "房贷"
+  ],
+  "points": [
+    "1月27日暂停概率86%",
+    "市场料4月升至3%、9月3.25%",
+    "Prime年底或达5.45%"
+  ],
+  "image": "/summaries/wowa-corra-forecast-dec24-2026.jpg",
+  "title": "WOWA市场定价：1月暂停概率86%，2027年底政策利率料3.25%",
+  "summary": "WOWA 12月24日按CORRA远期合约更新：2027年1月27日维持2.75%的隐含概率86%，4月28日升至3.00%、9月8日升至3.25%为最可能路径，年底Prime料5.45%。最低五年浮动现约3.75%、料年底升至4.40%；最低五年固定4.39%、料年底约4.50%。为市场隐含定价、非央行指引，数字为最低报价口径。",
+  "wendyNote": "浮动现时便宜约64基点，但市场定价指向优势在2027年被吃掉。选浮动前先算加息两次后的月供，续约提前锁息、别等降息。",
+  "url": "https://wowa.ca/interest-rate-forecast"
+},
+{
+  "id": "buyrealty-over-asking-nov-dec25-2026",
+  "date": "2026-12-26",
+  "time": "07:00",
+  "source": "BuyRealty.ca · 12月25日发布，9–11月成交统计",
+  "firstHand": false,
+  "heat": 80,
+  "tags": [
+    "GTA成交",
+    "议价空间",
+    "要价"
+  ],
+  "points": [
+    "仅17.3%成交高于最后要价",
+    "典型成交低于要价3.1%",
+    "205社区仅3个典型超要价"
+  ],
+  "image": "/summaries/buyrealty-over-asking-nov-dec25-2026.jpg",
+  "title": "BuyRealty：GTA典型成交低于要价3.1%，仅17.3%超要价成交",
+  "summary": "BuyRealty.ca 12月25日报告统计2026年9月1日至11月30日GTA及Simcoe共16,497宗成交：17.3%高于最后要价、79.6%低于要价，典型成交低于要价3.1%、约$24,000；Toronto典型低3.1%、约$22,000。205个有30宗以上成交的社区中，仅3个典型成交高于要价，Roncesvalles高4.0%居首。口径为最后要价、非最初挂牌价。",
+  "wendyNote": "出价可把低于要价约3%作谈判起点参考，但不是每套房的折扣。热门社区仍超要价，逐套看同类成交和挂牌天数再定价。",
+  "url": "https://buyrealty.ca/market-report/over-asking/"
+},
+{
+  "id": "dweller-toronto-asking-dec26-2026",
+  "date": "2026-12-26",
+  "time": "07:00",
+  "source": "dweller.ca · 12月26日Toronto活跃挂牌要价快照",
+  "firstHand": false,
+  "heat": 72,
+  "tags": [
+    "Toronto要价",
+    "Condo",
+    "租金要价"
+  ],
+  "points": [
+    "在售6,913套中位要价$749,000",
+    "Condo中位要价$569,000",
+    "在租7,813套中位$2,505/月"
+  ],
+  "image": "/summaries/dweller-toronto-asking-dec26-2026.jpg",
+  "title": "Dweller快照：Toronto在售中位要价$749,000，Condo中位$569,000",
+  "summary": "dweller.ca 12月26日Toronto活跃挂牌快照：在售6,913套、中位要价$749,000，其中Condo公寓3,872套中位$569,000、独立屋1,730套中位$1,510,000；在租7,813套、中位要价租金$2,505/月，一房中位$2,250、两房$2,800。全部为平台要价、非成交价，假期挂牌组合变化会影响中位数。",
+  "wendyNote": "要价中位数只作假期市场温度参考。买卖以同楼同户型成交定价，租赁对照已签租约，别把要价当成交价。",
+  "url": "https://www.dweller.ca/market/toronto/2026-12"
+},
+{
   "id": "jan2027-jobs-cpi-rate-watch-dec25",
   "date": "2026-12-25",
   "time": "08:15",
