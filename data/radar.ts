@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "date": "2026-12-27",
+  "time": "08:20",
+  "firstHand": true,
+  "id": "ontario-lithium-fire-code-jan1-watch-dec27",
+  "source": "Ontario Fire Marshal 12月17日公报；Oshawa 12月23日提醒；1月1日生效观察；编辑示意图",
+  "tags": [
+    "安省消防",
+    "租赁交接",
+    "电动自行车"
+  ],
+  "heat": 87,
+  "title": "1月1日消防观察：住宅公共走廊及出口禁停放、储存和充电锂电微型车",
+  "points": [
+    "O. Reg. 382/26将于2027年1月1日生效",
+    "住宅公共走廊、出口及通向出口的大堂适用",
+    "不是全面禁止住宅单位内持有电动自行车"
+  ],
+  "summary": "安省已批准的O. Reg. 382/26将于2027年1月1日生效。省消防局12月17日说明、Oshawa 12月23日提醒：住宅公共走廊、出口及通向出口的大堂不得充电、停放或储存锂电微型交通设备及其电池；另有按厂家说明使用充电等要求。相关公共区域禁令不等于全面禁止在住宅单位内持有设备；单位内仍须遵守其他安全及适用楼规。",
+  "wendyNote": "为一月租赁交接向管理处取得书面的停放及充电安排，并把具体位置和安全规则加入交接清单；不要自行把法规扩大为全面租客禁令。",
+  "url": "https://www.ontario.ca/page/fire-marshals-communiques-2026",
+  "image": "/summaries/brief-dec27-fire.svg"
+},
+{
+  "date": "2026-12-27",
+  "time": "08:20",
+  "firstHand": true,
+  "id": "nesto-insured-quotes-dec27-2026",
+  "source": "nesto Toronto利率页及发布披露；12月27日核对；Bank of Canada；编辑示意图",
+  "tags": [
+    "房贷报价",
+    "受保资格",
+    "买家预算"
+  ],
+  "heat": 81,
+  "title": "年末房贷参考：nesto五年受保固定4.44%、浮动3.95%，须另核资格",
+  "points": [
+    "nesto广告五年固定4.44%、浮动3.95%",
+    "广告报价有贷款保险及其他条件",
+    "央行政策利率2.75%不是客户房贷利率"
+  ],
+  "summary": "12月27日核对nesto Toronto页，广告五年固定4.44%、五年浮动3.95%（Prime减1个百分点），受贷款保险及其他条件限制。其固定利率说明页最近标注12月24日4.44%，本条为当前报价参考，不声称今天才调价。央行最新政策利率为2.75%；政策利率、贷款机构Prime和实际合同利率须区分。",
+  "wendyNote": "给买家准备受保与非受保两份书面报价，并对照提前还款权、解约罚金、锁息和交割日适用条件；不要把最低广告价套在每个客户。",
+  "url": "https://www.nesto.ca/mortgage-rates-toronto/",
+  "image": "/summaries/brief-dec27-rates.svg"
+},
+{
+  "date": "2026-12-27",
+  "time": "08:20",
+  "firstHand": false,
+  "id": "propi-toronto-rental-pricecuts-dec27-2026",
+  "source": "Propi Toronto活跃挂牌样本；12月27日04:16快照；编辑示意图",
+  "tags": [
+    "Toronto租赁",
+    "挂牌降价",
+    "空置预算"
+  ],
+  "heat": 78,
+  "title": "Toronto租赁降价观察：Propi样本13%近30日减价，挂牌已历时中位29天",
+  "points": [
+    "12月27日04:16样本7,530套在租",
+    "13%近30日有降价记录",
+    "已挂牌中位29天，不是签约耗时"
+  ],
+  "summary": "Propi 12月27日04:16 Toronto快照显示7,530套在租，挂牌已历时中位29天，13%在过去30日有降价记录，中位要价$2,550/月。该数据为平台活跃挂牌样本，不是已签租约或TRREB正式报告；不同平台和挂牌组合不可直接比较为租金趋势。",
+  "wendyNote": "对空置近一个月的房源，按同楼户型、停车和起租日期复核竞争，再计算继续空置一个月与小幅调整租金的成本。",
+  "url": "https://propi.ca/rental-market/toronto",
+  "image": "/summaries/brief-dec27-rent.svg"
+},
+{
+  "date": "2026-12-27",
+  "time": "08:20",
+  "firstHand": true,
+  "id": "gemini-helium-dec18-recent-tool-dec27",
+  "source": "Google官方12月18日发布；近期工具补充；编辑示意图",
+  "tags": [
+    "AI工作流",
+    "Gemini",
+    "成本评估"
+  ],
+  "heat": 72,
+  "title": "近期AI工具：Gemini Helium面向高频工作流，可先测试地产文稿整理",
+  "points": [
+    "12月18日发布，非今日新上线",
+    "API每百万输入/输出token为1.50/7.50美元",
+    "用公开资料比较准确率、用时与成本"
+  ],
+  "summary": "Google 12月18日推出Gemini Helium，面向较快、较低成本的多步骤及高频任务。官方API标价为每百万输入token 1.50美元、输出7.50美元；这不是月费，亦不代表所有功能或调用免费。Gemini应用的免费账户经自动模型选择使用，具体账户和产品可用性另核。厂商性能比较不等于地产任务独立测试结果。",
+  "wendyNote": "用同一份公开楼盘资料测试要点整理和双语文稿，记录事实错误与人工校对时间，再决定是否用于日常流程；不要先上传租客身份证或银行流水。",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "image": "/summaries/brief-dec27-ai.svg"
+},
+{
+  "date": "2026-12-27",
+  "time": "08:20",
+  "firstHand": true,
+  "id": "godaddy-airo-dec3-marketing-review-dec27",
+  "source": "GoDaddy官方12月3日月度更新；近期工具补充；编辑示意图",
+  "tags": [
+    "网站营销",
+    "社交排程",
+    "Google评价"
+  ],
+  "heat": 69,
+  "title": "本月营销工具补充：Airo可统一排Facebook和Instagram，并起草评价回复",
+  "points": [
+    "12月3日官方月度更新，非今日发布",
+    "一个活动可安排Facebook及Instagram",
+    "Google评价回复须人工选择后发布"
+  ],
+  "summary": "GoDaddy 12月3日Airo AI Builder更新说明，一个营销活动可安排Facebook与Instagram内容；Google商家评价的定时检查可准备回复草稿，由用户编辑、选择后发布。Instagram自动排程要求恰好关联一个账户；评价流程需已发布站点、Automations和已连接商家资料，每次运行消耗AI credits。这是GoDaddy产品能力，不会自动出现在Wendy现有Vercel网站。",
+  "wendyNote": "可借鉴其流程建立一条新闻对应中英社交文稿与评价回复草稿的检查清单；先核现有工具能否完成，不为单一功能迁移主站或增加订阅。",
+  "url": "https://airo-builder.godaddy.com/discover/news/airo-ai-builder-product-update-december-2026",
+  "image": "/summaries/brief-dec27-marketing.svg"
+},
+{
   "date": "2026-12-26",
   "time": "08:45",
   "firstHand": true,
