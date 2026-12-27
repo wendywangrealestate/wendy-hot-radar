@@ -20,6 +20,98 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "detachedconnect-gta-detached-fall-dec26-2026",
+  "date": "2026-12-27",
+  "time": "07:00",
+  "source": "DetachedConnect · 12月26日发布，PropTx/TRREB MLS数据",
+  "firstHand": false,
+  "heat": 82,
+  "tags": [
+    "独立屋",
+    "GTA成交",
+    "议价空间"
+  ],
+  "points": [
+    "6,710套中位20天售出",
+    "典型成交为要价96.7%",
+    "中位价$112万同比跌5.1%"
+  ],
+  "image": "/summaries/detachedconnect-gta-detached-fall-dec26-2026.jpg",
+  "title": "DetachedConnect：GTA独立屋今秋中位20天售出，典型成交为最后要价96.7%",
+  "summary": "DetachedConnect 12月26日统计2026年9月1日至11月30日25个GTA市镇6,710套独立屋成交：中位20天售出、成交价为最后要价96.7%，79%低于要价、19%高于要价，中位成交价$1,120,000、同比跌5.1%。Toronto与Whitby中位16天最快，Markham超要价比例29%最高；口径为最后要价，重挂会重置天数。",
+  "wendyNote": "独立屋卖家别用春季要价硬撑：今秋典型成交低于最后要价约3.3%。买家可据此谈，但Markham等局部仍有近三成超要价，逐区看成交。",
+  "url": "http://detachedconnect.com/blog/gta-detached-days-on-market-sold-vs-asking-september-to-november-2026"
+},
+{
+  "id": "eurorenos-toronto-basement-suites-dec26-2026",
+  "date": "2026-12-27",
+  "time": "07:00",
+  "source": "EuroRenos · 12月26日发布，Toronto市开放许可数据",
+  "firstHand": false,
+  "heat": 76,
+  "tags": [
+    "地下室套房",
+    "租赁供应",
+    "Scarborough"
+  ],
+  "points": [
+    "2026年646户申请套房",
+    "2018年仅280户、翻倍多",
+    "43%申请在Scarborough"
+  ],
+  "image": "/summaries/eurorenos-toronto-basement-suites-dec26-2026.jpg",
+  "title": "Toronto地下室套房申请翻倍：2026年646户，Scarborough占43%",
+  "summary": "EuroRenos 12月26日按Toronto市开放许可数据统计：2026年截至12月23日646户住宅申请地下室套房，较2018年280户翻倍多，2025年为730户；2024年以来2,008户申请中871户在Scarborough、占43%。2026年申请一半在24天内拿到许可，但从许可到结案中位250天；无许可套房不在统计内。",
+  "wendyNote": "带合法套房的独立屋在Scarborough供给正在增加，买投资房要核许可与结案记录，别只听口头“合法”。卖家有完整许可文件，是实打实的加分项。",
+  "url": "https://eurorenos.ca/blog/toronto-basement-permits"
+},
+{
+  "id": "crestwood-thornhill-fall-sales-dec26-2026",
+  "date": "2026-12-27",
+  "time": "07:00",
+  "source": "Robert Lin · 12月更新，TRREB成交统计（小样本）",
+  "firstHand": false,
+  "heat": 68,
+  "tags": [
+    "Thornhill",
+    "独立屋",
+    "小样本"
+  ],
+  "points": [
+    "今秋仅11套独立屋成交",
+    "中位价约$134.8万",
+    "成交约为要价94.5%"
+  ],
+  "image": "/summaries/crestwood-thornhill-fall-sales-dec26-2026.jpg",
+  "title": "Crestwood今秋小样本：11套独立屋成交，中位约$134.8万、约为要价94.5%",
+  "summary": "Robert Lin 12月更新Thornhill Crestwood（Yonge与Bathurst之间、Steeles以北）数据：2026年10月1日至12月26日11套独立屋成交，平均$1,637,000、中位约$1,348,000，平均37天售出、成交约为要价94.5%，低于此前12个月的98%；12月26日当地26套独立屋在售。样本仅11套，均价易被大宅拉高。",
+  "wendyNote": "York区卖家注意：小样本也显示买家砍价更狠，首价定高只会拖长天数。定价贴近同街近月成交，$150万首付门槛附近更要算清买家池。",
+  "url": "https://www.robertlinrealtor.com/blog/selling-your-home-crestwood-thornhill"
+},
+{
+  "id": "toronto-property-tax-2027-watch-dec27",
+  "date": "2026-12-27",
+  "time": "07:00",
+  "source": "Schott Homes · 12月22日更新，援引市府预算时间表",
+  "firstHand": false,
+  "heat": 72,
+  "tags": [
+    "物业税",
+    "2027预算",
+    "持有成本"
+  ],
+  "points": [
+    "2027涨幅尚未定案",
+    "1月14日预算启动",
+    "每涨1%约多$42/年"
+  ],
+  "image": "/summaries/toronto-property-tax-2027-watch-dec27.jpg",
+  "title": "Toronto 2027物业税观察：涨幅未定，1月14日预算启动、2月1日前市长提案",
+  "summary": "Schott Homes 12月22日整理市府时间表：Toronto 2027年预算1月14日启动、公众陈述1月26–27日、市长提案2月1日前、议会2月9日开会，物业税涨幅尚未定案；市府预算缺口约$11亿，市长12月15日称或需高于通胀的涨幅。2026年涨2.2%令平均住宅多付$91.53，即每1%约$42/年；1月临时账单仍为2026年税额50%。",
+  "wendyNote": "2027年买Toronto房，持有成本预算别只按2026年税单：预留高于通胀的涨幅垫。临时账单不变不代表全年不变，差额在夏季分期补上。",
+  "url": "https://www.schotthomes.com/blog/toronto-property-tax-increase-2027"
+},
+{
   "date": "2026-12-27",
   "time": "08:20",
   "firstHand": true,
