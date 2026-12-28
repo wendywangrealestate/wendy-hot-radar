@@ -20,6 +20,98 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "valery-bis-canada-real-prices-dec27-2026",
+  "date": "2026-12-28",
+  "time": "07:00",
+  "source": "Valery Research · 12月27日发布，BIS数据（12月22日更新）",
+  "firstHand": false,
+  "tags": [
+    "实际房价",
+    "BIS",
+    "Toronto中位价"
+  ],
+  "heat": 88,
+  "points": [
+    "加拿大实际价较峰值跌31%",
+    "名义跌20.3%、通胀侵蚀",
+    "Toronto Condo中位$55.1万"
+  ],
+  "image": "/summaries/valery-bis-canada-real-prices-dec27-2026.jpg",
+  "title": "BIS口径：加拿大实际房价较2022年峰值跌31%，57个经济体中最大",
+  "summary": "Valery Research 12月27日按BIS住宅价格指数计算：加拿大实际（扣通胀）房价2022年一季度至2026年三季度跌31.02%，为57个经济体中最大；名义跌20.28%，同期累计CPI侵蚀15.58%。Toronto独立屋中位价同期由$1,630,166跌至$1,184,000，Condo公寓中位由$736,750跌至$551,054，Condo成交量跌49%。",
+  "wendyNote": "卖家别再拿2022年峰值定价：实际购买力口径已跌三成。买家议价有据，但中位价受成交结构影响，仍要逐套比同楼同户型近月成交。",
+  "url": "https://valery.ca/research/global-real-house-prices-canada-bis-analysis/"
+},
+{
+  "id": "utpro-gtha-proposals-rental-starts-dec28-2026",
+  "date": "2026-12-28",
+  "time": "07:00",
+  "source": "UrbanToronto UTPro · 12月23日年终回顾，12月27日周报转引",
+  "firstHand": true,
+  "tags": [
+    "开发申请",
+    "租赁开工",
+    "供应"
+  ],
+  "heat": 84,
+  "points": [
+    "GTHA新申请8.9万套跌55%",
+    "Toronto租赁开工1.74万套",
+    "已批未开工近45万套"
+  ],
+  "image": "/summaries/utpro-gtha-proposals-rental-starts-dec28-2026.jpg",
+  "title": "UTPro年终回顾：GTHA新申请跌55%至89,223套，Toronto租赁开工涨56%",
+  "summary": "UrbanToronto UTPro 12月23日回顾：2026年GTHA开发商申请89,223套新房，较2025年198,012套跌55%，开工34,321套跌近35%；含Condo成分项目跌60%。反之Toronto专用租赁开工17,369套、涨56%，四年近七倍；Toronto已批未开工449,833套，竣工18,072套同比跌33%。",
+  "wendyNote": "新供应几年后会更紧，但已批未开工近45万套是压舱石，短期别指望靠供应短缺涨价。租赁房东要留意专用租赁大批入市的竞争。",
+  "url": "https://urbantoronto.ca/news/2026/12/diverging-development-activity-utpro-2026-year-review.62453"
+},
+{
+  "id": "vaughan-vmc-25-interchange-1095-dec28-2026",
+  "date": "2026-12-28",
+  "time": "07:00",
+  "source": "City of Vaughan · 12月15日By-law 240-2026，12月27日周报转引",
+  "firstHand": true,
+  "tags": [
+    "Vaughan",
+    "VMC",
+    "规划审批"
+  ],
+  "heat": 72,
+  "points": [
+    "50层+44层双塔1,095套",
+    "限高由25层升至50层",
+    "约三成两房或更大户型"
+  ],
+  "image": "/summaries/vaughan-vmc-25-interchange-1095-dec28-2026.jpg",
+  "title": "Vaughan VMC批50+44层双塔：25 Interchange Way共1,095套",
+  "summary": "Vaughan市议会12月15日通过By-law 240-2026（OPA 173）：25 Interchange Way南侧地块可建50层与44层双塔、共1,095套，限高由25层升至50层，容积率由4.5升至7.0，含地面零售与新公园；约30%为两房或更大户型。仍须走分区与场地设计审批，未开盘。",
+  "wendyNote": "VMC地铁站周边密度继续加码，附近二手Condo卖家要把未来1,095套新供应算进定价。买家看大户型比例，别只看总套数。",
+  "url": "https://www.vaughan.ca/sites/default/files/2026-12/240-2026.pdf?file-version=1798164024188"
+},
+{
+  "id": "brampton-heritage-heights-376-dec28-2026",
+  "date": "2026-12-28",
+  "time": "07:00",
+  "source": "Brampton Bulletin转Guardian · 委员会12月7日批准，12月27日周报转引",
+  "firstHand": false,
+  "tags": [
+    "Brampton",
+    "镇屋",
+    "新社区"
+  ],
+  "heat": 68,
+  "points": [
+    "376套地面住宅获批",
+    "324套镇屋为大头",
+    "另有最高25层混合地块"
+  ],
+  "image": "/summaries/brampton-heritage-heights-376-dec28-2026.jpg",
+  "title": "Brampton Heritage Heights获批：376套地面住宅+最高25层混合地块",
+  "summary": "Brampton规划委员会12月7日批准Primont Homes在Mississauga Rd、Wanless Dr以南约26.18公顷地块的分区修订并背书草拟分地计划：50套独立屋、2套半独立、324套镇屋，另有4块最高25层混合用途高层地块及小学用地。高层地块细节待日后场地规划，未定价未开盘。",
+  "wendyNote": "西北Brampton镇屋供应在排队，附近二手镇屋卖家别等新盘开盘才调价。买新盘的先确认高层地块与学校落地时间，别为规划图买单。",
+  "url": "https://www.bramptonbulletin.com/story/brampton-planning-committee-approves-26-hectare-mississauga-road-development-south-of-wanless-drive"
+},
+{
   "id": "detachedconnect-gta-detached-fall-dec26-2026",
   "date": "2026-12-27",
   "time": "07:00",
