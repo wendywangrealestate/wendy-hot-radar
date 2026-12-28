@@ -20,6 +20,52 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "low-ratio-insurance-feb1-confirmed-dec28",
+  "date": "2026-12-28",
+  "time": "08:30",
+  "source": "Finance Canada · 12月21日确认；2月1日放款适用观察；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "房贷保险",
+    "首套及新房",
+    "2027政策"
+  ],
+  "heat": 90,
+  "points": [
+    "12月21日公布确认细则",
+    "2027年2月1日起放款适用",
+    "LTV不高于80%、房价低于150万"
+  ],
+  "image": "/summaries/brief-dec28-mortgage.svg",
+  "title": "2月房贷政策观察：合资格低成数保险房贷确认扩大，最长30年摊销",
+  "summary": "财政部12月21日确认预算措施并公布参数：2027年2月1日或之后放款，合资格低成数保险贷款须LTV不高于80%、房价低于150万，且借款人为首套买家或购买新建住房，可采用最长30年摊销。其他保险资格仍适用；不符合首套或新房条件者仍为100万与25年限额。本条更新此前预算提案的确认状态和放款日期，不代表今天已生效或央行调整利率。",
+  "wendyNote": "筛选计划2月及以后交割、首付至少20%的首套或新房客户，要求贷款顾问按25年与30年提供月供及总利息比较，并书面核对首套定义、物业和放款资格。",
+  "url": "https://www.canada.ca/en/department-finance/news/2026/12/low-ratio-mortgage-insurance-rule-changes.html"
+},
+{
+  "id": "chatgpt-search-guidance-insights-dec28",
+  "date": "2026-12-28",
+  "time": "08:30",
+  "source": "OpenAI官方Help Center · 12月28日核对，页面显示近期更新；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "AI搜索",
+    "Insights",
+    "网站获客"
+  ],
+  "heat": 74,
+  "points": [
+    "官方说明相关性、新近性与意图",
+    "记忆、位置及对话影响查询",
+    "新说明不代表算法改版或保证排名"
+  ],
+  "image": "/summaries/brief-dec28-search.svg",
+  "title": "近期网站观察：OpenAI解释ChatGPT搜索排序，Insights宜逐页回答具体问题",
+  "summary": "OpenAI官方近期更新的ChatGPT search recommendation, ranking, and personalization说明，搜索可参考页面相关性、信息新近性与用户意图；位置、对话和启用的Memory会影响查询。12月28日核对页面显示约三日前更新；文档说明不等于宣布新排序算法，也不保证任何网站被引用。",
+  "wendyNote": "把一篇Insights整理为一个明确的Ontario客户问题，注明规则及数据日期、原始来源；评估AI搜索曝光时记录测试问题与个性化条件，结合实际网站询盘，不把自己的搜索结果当成所有客户看到的排名。",
+  "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+},
+{
   "id": "valery-bis-canada-real-prices-dec27-2026",
   "date": "2026-12-28",
   "time": "07:00",
