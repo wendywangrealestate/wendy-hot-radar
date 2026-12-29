@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "dibz-gta-condo-psf-dec28-2026",
+  "date": "2026-12-29",
+  "time": "07:00",
+  "source": "Dibz · 12月28日发布，TRREB MLS活跃挂牌经PropTx",
+  "firstHand": false,
+  "tags": [
+    "Condo每呎价",
+    "GTA要价",
+    "选房"
+  ],
+  "heat": 84,
+  "points": [
+    "GTA中位要价$740/呎",
+    "Toronto $801、Brampton $485",
+    "小户型每呎贵、大户型便宜"
+  ],
+  "image": "/summaries/dibz-gta-condo-psf-dec28-2026.jpg",
+  "title": "Dibz每呎价地图：GTA Condo中位要价$740/呎，Toronto $801、Brampton $485",
+  "summary": "Dibz 12月28日分析5,927套500呎以上GTA Condo活跃挂牌（要价除以面积区间中点）：中位要价$740/呎，中间一半$599–$883；Toronto 3,734套中位$801/呎、中位要价$589,000，Markham $736、Vaughan $732、Mississauga $619、Brampton $485。500–599呎中位$837/呎，1,200–1,399呎仅$523/呎；市中心C01+C08中位$894/呎，C02最高$1,092。全部为要价、非成交价。",
+  "wendyNote": "比Condo先同面积、同区比每呎价：小户型每呎天然贵，大户型低每呎常伴高管理费。$60万预算按中位粗算Toronto约750呎、Brampton约1,240呎，再逐套核车位、管理费与成交。",
+  "url": "https://dibz.ca/blog/condo-price-per-square-foot-gta/"
+},
+{
+  "id": "costar-gta-multifamily-31b-dec28-2026",
+  "date": "2026-12-29",
+  "time": "07:00",
+  "source": "CoStar Analytics · 12月28日发布（订阅内容，公开摘要）",
+  "firstHand": true,
+  "tags": [
+    "公寓楼投资",
+    "多户住宅",
+    "机构买家"
+  ],
+  "heat": 80,
+  "points": [
+    "2026年公寓楼成交$31亿",
+    "五大买家占近45%",
+    "大单主导、非散户行情"
+  ],
+  "image": "/summaries/costar-gta-multifamily-31b-dec28-2026.jpg",
+  "title": "CoStar：GTA公寓楼2026年成交$31亿，五大买家占近45%",
+  "summary": "CoStar Analytics 12月28日报道：GTA多户住宅投资市场2026年至今录得约$31亿公寓楼成交，少数大交易占显著份额，五大买家合计占近45%。公开摘要举例：Toronto Chalkfarm Drive 160-200号1,212套的The Oaks于2026年8月以$2.65亿售出。全文为订阅内容，买家名单与逐笔明细未在公开摘要披露。",
+  "wendyNote": "机构在低位扫整栋租赁资产，不等于散户Condo已见底。手里有出租Condo的房东别拿整栋成交给单套定价；想买多户楼的先算租金、空置与融资，机构价不是零售价。",
+  "url": "https://www.costar.com/article/224584157/big-apartment-deals-drive-toronto-multifamily-sales-in-2026"
+},
+{
+  "id": "toronto-housing-target-approved-started-dec28-2026",
+  "date": "2026-12-29",
+  "time": "07:00",
+  "source": "Toronto Ledger · 12月28日，引市府住房目标追踪与统计局",
+  "firstHand": false,
+  "tags": [
+    "住房目标",
+    "开工",
+    "建筑许可"
+  ],
+  "heat": 78,
+  "points": [
+    "已批达今年目标229%",
+    "实际开工仅目标28%",
+    "10月许可$26.6亿涨23%"
+  ],
+  "image": "/summaries/toronto-housing-target-approved-started-dec28-2026.jpg",
+  "title": "Toronto批得多、开得少：已批达今年目标229%，实际开工仅28%",
+  "summary": "Toronto Ledger 12月28日引市府Municipal Housing Target追踪：市议会已批单位达今年目标的229.0%，但已开工单位仅为目标的28.0%，审批明显跑在建设前面。统计局数据则显示Toronto 2026年10月建筑许可价值$26.6亿、同比涨23%。许可价值与开工套数口径不同，不能互相替代。",
+  "wendyNote": "批文多不等于供应马上到：买家别因“已批很多”就等大跌，卖家也别因开工少就指望稀缺涨价。看具体项目是否真开工、真竣工，再算周边供应。",
+  "url": "https://torontoledger.ca/2026/12/28/"
+},
+{
+  "id": "storeys-yonge-city-square-family-dec21-2026",
+  "date": "2026-12-29",
+  "time": "07:00",
+  "source": "STOREYS · 12月21日更新，2026年2月场地规划修订申请",
+  "firstHand": false,
+  "tags": [
+    "North York",
+    "大户型Condo",
+    "开发调整"
+  ],
+  "heat": 74,
+  "points": [
+    "4050 Yonge由700套减至500",
+    "两三房占近63%",
+    "车位由387增至458个"
+  ],
+  "image": "/summaries/storeys-yonge-city-square-family-dec21-2026.jpg",
+  "title": "North York大户型转向：Yonge City Square由700套减至500套，两三房占近63%",
+  "summary": "STOREYS 12月21日更新：Gupta Group在4050 Yonge St（32层+14层，2024年12月已开工）的场地规划修订申请把单位由700多套减至500套，合并单间与一房做大户型——三房63套、两房250套、一房169套、单间18套，两三房占近63%，此前2023年获批方案仅35%。车位由387增至458个，两栋楼高各加15呎与9呎；修订申请审理中。",
+  "wendyNote": "开发商用大户型换自住客，是小户型投资盘卖不动的直接证据。North York换房客可留意这类大两房/三房供应；卖小一房的别等新盘托价，同楼成交才是锚。",
+  "url": "https://storeys.com/yonge-city-square-family-units/"
+},
+{
+  "id": "quayside-259-lakeshore-123-dec28-2026",
+  "date": "2026-12-29",
+  "time": "07:00",
+  "source": "Ontario Minute · 12月28日，Toronto市开放许可数据",
+  "firstHand": false,
+  "tags": [
+    "Quayside",
+    "可负担住房",
+    "许可申请"
+  ],
+  "heat": 68,
+  "points": [
+    "259 Lake Shore拟建12层",
+    "共123套可负担单位",
+    "申请on hold、未发许可"
+  ],
+  "image": "/summaries/quayside-259-lakeshore-123-dec28-2026.jpg",
+  "title": "Quayside新申请：259 Lake Shore拟建12层123套可负担住房，许可未发",
+  "summary": "Ontario Minute 12月28日读Toronto市开放数据：259 Lake Shore Blvd. E.于12月23日提交建筑许可申请，拟建12层、123套可负担住房（描述含“Block 1C1-Phase 1, Quayside”），现为商业建筑、拟作混合用途。12月28日数据中申请列为on hold，未显示许可已发出，动工与入住时间未定。",
+  "wendyNote": "湖滨东区供应在排队但只是申请阶段，周边Condo卖家不必为123套未批单位先降价。买家看Quayside前景时，把“已申请”和“已建成”分开算。",
+  "url": "https://www.ontariominute.ca/news/application-filed-for-12-storey-affordable-housing-building-in-quayside"
+},
+{
   "id": "low-ratio-insurance-feb1-confirmed-dec28",
   "date": "2026-12-28",
   "time": "08:30",
