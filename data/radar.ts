@@ -20,6 +20,144 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "bmo-toronto-price-drop-1990s-dec29-2026",
+  "date": "2026-12-30",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends · 12月29日报道，BMO Economics年终报告",
+  "firstHand": false,
+  "tags": [
+    "Toronto房价",
+    "BMO",
+    "2027展望"
+  ],
+  "heat": 88,
+  "points": [
+    "Toronto跌幅某些口径超90年代初",
+    "全国较2022年初峰值跌21%",
+    "南安省多市处本轮周期低位"
+  ],
+  "image": "/summaries/bmo-toronto-price-drop-1990s-dec29-2026.jpg",
+  "title": "BMO：Toronto房价跌幅某些口径已超90年代初，全国较2022年峰值跌21%",
+  "summary": "Canadian Mortgage Trends 12月29日报道BMO Economics年终报告：首席经济师Douglas Porter称，按某些口径Toronto房价跌幅已超过90年代初的剧烈回调，却未出现大范围经济损伤；BMO称全国房价较2022年初峰值跌21%，加拿大正经历有记录以来最严重、最持久的住房修正。高级经济师Robert Kavcic指安省南部多数市场以本轮周期最低价结束2026年，修正过的市场未见反弹；Porter料利率环境趋稳、人口增长回升至近1%，有助2027年房价企稳。",
+  "wendyNote": "卖家定价别再锚2022年峰值，买家也别把“跌超90年代”当见底信号——BMO说的是某些口径、且未见反弹。逐套比同社区近月成交，2027年先按企稳而非反弹做预算。",
+  "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/29/toronto-home-price-drop-rivals-1990s-downturn-bmo-says/"
+},
+{
+  "id": "cba-mortgage-arrears-oct2026-dec29",
+  "date": "2026-12-30",
+  "time": "07:00",
+  "source": "Better Dwelling · 12月29日发布，CBA数据；Ontario分省数经CanadaQuant同源核对",
+  "firstHand": false,
+  "tags": [
+    "房贷拖欠",
+    "CBA",
+    "Ontario"
+  ],
+  "heat": 86,
+  "points": [
+    "10月15,472笔90天+拖欠",
+    "同比涨26.4%、2012年以来最多",
+    "Ontario 8,045笔、同比涨45%"
+  ],
+  "image": "/summaries/cba-mortgage-arrears-oct2026-dec29.jpg",
+  "title": "房贷拖欠创2012年以来新高：10月15,472笔，Ontario同比涨45%",
+  "summary": "Better Dwelling 12月29日引加拿大银行家协会（CBA）数据：会员银行90天以上逾期房贷10月达15,472笔，单月增368笔、同比涨26.4%，为2012年以来最多；拖欠率0.316%，同比高7个基点，银行房贷总数约490万笔、基本持平。CanadaQuant按同一CBA数据拆分：Ontario 8,045笔、同比涨45%，拖欠率0.38%。统计局另指抵押投资实体Q2有2,631笔90天以上逾期。10月数据在12月加息之前。",
+  "wendyNote": "拖欠率绝对水平仍低（约每316笔1笔），但Ontario涨幅说明续约与现金流压力集中在本地。2027年续约客户提前做月供压力测试，卖家遇到出价先核融资预批的扎实程度。",
+  "url": "https://betterdwelling.com/canadian-mortgage-arrears-have-climbed-over-26-since-last-year/"
+},
+{
+  "id": "cibc-sales-flat-2027-dec28-2026",
+  "date": "2026-12-30",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends · 12月28日报道，CIBC Capital Markets展望",
+  "firstHand": false,
+  "tags": [
+    "2027展望",
+    "CIBC",
+    "成交量"
+  ],
+  "heat": 84,
+  "points": [
+    "2026年销量料跌约5%",
+    "2027年仅边际增长",
+    "2028年料升约4.5%"
+  ],
+  "image": "/summaries/cibc-sales-flat-2027-dec28-2026.jpg",
+  "title": "CIBC：加拿大房市复苏推迟至2028年，2027年销量大致持平",
+  "summary": "Canadian Mortgage Trends 12月28日报道CIBC展望：加拿大住宅销量2026年料跌约5%，2027年仅边际增长，2028年才升约4.5%。经济师Benjamin Tal与Katherine Judge称，房价仍太高、不足以显著提振需求，却也不够高到明显改善供应条件；专用租赁建设是相对亮点。全国口径预测，无GTA分项与房价预测。",
+  "wendyNote": "2027年别按成交量反弹定价或囤盘：量持平意味着好房源仍要靠定价和呈现抢买家。卖家若非急售，可把时间线拉到2028年情景再决定挂牌时机。",
+  "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/28/cibc-sees-home-sales-recovery-delayed-until-2028/"
+},
+{
+  "id": "money-condo-to-rental-rent-cap-dec29-2026",
+  "date": "2026-12-30",
+  "time": "07:00",
+  "source": "Money.ca · 12月29日发布，引Urbanation与CMHC",
+  "firstHand": false,
+  "tags": [
+    "Condo转租赁",
+    "租金上限",
+    "供应"
+  ],
+  "heat": 82,
+  "points": [
+    "GTHA取消11,424套Condo",
+    "其中4,064套转专用租赁",
+    "新楼多不受1.9%涨租指引"
+  ],
+  "image": "/summaries/money-condo-to-rental-rent-cap-dec29-2026.jpg",
+  "title": "Condo转租赁潮：GTHA取消11,424套、4,064套转租赁，新楼多无涨租上限",
+  "summary": "Money.ca 12月29日引Urbanation：2024年初至2026年3月底，GTHA开发商取消11,424套Condo，其中4,064套转为专用租赁，净减少7,360套未来自有供应。CMHC指Toronto上半年租赁开工同比升82%、自1994年以来首次超过Condo开工，市内Condo开工仅156套。2018年11月15日后首次入住的单位不受安省涨租指引约束（2027年指引1.9%），多数转租赁新楼属此列。",
+  "wendyNote": "租客签新楼先查首次入住日期：无上限的楼首年便宜、续约可能大涨。房东则要算专用租赁大批入市的竞争；买家留意未来新Condo供应被掏空的长期影响。",
+  "url": "https://money.ca/real-estate/toronto-condo-rental-conversions-rent-cap-exemption"
+},
+{
+  "id": "toronto-heritage-3250-jan1-dec28-2026",
+  "date": "2026-12-30",
+  "time": "07:00",
+  "source": "Better Dwelling · 12月28日发布，Toronto市数据分析",
+  "firstHand": false,
+  "tags": [
+    "遗产清单",
+    "规划",
+    "开发"
+  ],
+  "heat": 76,
+  "points": [
+    "约3,250处1月1日脱离清单",
+    "未正式指定者自动移除",
+    "移除后5年不得重新列入"
+  ],
+  "image": "/summaries/toronto-heritage-3250-jan1-dec28-2026.jpg",
+  "title": "Toronto约3,250处遗产清单物业1月1日失效，5年内不得重新列入",
+  "summary": "Better Dwelling 12月28日分析Toronto市数据：安省Bill 23与Bill 200规定，2023年前列入遗产清单但未正式指定的物业，市府须在2027年1月1日前发出指定意向通知，否则自动脱离清单且5年内（至2032年1月1日）不得重新列入。Toronto该池共3,770处，511处已获更强保护，余下约3,250处面临失效，87%在旧Toronto，五区占65%以上；名单含Danforth Music Hall、The Opera House等。最终数目以市府为准。",
+  "wendyNote": "旧Toronto买老宅或开发地，先查该址1月1日后是否仍在遗产清单：脱离清单不等于可任意拆建，分区与其他审批仍在。卖家别把“遗产保护失效”当溢价承诺写进挂牌。",
+  "url": "https://betterdwelling.com/ontario-to-kill-heritage-status-for-3250-toronto-properties-like-queens-park/"
+},
+{
+  "id": "build-canada-homes-board-dec29-2026",
+  "date": "2026-12-30",
+  "time": "07:00",
+  "source": "Housing, Infrastructure and Communities Canada · 12月29日官方发布",
+  "firstHand": true,
+  "tags": [
+    "联邦住房",
+    "可负担住房",
+    "供应"
+  ],
+  "heat": 72,
+  "points": [
+    "首届董事会任命7名董事",
+    "已承诺近21,000套住房",
+    "逾6,600套已在建"
+  ],
+  "image": "/summaries/build-canada-homes-board-dec29-2026.jpg",
+  "title": "Build Canada Homes首届董事会成形：已承诺近21,000套、逾6,600套在建",
+  "summary": "联邦住房部12月29日宣布任命7名董事加入Build Canada Homes首届董事会，与主席Evan Siddall共事，董事会仍将增补。官方称截至2026年12月，该机构已通过21个伙伴关系承诺近21,000套住房，其中逾6,600套已在全国各地开工建设。承诺数不等于竣工或可入住套数，Toronto分项未在本次发布中列明。",
+  "wendyNote": "联邦供应在加速但以租赁与可负担为主，短期不直接压二手Condo价。看周边项目时分清“已承诺、在建、竣工”三档，别为未落地的供应先降价或先加价。",
+  "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/new-appointees-to-build-canada-homes-board-of-directors.html"
+},
+{
   "id": "dibz-gta-condo-psf-dec28-2026",
   "date": "2026-12-29",
   "time": "07:00",
