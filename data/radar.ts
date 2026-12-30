@@ -156,6 +156,8 @@ export const radarItems: RadarItem[] = [
   "summary": "联邦住房部12月29日宣布任命7名董事加入Build Canada Homes首届董事会，与主席Evan Siddall共事，董事会仍将增补。官方称截至2026年12月，该机构已通过21个伙伴关系承诺近21,000套住房，其中逾6,600套已在全国各地开工建设。承诺数不等于竣工或可入住套数，Toronto分项未在本次发布中列明。",
   "wendyNote": "联邦供应在加速但以租赁与可负担为主，短期不直接压二手Condo价。看周边项目时分清“已承诺、在建、竣工”三档，别为未落地的供应先降价或先加价。",
   "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/new-appointees-to-build-canada-homes-board-of-directors.html"
+},
+{
   "id": "boc-jan18-surveys-watch-dec29",
   "date": "2026-12-29",
   "time": "08:25",
