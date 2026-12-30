@@ -156,6 +156,50 @@ export const radarItems: RadarItem[] = [
   "summary": "联邦住房部12月29日宣布任命7名董事加入Build Canada Homes首届董事会，与主席Evan Siddall共事，董事会仍将增补。官方称截至2026年12月，该机构已通过21个伙伴关系承诺近21,000套住房，其中逾6,600套已在全国各地开工建设。承诺数不等于竣工或可入住套数，Toronto分项未在本次发布中列明。",
   "wendyNote": "联邦供应在加速但以租赁与可负担为主，短期不直接压二手Condo价。看周边项目时分清“已承诺、在建、竣工”三档，别为未落地的供应先降价或先加价。",
   "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/new-appointees-to-build-canada-homes-board-of-directors.html"
+  "id": "boc-jan18-surveys-watch-dec29",
+  "date": "2026-12-29",
+  "time": "08:25",
+  "source": "Bank of Canada官方发布安排；2027年1月18日观察项；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "央行观察",
+    "通胀预期",
+    "房贷预算"
+  ],
+  "heat": 79,
+  "points": [
+    "2027年1月18日11:30 ET发布",
+    "企业前景与消费者预期两项调查",
+    "发布安排不是利率决定或房贷报价"
+  ],
+  "image": "/summaries/brief-dec29-surveys.svg",
+  "title": "一月新增观察节点：18日11:30公布央行企业前景与消费者预期调查",
+  "summary": "加拿大央行已排定2027年1月18日11:30 ET发布Business Outlook Survey及Canadian Survey of Consumer Expectations。前者概括约100家企业访谈，后者调查家庭对通胀、就业与财务状况的看法。本条为明确日期的未来发布观察项，不是今天公布调查结果，也不代表央行已改变政策利率或贷款机构房贷报价。",
+  "wendyNote": "为计划一月出价或续贷的客户记录当前书面报价和有效期；调查发布后观察通胀及收入预期，并请贷款顾问按实际产品报价复核预算。",
+  "url": "https://www.bankofcanada.ca/2027/01/release-business-outlook-survey-and-canadian-survey-of-consumer-expectations-january-18-2027/"
+},
+{
+  "id": "google-ads-ai-translation-32-dec29",
+  "date": "2026-12-29",
+  "time": "08:25",
+  "source": "Google Ads官方Help；12月23日报道、12月27日跟进，12月29日核对；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "AI广告",
+    "中英营销",
+    "网站落地页"
+  ],
+  "heat": 75,
+  "points": [
+    "官方Beta文档列32种目标语言及变体",
+    "从美式英语Search广告生成独立副本",
+    "默认暂停，出价及预算需人工检查"
+  ],
+  "image": "/summaries/brief-dec29-translation.svg",
+  "title": "近期AI营销：Google搜索广告翻译支持简繁中文，独立副本默认暂停",
+  "summary": "Google Ads官方AI campaign translation Beta说明页目前列32种目标语言及地区变体，包括简体与繁体中文；此变化12月23日被报道、27日有跟进，本次29日核对。工具以美式英语Search广告为源，创建独立广告系列副本，默认暂停；预算与出价原样复制。落地页可选择翻译代码或更新到已有译文URL，账户及广告资格另核，官方页未给出新增语言的精确上线日。",
+  "wendyNote": "如已有英文Google Search投放，可先做暂停的中文副本，人工检查地产用语、关键词、目标地域和预算，并指向已校对的中文页面后才考虑启用；本次不修改广告或主站。",
+  "url": "https://support.google.com/google-ads/answer/17218209"
 },
 {
   "id": "dibz-gta-condo-psf-dec28-2026",
