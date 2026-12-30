@@ -20,6 +20,29 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "cloudflare-site-insights-jan15-watch-dec30",
+  "date": "2026-12-30",
+  "time": "08:45",
+  "source": "Cloudflare官方12月8日说明；2027年1月15日观察项；编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "AI发现",
+    "网站营销",
+    "Cloudflare"
+  ],
+  "heat": 75,
+  "points": [
+    "现有Cloudflare站点1月15日起适用",
+    "共享页面存在、变化和汇总兴趣信号",
+    "不共享正文，也不保证排名或推荐"
+  ],
+  "image": "/summaries/brief-dec30-discovery.svg",
+  "title": "1月网站观察：Cloudflare将默认分享页面发现信号，适用站点需核接入方式",
+  "summary": "Cloudflare 12月8日公布，2027年1月15日起将Share site and page insights扩至其现有站点、所有计划，默认启用。向搜索及AI服务共享公开页面存在、是否加载及变化、汇总兴趣等信号，不共享页面正文、图片或个人访客资料，并保留既有访问控制；可在Agent Readiness关闭。此为未来实施观察，不保证搜索排名或AI推荐，也不能据此认定Wendy的Vercel站点已适用。",
+  "wendyNote": "先请网站维护人员确认域名流量是否经过Cloudflare及该功能是否适用，再审阅公开页面范围和设置；结合Insights的实际引荐流量与询盘判断价值，本次不更改任何访问或隐私设置。",
+  "url": "https://blog.cloudflare.com/ai-discovery/"
+},
+{
   "id": "bmo-toronto-price-drop-1990s-dec29-2026",
   "date": "2026-12-30",
   "time": "07:00",
