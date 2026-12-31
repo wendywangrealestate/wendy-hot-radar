@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "date": "2026-12-31",
+  "firstHand": false,
+  "heat": 90,
+  "id": "macklem-bank-split-2027-dec29-2026",
+  "image": "/summaries/macklem-bank-split-2027-dec29-2026.jpg",
+  "points": [
+    "Macklem称2027再加息不算大概率",
+    "六大行年末预测2.75%–3.50%",
+    "无一家预测2027降息"
+  ],
+  "source": "FinanceCanada · 12月29日发布，引Global News 12月28日Macklem专访与Canadian Mortgage Trends六大行预测汇总",
+  "summary": "央行行长Tiff Macklem在Global News年终专访中被问2027年是否不大可能再加息时称，这是“fair assessment（合理评估）”，但强调不会预判下一次会议；他指11月通胀降至2.4%、核心指标接近2%，通胀风险的锋芒有所减弱。Canadian Mortgage Trends汇总的12月预测则显示六大行严重分歧：TD、CIBC料全年维持2.75%，BMO与National Bank料再加一次至3.00%，RBC料加两次至3.25%，Scotiabank料加三次至3.50%，且无一家预测降息。政策利率现为2.75%，下次议息为2027年1月27日。",
+  "tags": [
+    "央行利率",
+    "2027展望",
+    "房贷预算"
+  ],
+  "time": "07:00",
+  "title": "Macklem称2027年再加息可能性不大，但六大行预测分歧至3.50%",
+  "url": "https://financecanada.ca/news/economy-finance/bank-of-canada-rate-hikes-2027-macklem-big-banks-forecast",
+  "wendyNote": "行长的话是信号、不是承诺，更不是降息：浮动利率客户按Prime 4.95%做预算，并预留再加0.25–0.50个百分点的余地。2027年续约或出价的，先锁利率hold再谈价格，别把“不大可能加息”当成月供会降。"
+},
+{
+  "date": "2026-12-31",
+  "firstHand": false,
+  "heat": 84,
+  "id": "gta-detached-inventory-dec30-2026",
+  "image": "/summaries/gta-detached-inventory-dec30-2026.jpg",
+  "points": [
+    "12月30日在售独立屋7,104套",
+    "库存约3.2个月",
+    "1–11月中位价同比跌5.3%"
+  ],
+  "source": "DetachedConnect · 12月30日发布，PropTx/TRREB MLS独立屋数据自算",
+  "summary": "DetachedConnect 12月30日按PropTx/TRREB MLS数据自算：GTA 25个市镇12月30日共有7,104套独立屋在售，按过去一年月均成交计约3.2个月库存（节日期间计数）。2026年1–11月GTA独立屋成交中位价$1,155,000，同比跌5.3%（25,054套成交）；9–11月中位价$1,120,000、同比跌5.1%，成交价中位为要价的96.7%。各市分化大：Burlington库存仅1.9个月，Richmond Hill达4.6个月；Markham 9–11月中位价同比跌8.8%。",
+  "tags": [
+    "GTA独立屋",
+    "库存",
+    "2027展望"
+  ],
+  "time": "07:00",
+  "title": "GTA独立屋年末盘点：7,104套在售、3.2个月库存，中位价同比跌5.3%",
+  "url": "https://detachedconnect.com/gta-detached-home-market-forecast-2027",
+  "wendyNote": "独立屋不是一盘棋：3.2个月是GTA平均，Richmond Hill卖家面对的竞争远高于Burlington。春季挂牌前先查本市库存月数与近三月成交/要价比，定价贴近成交中位，别用全GTA平均给自家房子定价。"
+},
+{
+  "date": "2026-12-31",
+  "firstHand": false,
+  "heat": 82,
+  "id": "cmhc-capital-31b-dec30-2026",
+  "image": "/summaries/cmhc-capital-31b-dec30-2026.jpg",
+  "points": [
+    "联邦1月注入CMHC $31亿",
+    "多户贷款保险约$3,000亿",
+    "计划或2028年再需$20亿"
+  ],
+  "source": "Better Dwelling · 12月30日发布，引CMHC财报与企业计划；CanadaQuant同日同源核对",
+  "summary": "Better Dwelling 12月30日引CMHC文件：联邦于2026年1月7日向CMHC注入$31亿资本，此前CMHC已停发股息（Q3为连续第九个季度）并从证券化业务调拨$17.5亿至保险业务；无注资时其2026年资本比率料跌破监管目标。压力主要来自多户租赁贷款保险——在保约$3,000亿，近乎购房者保险$1,600亿的两倍；2026年前九个月CMHC承保的210,105套租赁单位中仅40%为新建。企业计划称或需多次注资，2028年或再申请$20亿（未获批）；Q3末资本比率209%，好于原预计的175%。",
+  "tags": [
+    "CMHC",
+    "房贷保险",
+    "租赁融资"
+  ],
+  "time": "07:00",
+  "title": "CMHC获联邦注资$31亿仍或不够：多户保险$3,000亿，2028年或再需$20亿",
+  "url": "https://betterdwelling.com/canadas-housing-agency-got-a-3-1-billion-bailout-may-need-more/",
+  "wendyNote": "这不改变现有受保房贷的条款，购房者无需恐慌；但它说明联邦住房信贷重心已转向租赁楼融资。买多户楼或出租Condo的房东要留意：保险与融资政策若收紧，先受影响的是杠杆买家与开发商，不是自住首套。"
+},
+{
+  "date": "2026-12-31",
+  "firstHand": false,
+  "heat": 80,
+  "id": "gta-condo-rent-tightening-dec30-2026",
+  "image": "/summaries/gta-condo-rent-tightening-dec30-2026.jpg",
+  "points": [
+    "前三季Condo租约54,324份创新高",
+    "在租挂牌同比跌25%至3,705套",
+    "旧Toronto租金同比转升0.7%"
+  ],
+  "source": "Real Estate Industry Media · 12月30日发布，引TRREB、Urbanation与Rentals.ca数据",
+  "summary": "Real Estate Industry Media 12月30日梳理2026年GTA Condo租赁：TRREB数据显示一房平均租金由Q1的$2,246升至Q3的$2,341，同比跌幅由4.1%收窄至0.6%；两房Q3平均$3,069、同比跌1.0%。Urbanation Q3报告指GTHA前三季Condo租约达54,324份、同比升6%创新高，在租挂牌同比跌25%至3,705套、仅0.7个月供应，平均租金环比升2.4%至$3.83/呎，旧Toronto租金同比升0.7%、为2024年初以来核心区首次同比上涨。Rentals.ca指Toronto 11月平均要价租金$2,577，两房同比升3.5%。",
+  "tags": [
+    "Condo租金",
+    "租赁库存",
+    "Urbanation"
+  ],
+  "time": "07:00",
+  "title": "GTA Condo租金或已触底：租约量创新高，在租挂牌同比跌25%",
+  "url": "https://realestateindustrymedia.com/2026/12/30/greater-toronto-area-condo-rental-prices-in-2026-from-winter-softness-to-a-tightening-market-turn/",
+  "wendyNote": "租客议价窗口在收窄，尤其市中心两房：好单位别等春季再抢。房东定价可回到同楼近月成交租金，但别一步跳回2023年峰值——全GTA租金同比仍微跌，郊区与一房的竞争仍在。"
+},
+{
+  "date": "2026-12-31",
+  "firstHand": false,
+  "heat": 78,
+  "id": "gta-condo-rented-share-46-dec30-2026",
+  "image": "/summaries/gta-condo-rented-share-46-dec30-2026.jpg",
+  "points": [
+    "GTA出租Condo占比创纪录46%",
+    "去年为39.3%",
+    "出租Condo空置仅1.1%"
+  ],
+  "source": "STOREYS · 12月30日发布，引CMHC 2026年租赁市场报告",
+  "summary": "STOREYS 12月30日引CMHC 2026年租赁市场报告：GTA Condo被出租的比例升至创纪录的46%，高于去年的39.3%，CMHC称转售市场疲弱促使业主把单位转入二级租赁市场而非挂牌出售；但随着Condo开工下滑，这部分租赁供应在本十年后期可能减弱。GTA专用租赁空置率3.5%、两房平均租金$2,034；出租Condo空置率仅1.1%、两房平均$2,829。全国空置率升至4.7%，为1997年以来最高。",
+  "tags": [
+    "Condo转租",
+    "CMHC",
+    "租赁供应"
+  ],
+  "time": "07:00",
+  "title": "卖不掉就出租：GTA Condo出租占比创纪录46%，高于去年39.3%",
+  "url": "https://storeys.com/condo-secondary-rental-bc-ontario/",
+  "wendyNote": "近半Condo在出租，说明投资者房东是租赁市场的主力供应——租客选房时要核房东是否可能中途卖房，签约前问清出售意向。想卖Condo的房东则要算清：转租能等市场，但46%的同类都在抢租客，租金回报未必覆盖月供与管理费。"
+},
+{
   "id": "bmo-toronto-price-drop-1990s-dec29-2026",
   "date": "2026-12-30",
   "time": "07:00",
