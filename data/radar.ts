@@ -20,6 +20,52 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "bank-posted-rates-dec30-2026-jan1-watch",
+  "date": "2027-01-01",
+  "time": "08:30",
+  "source": "Bank of Canada银行周度挂牌利率表，数据日2026年12月30日；近期数据观察；Hot Radar编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "房贷利率",
+    "央行数据",
+    "年初预算"
+  ],
+  "heat": 81,
+  "points": [
+    "12月30日周表：Prime 4.95%",
+    "五年传统房贷挂牌6.19%，与上周相同",
+    "银行挂牌统计≠央行政策利率≠客户实际报价"
+  ],
+  "image": "/summaries/brief-jan1-mortgage-rates.svg",
+  "title": "年初房贷观察：12月30日银行周表Prime 4.95%、五年挂牌6.19%，未见周度变化",
+  "summary": "元旦核对加拿大央行公布的六大银行典型挂牌利率周表：最新数据日为2026年12月30日，Prime为4.95%、一年传统房贷挂牌5.49%、三年6.05%、五年6.19%，均与12月23日相同。这是近期统计观察，不是元旦调息公告，也不是央行政策目标或借款人实际可获优惠报价；表内典型利率依据银行挂牌的众数等方法确定。央行已排定下一次政策利率决定于2027年1月27日09:45 ET发布。",
+  "wendyNote": "为2027年初出价或续约客户，向贷款机构取得同一天、同贷款条件的固定及浮动书面报价；把Prime、折扣及锁息到期日分开记录，避免用6.19%的挂牌统计代替客户预算。",
+  "url": "https://www.bankofcanada.ca/rates/banking-and-financial-statistics/posted-interest-rates-offered-by-chartered-banks/"
+},
+{
+  "id": "vercel-auto-routing-dec26-recent-jan1",
+  "date": "2027-01-01",
+  "time": "08:30",
+  "source": "Vercel官方12月26日发布；近期工具观察、非元旦新功能；Hot Radar编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "AI工具",
+    "网站技术",
+    "成本管理"
+  ],
+  "heat": 73,
+  "points": [
+    "AI Gateway Auto Routing公开测试",
+    "按任务难度、模型能力及估算成本选模型",
+    "无路由附加费，但模型及决策调用仍计费"
+  ],
+  "image": "/summaries/brief-jan1-ai-routing.svg",
+  "title": "近期网站AI工具：Vercel推出自动模型路由，可测试网站问答的质量与成本",
+  "summary": "Vercel 12月26日宣布AI Gateway Auto Routing进入公开测试：vercel/auto按请求难度、可用模型能力及估算成本选择模型，并通过会话粘性和缓存机制减少切换造成的重复处理。路由记录可查看实际服务模型。官方说明无路由附加费，但服务模型及适用的决策模型调用仍按标准token价格计费；并非免费AI。此为近期工具补充，不是1月1日新发布。",
+  "wendyNote": "可请网站维护人员用同一组公开房源问答和中英营销草稿，在测试环境比较正确率、延迟与费用，再判断是否适合Amy或网站问答。不要假定现有网站已接入；本次只发布说明，不更改模型、预算或账户设置。",
+  "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+},
+{
   "id": "gta-condo-fees-up24-dec30-2026",
   "date": "2027-01-01",
   "time": "07:00",
