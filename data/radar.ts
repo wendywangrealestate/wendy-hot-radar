@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "gta-condo-fees-up24-dec30-2026",
+  "date": "2027-01-01",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends · 12月30日报道，Valery分析TRREB MLS近6.2万套挂牌",
+  "firstHand": false,
+  "tags": [
+    "Condo管理费",
+    "持有成本",
+    "Valery"
+  ],
+  "heat": 86,
+  "points": [
+    "中位管理费90.4分/呎",
+    "五年涨近24%",
+    "700呎约$633/月"
+  ],
+  "image": "/summaries/gta-condo-fees-up24-dec30-2026.jpg",
+  "title": "GTA Condo管理费五年涨近24%：中位90.4分/呎，700呎约$633/月",
+  "summary": "Canadian Mortgage Trends 12月30日引Valery分析：2026年1–10月GTA在售Condo公寓中位月管理费为90.4分/呎，高于2021年同期的73.1分，涨近24%；按700呎换算约$633/月，较五年前约$512多付约$1,453/年。13个市镇中Milton涨幅最大、近40%，Burlington涨37%。样本为两期近6.2万套TRREB MLS挂牌、非同一批楼，楼宇组合与费用包含项差异会影响结果。",
+  "wendyNote": "买Condo别只比售价：每呎管理费差10分，700呎一年就是$840。逐套核status certificate的预算、储备金与费用包含项，低售价配高管理费未必便宜；卖家则要准备好解释费用去向。",
+  "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/30/gta-condo-fees-climb-24-in-five-years-study-finds/"
+},
+{
+  "id": "gta-power-of-sale-177-jan1-2027",
+  "date": "2027-01-01",
+  "time": "07:00",
+  "source": "Home Leader Realty GTA Power of Sale Tracker · 1月1日06:40快照，挂牌备注识别",
+  "firstHand": false,
+  "tags": [
+    "Power of Sale",
+    "GTA在售",
+    "议价"
+  ],
+  "heat": 82,
+  "points": [
+    "GTA在售177套",
+    "中位要价$849,000",
+    "中位挂牌79天"
+  ],
+  "image": "/summaries/gta-power-of-sale-177-jan1-2027.jpg",
+  "title": "元旦快照：GTA power of sale在售177套，中位要价$849,000、挂牌79天",
+  "summary": "Home Leader Realty追踪器1月1日06:40快照：GTA有177套power of sale住宅在售（Toronto 71、Peel 38、Durham 31、York 29、Halton 8），中位要价$849,000，中位挂牌79天，55套已降价、中位降幅5.5%。近30天新增37套、售出36套；2026年12月底为190套。计数靠挂牌备注识别power of sale、每套计一次，未注明者会漏计，数字每几分钟刷新。",
+  "wendyNote": "177套占GTA在售约1.1%，不是遍地捡漏：贷款机构须以公平市价出售，过去12个月成交中位为最后要价的95.6%。看这类房先备好融资与验房方案、接受as-is条款，附近卖家定价也要把它们算作竞争对手。",
+  "url": "https://homeleaderrealty.com/power-of-sale-tracker"
+},
+{
+  "id": "toronto-heritage-3276-jan1-2027",
+  "date": "2027-01-01",
+  "time": "07:00",
+  "source": "The Canadian Wire · 12月31日发布，引CBC Toronto与市府工作人员数字",
+  "firstHand": false,
+  "tags": [
+    "遗产清单",
+    "规划",
+    "开发"
+  ],
+  "heat": 78,
+  "points": [
+    "确切数3,276处",
+    "1月1日脱离清单",
+    "2032年前不得重列"
+  ],
+  "image": "/summaries/toronto-heritage-3276-jan1-2027.jpg",
+  "title": "Toronto遗产清单今日生效：确切3,276处脱离，2032年前不得重新列入",
+  "summary": "The Canadian Wire 12月31日引CBC Toronto：市府工作人员确认，Toronto有3,276处仅列入遗产清单、未正式指定的物业于2027年1月1日脱离清单，包括Toronto Islands的Gibraltar Point Lighthouse、Bloor St的Manufacturer's Life Building与Little Trinity Church。此前12月28日估计约3,250处，今日为确切数。脱离后不再需要遗产拆除通知，且5年内至2032年1月1日不得重新列入；但脱离本身不等于获准拆除。",
+  "wendyNote": "旧Toronto买老宅或开发地，今天起以新清单为准：12月还在册的地址，1月可能已不在。脱离清单只少一层遗产程序，分区、许可与其他审批仍在，卖家别把“保护失效”写成可拆建承诺。",
+  "url": "https://www.thecanadianwire.com/news/ontario-cities-must-drop-undesignated-heritage-properties-from-registers-on"
+},
+{
+  "id": "toronto-water-waste-375-jan1-2027",
+  "date": "2027-01-01",
+  "time": "07:00",
+  "source": "City of Toronto议程项2027.EX1.4 · 市议会12月9–10日通过，1月1日生效",
+  "firstHand": true,
+  "tags": [
+    "Toronto水费",
+    "垃圾费",
+    "持有成本"
+  ],
+  "heat": 74,
+  "points": [
+    "水费垃圾费涨3.75%",
+    "Block 1为$5.0452/立方米",
+    "属临时费率、2月预算定案"
+  ],
+  "image": "/summaries/toronto-water-waste-375-jan1-2027.jpg",
+  "title": "Toronto水费与垃圾费今日涨3.75%：临时费率，2月预算再定全年",
+  "summary": "Toronto市议会12月9–10日通过议程项2027.EX1.4：2027年1月1日起，Block 1用水与污水合并费率临时上调3.75%至按时付款$5.0452/立方米（逾期$5.3107），固体废物费率各客户组同样临时涨3.75%。年用230立方米的典型家庭水费约由$1,118升至约$1,160；中号垃圾桶约$400.33/年、多付$14.47。最终2027年费率待2月预算通过，可能再调整。",
+  "wendyNote": "金额不大但要进2027年持有成本表：独立屋房东与自住客先按+3.75%预算，并留意2月预算是否再改。租约里水费、垃圾费由谁付，签约前写清，别默认沿用去年数字。",
+  "url": "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.4"
+},
+{
+  "id": "ontario-confidence-4814-dec30-2026",
+  "date": "2027-01-01",
+  "time": "07:00",
+  "source": "Canadian Mortgage Trends · 12月30日报道，Bloomberg-Nanos信心指数",
+  "firstHand": false,
+  "tags": [
+    "消费者信心",
+    "Ontario",
+    "买家情绪"
+  ],
+  "heat": 72,
+  "points": [
+    "Ontario信心48.14",
+    "低于50的负面区",
+    "全国51.58、均值54.62"
+  ],
+  "image": "/summaries/ontario-confidence-4814-dec30-2026.jpg",
+  "title": "Ontario信心年末仍在负面区：48.14，全国51.58低于历史均值",
+  "summary": "Canadian Mortgage Trends 12月30日引Bloomberg-Nanos：截至12月25日四周全国信心指数51.58，略高于四周前的51.23，但低于历史均值54.62；Ontario由48.64微降至48.14，B.C.由53.01降至48.94，50以下代表负面情绪占上风。对就业安全有信心的比例全国由67.5%降至64.2%。调查为约1,000名成年人的四周滚动电话样本。",
+  "wendyNote": "信心弱解释了为何买家出价谨慎、条件不肯放：春季挂牌别指望情绪自动回暖，定价与呈现要先说服犹豫的买家。买家则可用谈判空间换验房与融资条件，别为抢房放弃保护。",
+  "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/30/consumer-confidence-slips-in-b-c-remains-weak-in-ontario/"
+},
+{
   "date": "2026-12-31",
   "firstHand": false,
   "heat": 90,
