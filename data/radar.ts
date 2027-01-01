@@ -135,6 +135,75 @@ export const radarItems: RadarItem[] = [
   "url": "https://www.canadianmortgagetrends.com/newsdesk/2026/12/30/consumer-confidence-slips-in-b-c-remains-weak-in-ontario/"
 },
 {
+  "id": "ontario-condo-disclosure-in-force-dec31-2026",
+  "date": "2026-12-31",
+  "time": "08:00",
+  "source": "CAO、TRREB及安省官方表格；12月31日生效更新，原公告12月16日；Hot Radar编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "Condo新规",
+    "Status Certificate",
+    "今日生效"
+  ],
+  "heat": 95,
+  "points": [
+    "12月31日生效，已不是待实施提案",
+    "Status增加诉讼财务影响、电梯及预算资料",
+    "今日起按新版要求核对交易文件"
+  ],
+  "image": "/summaries/brief-dec31-condo-rules.svg",
+  "title": "今日生效：安省Condo披露新规，Status Certificate审阅清单要更新",
+  "summary": "12月31日起，安省Condo新规进入生效阶段。CAO说明Status Certificate须增加涉及法团的诉讼及判决财务影响、电梯停运信息和预算修订副本。楼花披露须电子交付，列明宠物及短租限制；管理费上涨不足10%或因税项引起的上涨不再计入相关material change定义。安省官方Disclosure Statement Table of Contents新表明确标示12月31日生效。本条为此前预告的生效状态更新，不是今日新提案。",
+  "wendyNote": "为416及GTA的Condo交易更新审阅清单：今天起订购或收到Status Certificate及楼花披露文件时，请律师核对适用的新版本与新增资料；不要沿用旧检查表或把预览表当正式表。官方新表：https://forms.mgcs.gov.on.ca/dataset/on00974 。",
+  "url": "https://www.condoauthorityontario.ca/news/additional-condo-act-changes-are-coming-dec-31-join-our-webinar-to-learn-more/"
+},
+{
+  "id": "gta-2027-forecast-comparison-dec30-2026",
+  "date": "2026-12-31",
+  "time": "08:00",
+  "source": "Valery Research 12月30日汇编；Royal LePage原始预测表核对；Hot Radar编辑示意图",
+  "firstHand": false,
+  "tags": [
+    "GTA买卖",
+    "2027预测",
+    "房型分化"
+  ],
+  "heat": 85,
+  "points": [
+    "12月30日八机构预测比较，属展望",
+    "RE/MAX料GTA年均价持平；RLP料Q4同比+2%",
+    "RLP料独立屋+3%、Condo -1%"
+  ],
+  "image": "/summaries/brief-dec31-forecasts.svg",
+  "title": "年末预测比较：2027年GTA难用一个涨幅概括，独立屋与Condo分化",
+  "summary": "Valery Research 12月30日比较八家机构的2027年住房预测。Toronto/GTA部分显示RE/MAX预计GTA全年平均价格持平，Royal LePage则预计2027年第四季综合价较2026年第四季升2%，其中独立屋升3%、Condo跌1%。RLP原始预测表可核对这些数值。全年均价与第四季综合价的指标、期间及发布时点不同，不能直接当作统一共识，更不是2027年已实现成交结果。",
+  "wendyNote": "为416、Scarborough、North York及GTA客户准备2027计划时，把独立屋、Condo和具体社区分开；先更新同街或同楼近月成交，再做持平、上涨及下跌情景预算。GTA展望不能直接套成416房源的目标售价。RLP原表：https://www.royallepage.ca/en/realestate/royal-lepage-2027-market-survey-forecast/ 。",
+  "url": "https://valery.ca/research/canada-housing-market-forecast-2027/"
+},
+{
+  "id": "google-ads-ai-text-reporting-watch-dec31-2026",
+  "date": "2026-12-31",
+  "time": "08:00",
+  "source": "Google Ads官方帮助文档现行说明；12月29–30日行业关注；文档观察，非今日新上线；Hot Radar编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "AI工具",
+    "Google Ads",
+    "网站营销"
+  ],
+  "heat": 76,
+  "points": [
+    "美国定向英文广告：10月起增加AI文案",
+    "文案需达更高展示门槛才进入素材报告",
+    "官方未公布具体门槛，也未据此确认加拿大扩展"
+  ],
+  "image": "/summaries/brief-dec31-google-ai.svg",
+  "title": "AI营销文档观察：Google Ads素材报告可能看不到全部AI文案",
+  "summary": "Google Ads官方现行文档说明：自2026年10月起，定向美国的英文广告生成更多AI text customization素材，素材须达到更高展示次数门槛才显示在报告中，文档没有列出门槛数值。可用Added by栏的Google AI标记辨识已显示的生成素材。文案来自广告最终网址，内容过少的落地页可能生成较少素材。这是近期受到行业关注的文档观察，不是12月31日新上线，也不能据此声称同项变化已扩展至加拿大定向广告。",
+  "wendyNote": "先核对自己的账户是否启用AI Max文字自订及目标地区；若适用，审阅生成文案和对应落地页，清除已过期价格、已租售房源及无法证实的学区宣传。报表中没出现某条AI文案，不能据此判断它从未投放；本次不修改广告账户。",
+  "url": "https://support.google.com/google-ads/answer/16739013?hl=en"
+},
+{
   "date": "2026-12-31",
   "firstHand": false,
   "heat": 90,
@@ -228,26 +297,26 @@ export const radarItems: RadarItem[] = [
 },
 {
   "date": "2026-12-31",
-  "firstHand": false,
+  "firstHand": true,
   "heat": 78,
   "id": "gta-condo-rented-share-46-dec30-2026",
-  "image": "/summaries/gta-condo-rented-share-46-dec30-2026.jpg",
+  "image": "/summaries/brief-dec31-condo-rentals.svg",
   "points": [
-    "GTA出租Condo占比创纪录46%",
-    "去年为39.3%",
-    "出租Condo空置仅1.1%"
+    "46%仅指新落成楼宇中的Condo",
+    "上年同口径39.3%",
+    "出租Condo整体空置率1.1%"
   ],
-  "source": "STOREYS · 12月30日发布，引CMHC 2026年租赁市场报告",
-  "summary": "STOREYS 12月30日引CMHC 2026年租赁市场报告：GTA Condo被出租的比例升至创纪录的46%，高于去年的39.3%，CMHC称转售市场疲弱促使业主把单位转入二级租赁市场而非挂牌出售；但随着Condo开工下滑，这部分租赁供应在本十年后期可能减弱。GTA专用租赁空置率3.5%、两房平均租金$2,034；出租Condo空置率仅1.1%、两房平均$2,829。全国空置率升至4.7%，为1997年以来最高。",
+  "source": "CMHC 2026 Rental Market Report原文核对；STOREYS 12月30日解读；12月31日纠正46%适用范围；Hot Radar编辑示意图",
+  "summary": "CMHC 2026年租赁报告Toronto章节指出：新落成楼宇中，Condo被出租的比例达到46%，高于上年同口径的39.3%。原文有for newly completed structures限定，不代表全部GTA存量Condo有46%出租。弱转售市况促使部分业主转租；出租Condo整体空置率1.1%，同样本租金增幅仅0.4%，业主仍可能用议价及优惠加快出租。STOREYS 12月30日的二次解读使这个角度再受关注，非今日新统计发布。",
   "tags": [
     "Condo转租",
     "CMHC",
     "租赁供应"
   ],
   "time": "07:00",
-  "title": "卖不掉就出租：GTA Condo出租占比创纪录46%，高于去年39.3%",
-  "url": "https://storeys.com/condo-secondary-rental-bc-ontario/",
-  "wendyNote": "近半Condo在出租，说明投资者房东是租赁市场的主力供应——租客选房时要核房东是否可能中途卖房，签约前问清出售意向。想卖Condo的房东则要算清：转租能等市场，但46%的同类都在抢租客，租金回报未必覆盖月供与管理费。"
+  "title": "口径核对：GTA新落成楼宇Condo出租占比46%，并非全部公寓",
+  "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+  "wendyNote": "416新交付Condo的房东需要评估同楼交付及出租竞争；不能用46%推断所有楼宇情况，也不能把低空置率直接理解为能涨租。列出同楼近期成交租金，分别测算立即出租和空置一个月的净收入，再决定要价。"
 },
 {
   "id": "cloudflare-site-insights-jan15-watch-dec30",
