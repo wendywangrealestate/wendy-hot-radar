@@ -20,6 +20,121 @@ export interface RadarItem {
 
 export const radarItems: RadarItem[] = [
 {
+  "id": "toronto-rental-snapshot-jan2-2027",
+  "date": "2027-01-02",
+  "time": "08:00",
+  "source": "Propi原始平台统计，1月2日04:16快照；非TRREB官方月报；Hot Radar编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "Toronto租赁",
+    "挂牌快照",
+    "416"
+  ],
+  "heat": 86,
+  "points": [
+    "平台04:16快照：Toronto在租6,944条",
+    "Condo公寓4,010条，典型要价$2,600/月",
+    "挂牌要价，不是签约租金或空置率"
+  ],
+  "image": "/summaries/brief-jan2-toronto-rentals.svg",
+  "title": "Toronto今晨租赁快照：Condo公寓典型要价$2,600，定价仍须逐楼比较",
+  "summary": "Propi的1月2日04:16平台快照显示Toronto有6,944条活跃出租挂牌，其中Condo公寓4,010条、典型要价$2,600/月。全房型典型要价$2,550，典型已挂牌31天。该平台注明数据为MLS活跃挂牌要价，并非已签约租金；这是单个平台的时点统计，不是TRREB官方月报，也不能据此判断市场涨跌或空置率。",
+  "wendyNote": "为Scarborough、North York及Downtown房东更新同楼或同街竞争清单，核对车位、面积、费用与近月实际租约后定价。不要用全Toronto混合房型要价代替自己房源的成交租金。",
+  "url": "https://propi.ca/rental-market/toronto"
+},
+{
+  "id": "nesto-insured-mortgage-jan2-2027",
+  "date": "2027-01-02",
+  "time": "08:00",
+  "source": "nesto官方1月2日Ontario报价页面；报价观察、非调息公告；Hot Radar编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "房贷报价",
+    "受保贷款",
+    "买家预算"
+  ],
+  "heat": 83,
+  "points": [
+    "nesto页面：五年固定受保4.44%",
+    "三年固定受保4.54%，须满足条件",
+    "特定机构产品报价，不是央行政策利率"
+  ],
+  "image": "/summaries/brief-jan2-mortgage-offer.svg",
+  "title": "买家预算观察：nesto列示五年固定受保4.44%，须先核资格和总成本",
+  "summary": "nesto页面标注2027年1月2日、物业位于Ontario，列示五年固定受保房贷4.44%、三年4.54%，并明确另有条件。该页说明这些受保报价适用于高成数房贷，且受物业价格等资格限制。这是贷款机构的产品报价观察，不是全市场统一优惠，更不是央行政策利率或今日降息；不能与六大银行挂牌统计直接视为同条件产品。",
+  "wendyNote": "让准备买房的客户请贷款经纪按实际首付、房价及自住或投资用途确认资格，再把保险保费、提前还款条款和书面锁息有效期纳入三年与五年方案比较。",
+  "url": "https://www.nesto.ca/mortgage-rates/fixed/"
+},
+{
+  "id": "ontario-student-housing-tax-jan2027",
+  "date": "2027-01-02",
+  "time": "08:00",
+  "source": "安省政府12月31日公布、1月1日起生效的新规汇总；Assessment Act交叉核对；Hot Radar编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "Ontario政策",
+    "学生住房",
+    "物业税"
+  ],
+  "heat": 79,
+  "points": [
+    "1月1日起：大学学生宿舍税务调整",
+    "大学土地上的部分第三方合作项目获部分减免",
+    "普通私人学生租屋不自动适用"
+  ],
+  "image": "/summaries/brief-jan2-student-housing.svg",
+  "title": "已生效住房政策：安省扩大部分大学合作学生宿舍的地税减免",
+  "summary": "安省12月31日的新年生效法规汇总说明：为支持专建大学学生宿舍，Assessment Act变化扩大适用大学与开发商合作模式。大学运营的学生宿舍继续享有物业税豁免；在大学土地上由其他组织运营的学生宿舍可获得部分物业税减免，并有规定维持已开展项目的现行税务待遇。汇总将这些变化列为1月1日起生效；具体资格及减免幅度须按法例与适用规定核对，并非普通私人学生租房一律免税。",
+  "wendyNote": "服务校园周边投资客时，把新增专建宿舍当作潜在竞争供应观察，不推定已开工或已降低租金；遇到大学合作项目，先请项目律师及税务顾问核验资格，再写入现金流。",
+  "url": "https://news.ontario.ca/en/release/1008440/regulations-and-statutes-in-force-as-of-january-1-2027"
+},
+{
+  "id": "census-2026-feb10-2027-watch-jan2",
+  "date": "2027-01-02",
+  "time": "08:00",
+  "source": "Statistics Canada官方2026 Census发布计划；2月10日未来观察项；Hot Radar编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "社区数据",
+    "Insights",
+    "人口普查"
+  ],
+  "heat": 74,
+  "points": [
+    "2月10日计划公布人口及住宅数量",
+    "收入7月14日、住房专题9月8日",
+    "未来发布，今天没有新普查结果"
+  ],
+  "image": "/summaries/brief-jan2-census-watch.svg",
+  "title": "社区内容观察：2月10日迎2026人口普查首批数据，Insights可先准备更新框架",
+  "summary": "统计局官方计划在2027年2月10日发布2026 Census首批人口及住宅数量。家庭与收入专题排在7月14日，住房专题排在9月8日；官方说明日期及产品可能更新。这是有明确日期的未来发布观察，今天没有公布2026社区人口或住房结果，也不能把不同专题视为2月一次全部提供。",
+  "wendyNote": "先为Toronto、Scarborough、North York及Markham社区页列出现有数据年份和来源，准备人口及住宅数量更新栏；发布后核对地理边界与可用粒度，帮助买卖客户比较社区，避免把旧数字标成2026新结果。",
+  "url": "https://www.statcan.gc.ca/en/census/census-engagement/community-supporter/posters/encourage-completion"
+},
+{
+  "id": "webmcp-recent-website-watch-jan2-2027",
+  "date": "2027-01-02",
+  "time": "08:00",
+  "source": "Vercel官方12月15日工程说明；近期实验技术观察、非今日上线；Hot Radar编辑示意图",
+  "firstHand": true,
+  "tags": [
+    "AI工具",
+    "网站技术",
+    "WebMCP"
+  ],
+  "heat": 71,
+  "points": [
+    "WebMCP是拟议、实验中的浏览器API",
+    "可把网页搜索等功能暴露为结构化工具",
+    "不代表全部浏览器支持或网站自动接入"
+  ],
+  "image": "/summaries/brief-jan2-webmcp.svg",
+  "title": "近期AI网站技术：WebMCP让网页功能可被AI调用，现阶段宜先做只读测试",
+  "summary": "Vercel在12月15日说明WebMCP：这项拟议的浏览器API可把网页搜索、联系支持等既有功能注册为AI可调用的结构化工具，让代理调用明确动作。官方将其描述为实验技术，浏览器支持仍在推进；不是1月2日新功能，也不表示Wendy的网站已接入、所有浏览器都支持或能提升搜索排名。",
+  "wendyNote": "可请网站维护人员先在测试页尝试只读社区或房源搜索，检查准确率与可见反馈；保留正常浏览流程。提交询盘、预约或发送消息等操作仍需独立授权设计，本次不改网站功能。",
+  "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp"
+},
+{
   "id": "bank-posted-rates-dec30-2026-jan1-watch",
   "date": "2027-01-01",
   "time": "08:30",
